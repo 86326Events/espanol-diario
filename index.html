@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Español diario</title>
+<meta name="description" content="Practica español latinoamericano: tarjetas, conversaciones, lecturas y noticias de México en español sencillo.">
+<meta name="theme-color" content="#1d3fa8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<style>
+@font-face{font-family:"Fredoka";font-weight:500;font-display:swap;src:url(fonts/fredoka-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Fredoka";font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:400;font-display:swap;src:url(fonts/nunito-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:600;font-display:swap;src:url(fonts/nunito-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-weight:800;font-display:swap;src:url(fonts/nunito-sans-latin-800-normal.woff2) format("woff2")}
+</style>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1531);--ink:light-dark(#141b33,#f2f0ea);--blue:light-dark(#1d3fa8,#22408f);--sun:#ffc23d;--rosa:#e4007c;--card:light-dark(#f4f6fc,#18234d);--line:light-dark(#dfe3f0,#2c3a6e);--mut:light-dark(#555c75,#aeb6d3);--ok:light-dark(#137a50,#3fd08f);--bad:light-dark(#c1263d,#ff6b82)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.1;margin:0}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+button,input,select{font:inherit;font-size:16px}
+button{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 16px;font-weight:800;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+button.pri{background:var(--rosa);border-color:var(--rosa);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--blue);color:#fff;padding:22px 0 26px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+header h1{font-size:clamp(32px,6vw,50px)}
+header p{margin:6px 0 0;opacity:.9;max-width:52ch}
+.ringbox{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.1);border-radius:18px;padding:12px 16px}
+.ring{width:118px;height:118px;flex:none}
+.ring circle{fill:none;stroke-width:11}
+.ring text{fill:#fff;font-family:Fredoka;text-anchor:middle}
+.rinfo{font-size:14px;line-height:1.4}
+.rinfo b{display:block;font-size:16px}
+.chip{display:inline-block;padding:2px 10px;border-radius:99px;font-size:13px;font-weight:800;background:var(--sun);color:#141b33;margin-top:6px}
+.chip.off{background:rgba(255,255,255,.25);color:#fff}
+.rinfo button{margin-top:8px;min-height:36px;padding:4px 12px;font-size:14px;background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:20px}
+.stat{background:rgba(255,255,255,.1);border-radius:14px;padding:10px 12px}
+.stat b{display:block;font-family:Fredoka;font-size:26px;color:var(--sun);line-height:1.1}
+.stat span{font-size:13px;opacity:.9}
+@media(max-width:640px){.top{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#brk{display:none;background:var(--sun);color:#141b33}
+#brk .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:12px}
+#brk button{background:#141b33;color:#fff;border-color:#141b33}
+</style>
+<header><div class="wrap">
+ <div class="top">
+  <div><h1>Español diario</h1><p>Español latinoamericano, una hora al día en bloques cortos. Frases comunes, conversaciones de la calle y noticias de México de esta semana.</p></div>
+  <div class="ringbox">
+   <svg class="ring" viewBox="0 0 120 120" aria-label="Minutos de hoy"><circle cx="60" cy="60" r="52" stroke="rgba(255,255,255,.2)"/><circle id="rg" cx="60" cy="60" r="52" stroke="#ffc23d" stroke-linecap="round" stroke-dasharray="0 400" transform="rotate(-90 60 60)"/><text id="rmin" x="60" y="62" font-size="30">0</text><text x="60" y="82" font-size="12" id="rgoal">de 60 min</text></svg>
+   <div class="rinfo"><b id="dayname">Hoy</b><span id="blk">Bloque 1 · 0 de 15 min</span><br><span class="chip" id="st">Listo</span><br><button id="pz">Pausar reloj</button></div>
+  </div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b id="sStreak">0</b><span>días seguidos (lun–vie)</span></div>
+  <div class="stat"><b id="sTotal">0 min</b><span>tiempo total</span></div>
+  <div class="stat"><b id="sLvl">Nivel 1</b><span id="sXp">0 XP</span></div>
+  <div class="stat"><b id="sMast">0</b><span id="sMastL">frases dominadas de 80</span></div>
+ </div>
+</div></header>
+<div id="brk"><div class="wrap"><span><b>Bloque de 15 minutos completo.</b> Descansa unos 5 minutos y vuelve. Las pausas ayudan a recordar más.</span><button id="brkOk">Seguir practicando</button></div></div>
+
+<style>
+main{padding:22px 0 10px}
+.bar{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;flex:1 1 420px}
+.tabs button{flex:none;border-radius:99px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select{min-height:44px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:6px 10px}
+#stage{background:var(--card);border-radius:22px;padding:clamp(18px,4vw,34px);min-height:340px;border:2px solid var(--line)}
+.kind{font-size:13px;font-weight:800;color:var(--rosa);margin-bottom:6px}
+.sit{font-size:13px;color:var(--mut);float:right}
+.big{font-family:Fredoka;font-weight:500;font-size:clamp(26px,5vw,40px);line-height:1.2;margin:14px 0}
+.hint{color:var(--mut)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;margin:16px 0}
+.opts button{text-align:left;font-weight:600;background:var(--bg)}
+.opts button.ok,.chipw.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 18%,var(--bg))}
+.opts button.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 15%,var(--bg))}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+input[type=text]{width:100%;min-height:50px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 14px;font-size:20px}
+.fb{margin-top:14px;padding:12px 14px;border-radius:12px;font-weight:600}
+.fb.ok{background:color-mix(in srgb,var(--ok) 16%,transparent);color:var(--ok)}
+.fb.no{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad)}
+.fb span{display:block;color:var(--ink);font-weight:400}
+.blank{display:inline-block;min-width:4ch;border-bottom:3px solid var(--rosa);color:var(--rosa)}
+.line{min-height:60px;border:2px dashed var(--line);border-radius:12px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.pool{display:flex;flex-wrap:wrap;gap:8px}
+.chipw{min-height:44px;border-radius:10px;padding:6px 12px;font-weight:600}
+.read{font-size:18px;line-height:1.7;max-width:65ch}
+#stage a{color:var(--rosa);font-weight:800}
+.chat{display:flex;flex-direction:column;gap:10px;margin:14px 0}
+.bub{max-width:min(85%,560px);padding:10px 14px;border-radius:16px;background:var(--bg);border:2px solid var(--line);cursor:pointer}
+.bub.me{align-self:flex-end;background:color-mix(in srgb,var(--rosa) 14%,var(--bg));border-color:color-mix(in srgb,var(--rosa) 45%,var(--line))}
+.bub small{display:block;font-size:13px;color:var(--mut);font-weight:800}
+.bub .en{display:none;color:var(--mut);font-size:14px;margin-top:4px}.bub.open .en{display:block}
+.cpick{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:6px}.cpick button{flex:none;font-size:14px;min-height:40px;border-radius:99px}
+.cpick button[aria-pressed=true]{border-color:var(--rosa);color:var(--rosa)}
+.cpick.grp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+.q{margin-top:18px}
+.q p{margin:0;font-weight:800}
+.tool{font-size:14px;min-height:40px;padding:4px 12px}
+.note{margin:14px 0 0;padding:10px 14px;border-left:4px solid var(--sun);background:var(--bg);border-radius:10px;font-size:15px;max-width:65ch}
+.brk{margin-top:16px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:10px 14px}.brk summary{cursor:pointer;font-weight:800;min-height:28px}.brk ol{margin:10px 0 0;padding-left:1.4em}.brk li{margin:0 0 12px}.brk li button{min-height:36px;padding:2px 10px;margin-right:6px;font-size:14px}.brk .tr{display:block;color:var(--mut);font-size:15px;margin-top:2px}
+</style>
+<main class="wrap">
+ <div class="bar">
+  <div class="tabs" id="tabs"></div>
+  <select id="sitSel" aria-label="Situación"></select>
+ </div>
+ <section id="stage" aria-live="polite"></section>
+ <style>#rep{position:fixed;right:calc(max(16px,env(safe-area-inset-right)) + 0.5in);bottom:max(16px,env(safe-area-inset-bottom));z-index:50;display:none;background:var(--rosa);border-color:var(--rosa);color:#fff;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25);padding:10px 18px}#rep svg{vertical-align:-3px;margin-right:6px}body{padding-bottom:80px}</style><button id="rep" aria-label="Repetir frase"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16"/><path d="M3 21v-5h5"/></svg><span id="repL">Repetir frase</span></button>
+ <p class="hint" style="font-size:14px;margin:8px 4px" id="saveNote">Tu progreso se guarda automáticamente.</p>
+</main>
+
+<style>
+.lower{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:10px 0 40px}
+.lower section{border-top:4px solid var(--blue);padding-top:12px}
+.lower h2{font-size:22px;margin-bottom:10px}
+.wk{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3.4em;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.trk{height:14px;border-radius:7px;background:var(--card);overflow:hidden}
+.trk i{display:block;height:100%;background:var(--rosa);border-radius:7px}
+.trk i.we{background:var(--sun)}
+.trk i.lrn{background:var(--blue)}
+.plan{margin:0;padding-left:1.2em}
+.plan li{margin:6px 0}
+.small{font-size:14px;color:var(--mut)}
+@media(max-width:860px){.lower{grid-template-columns:1fr}}
+footer{background:var(--blue);color:#fff;padding:22px 0}
+footer h2{font-size:22px;margin-bottom:8px}
+footer ul{margin:0;padding-left:1.2em;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:4px 26px}
+</style>
+<div class="wrap lower">
+ <section><h2>Plan de hoy</h2><ol class="plan" id="plan"></ol><p class="small" id="planNote"></p></section>
+ <section><h2>Esta semana</h2><div id="week"></div><p class="small">Meta: 60 min de lunes a viernes. Sábado y domingo cuentan como bonus y dan 50% más XP.</p></section>
+ <section><h2>Situaciones</h2><div id="sits"></div><p class="small">Azul: frases aprendidas · rosa: dominadas (5 repasos correctos espaciados).</p></section>
+</div>
+<footer><div class="wrap"><h2>Cómo te ayuda a aprender</h2><ul>
+ <li><b>Repetición espaciada:</b> cada frase vuelve justo antes de que la olvides: 1, 3, 7, 14 y 30 días.</li>
+ <li><b>Recordar activamente:</b> escribir y escuchar fija más que releer.</li>
+ <li><b>Práctica mezclada:</b> el modo Mixta cambia de ejercicio y situación cada pocos minutos.</li>
+ <li><b>Dificultad que crece:</b> las frases que ya conoces pasan de opción múltiple a escribirlas tú, y las tarjetas se voltean (de inglés a español).</li>
+ <li><b>Bloques de 15 minutos:</b> cuatro bloques cortos con pausas rinden más que una hora seguida.</li>
+ <li><b>Conversaciones reales:</b> diálogos con modismos mexicanos (neta, sale, órale, ¿te late?) para entender cómo se habla en la calle.</li>
+ <li><b>Reloj honesto:</b> solo cuenta el tiempo con la página abierta y actividad en los últimos 90 segundos.</li>
+</ul><p style="margin:18px 0 0;font-size:14px"><a href="privacy.html" style="color:#fff">Privacidad / Privacy</a></p></div></footer>
+
+<script>
+{
+let NEWS_DATE='',NEWS=[];
+let CONV=[],CONV_OLD=[
+{t:'En la taquería',set:'Pides tacos en un puesto de la calle.',a:'Taquero',l:[
+['A','¡Qué onda, joven! ¿Qué le damos?','Hey there! What can we get you?'],
+['B','¿Qué tal, jefe? Me da tres de pastor, por fa.','Hi, boss. Give me three al pastor, please.',['Buenas noches, me llamo Carlos.','Ya pagué la cuenta, gracias.']],
+['A','¿Con todo?','With everything? (cilantro and onion)'],
+['B','Sí, con todo, pero sin piña.','Yes, with everything, but no pineapple.',['No, gracias, ya me voy.','Sí, a las tres de la tarde.']],
+['A','Sale. ¿Y de tomar?','Okay. And to drink?'],
+['B','Una Coca bien fría, porfa.','A really cold Coke, please.',['Tres tacos de suadero.','Bien, ¿y usted?']],
+['A','Aquí tiene. ¿Algo más?','Here you go. Anything else?'],
+['B','Échele otro de suadero, que están bien buenos.','Throw in another suadero, they\'re really good.',['Me duele la cabeza.','Mañana tengo junta.']],
+['A','Órale, de volada.','You got it, coming right up.'],
+['B','¿Cuánto le debo?','How much do I owe you?',['¿Cuántos años tiene?','¿A qué hora abren?']],
+['A','Son ochenta varos.','That\'s eighty pesos.'],
+['B','Ándale, quédese con el cambio.','Here you go, keep the change.',['Mucho gusto, soy de Sonora.','¿Dónde queda la estación?']]],
+g:[['¿Qué onda?','What\'s up?'],['jefe','boss (friendly way to address a man)'],['por fa / porfa','please'],['con todo','with cilantro and onion'],['sale','okay, deal'],['de volada','right away'],['órale','okay, you got it'],['varos','pesos'],['échele','add, throw in']]},
+{t:'Con un compa del trabajo',set:'Platicas con Beto en la oficina el lunes.',a:'Beto',l:[
+['A','¿Qué onda, compa? ¿Cómo te fue el fin?','What\'s up, buddy? How was your weekend?'],
+['B','Bien chido, fuimos a la sierra con la familia.','Really cool, we went to the mountains with the family.',['Me da tres de pastor.','Le marco más tarde, jefe.']],
+['A','¡Qué padre! Yo nomás estuve de flojo en la casa.','How cool! I just lazed around at home.'],
+['B','Ni modo, a veces también se vale descansar.','Oh well, sometimes it\'s fine to rest too.',['¡Aguas! Viene un carro.','¿Cuánto cuesta la chamarra?']],
+['A','Neta. Oye, ¿ya acabaste el reporte para el jefe?','For real. Hey, did you finish the report for the boss?'],
+['B','Ahorita lo termino, nomás me falta una parte.','I\'ll finish it in a bit, I just need one part.',['Sí, con todo pero sin piña.','No, soy de Sonora.']],
+['A','Aguas, que lo quiere para las doce.','Watch out, he wants it by twelve.'],
+['B','¿A poco? Pensé que era para mañana.','Really? I thought it was for tomorrow.',['Quédese con el cambio.','Mucho gusto.']],
+['A','No, güey, es para hoy. Está cañón.','No, dude, it\'s for today. That\'s rough.'],
+['B','Uy, entonces me pongo a chambear de volada.','Uh-oh, then I\'m getting to work right away.',['¿Me trae la cuenta?','Sí, la estación queda a dos cuadras.']],
+['A','Si quieres te echo la mano.','If you want, I\'ll give you a hand.'],
+['B','Va, te lo agradezco un buen.','Okay, I really appreciate it.',['No, gracias, ya comí.','Tengo fiebre desde ayer.']]],
+g:[['compa','buddy'],['chido / padre','cool'],['estar de flojo','to laze around'],['ni modo','oh well'],['neta','for real'],['ahorita','in a bit (can mean now or later!)'],['aguas','watch out'],['¿a poco?','really?'],['güey','dude (very casual, only with friends)'],['está cañón','it\'s tough'],['chambear','to work'],['echar la mano','to help'],['va','okay'],['un buen','a lot']]},
+{t:'En el tianguis',set:'Compras verdura en el mercado sobre ruedas.',a:'Marchanta',l:[
+['A','Pásele, pásele, ¿qué le damos?','Come on over! What can we get you?'],
+['B','¿A cómo el kilo de aguacate?','How much is a kilo of avocados?',['¿A qué hora es la junta?','Me siento mareado.']],
+['A','A sesenta, marchante, están bien bonitos.','Sixty, my friend, they\'re really nice.'],
+['B','¿Me lo deja en cincuenta?','Will you let me have it for fifty?',['Sí, tengo dos hijos.','Siga derecho dos cuadras.']],
+['A','Ándele pues, porque es usted. ¿Cuántos le pongo?','Alright then, just for you. How many should I put in?'],
+['B','Póngame un kilo, que estén maduros para hoy.','Give me a kilo, ripe for today.',['Tengo una junta a las tres.','Me encanta caminar.']],
+['A','¿Algo más? Tengo jitomate y chile serrano bien fresco.','Anything else? I have very fresh tomatoes and serrano peppers.'],
+['B','Pues sí, deme medio de jitomate.','Well yes, give me half a kilo of tomatoes.',['No, mi esposa es de Sonora.','Se cortó la llamada.']],
+['A','Son ochenta y cinco por todo.','That\'s eighty-five for everything.'],
+['B','Tenga, traigo un billete de cien.','Here, I have a hundred-peso bill.',['Hace mucho calor hoy.','¿Dónde está el probador?']],
+['A','Aquí está su cambio. ¡Que le vaya bien!','Here\'s your change. Take care!'],
+['B','Igualmente, gracias. Ahí nos vemos.','Same to you, thanks. See you around.',['De nada, soy alérgico.','Mucho gusto, me llamo Ana.']]],
+g:[['tianguis','open-air street market'],['pásele','come on in'],['marchante / marchanta','customer, or vendor (regulars call each other this)'],['¿a cómo?','how much (per unit)?'],['ándele pues','alright then'],['¿cuántos le pongo?','how many should I put in?'],['jitomate','tomato (Mexico)'],['ahí nos vemos','see you around']]},
+{t:'Llamada con la tía',set:'Tu tía te llama por teléfono antes de Navidad.',a:'Tía',l:[
+['A','¿Bueno?','Hello?'],
+['B','¿Bueno? ¿Tía? Habla Daniel.','Hello? Auntie? It\'s Daniel.',['¿Me trae la cuenta?','Sin cebolla, por favor.']],
+['A','¡Mijo! ¿Cómo estás? Hace mucho que no hablabas.','Sweetie! How are you? You haven\'t called in so long.'],
+['B','Ya sé, tía, perdón. Ha sido mucha chamba.','I know, auntie, sorry. It\'s been a lot of work.',['Está a la vuelta de la esquina.','Sí, con todo.']],
+['A','¿Y vas a venir a la posada?','And are you coming to the posada?'],
+['B','Sí, ¿qué día va a ser?','Yes, what day is it?',['No, gracias, ya pagué.','¿Tiene una talla más grande?']],
+['A','El veinte, en la casa de tu abuelita. Trae algo de tomar.','On the 20th, at your grandma\'s house. Bring something to drink.'],
+['B','Sale, llevo el ponche y unos refrescos.','Okay, I\'ll bring the punch and some sodas.',['Necesito ver a un médico.','¿Dónde puedo estacionar?']],
+['A','Ay, qué lindo. ¿Y vas a traer a tu novia?','Oh, how sweet. And will you bring your girlfriend?'],
+['B','Pues a ver si puede, le voy a preguntar.','Well, we\'ll see if she can, I\'ll ask her.',['El deducible es de quinientos.','Doble a la izquierda.']],
+['A','Bueno, mijo, te dejo. Cuídate mucho.','Okay, sweetie, I\'ll let you go. Take good care.'],
+['B','Usted también, tía. Un abrazo.','You too, auntie. Big hug.',['Igualmente, ¿cuánto le debo?','Póngame un kilo.']]],
+g:[['¿Bueno?','Hello? (answering the phone in Mexico)'],['habla …','this is … speaking'],['mijo / mija','dear, sweetie (from mi hijo / mi hija)'],['chamba','work, job'],['posada','December Christmas party'],['ponche','warm fruit punch'],['te dejo','I\'ll let you go']]},
+{t:'En el taller',set:'Llevas tu carro con el mecánico.',a:'Mecánico',l:[
+['A','¿Qué onda, jefe? ¿Qué trae el carro?','What\'s up, boss? What\'s wrong with the car?'],
+['B','Hace un ruido raro cuando freno.','It makes a weird noise when I brake.',['Tres de pastor, por fa.','Mi tía vive en Sonora.']],
+['A','A ver, déjeme checarlo. ¿Desde cuándo?','Let me check it. Since when?'],
+['B','Desde la semana pasada, más o menos.','Since last week, more or less.',['Un kilo de aguacate.','A las doce.']],
+['A','Uy, ya están bien gastadas las balatas.','Oh, the brake pads are really worn.'],
+['B','¿Y sale muy caro cambiarlas?','And is it very expensive to change them?',['¡Qué padre!','Ahí nos vemos.']],
+['A','No, como mil doscientos pesos con todo y mano de obra.','No, around 1,200 pesos including labor.'],
+['B','Órale, ¿y para cuándo me lo tiene?','Alright, and when will you have it ready?',['Póngame medio de jitomate.','Sí, tengo fiebre.']],
+['A','Para mañana en la tarde, si llegan las piezas.','Tomorrow afternoon, if the parts arrive.'],
+['B','Va, ¿me marca cuando esté listo?','Okay, will you call me when it\'s ready?',['No, soy alérgico.','Me da una Coca.']],
+['A','Claro que sí. Déjeme su número.','Of course. Leave me your number.'],
+['B','Es el seis, veintitrés… se lo apunto aquí.','It\'s six, twenty-three… I\'ll write it down for you here.',['El veinte en casa de mi abuelita.','Sin piña, por favor.']]],
+g:[['taller','auto repair shop'],['checar','to check'],['balatas','brake pads (Mexico)'],['sale caro','it comes out expensive'],['mano de obra','labor'],['¿para cuándo?','by when?'],['me marca','call me'],['piezas','parts']]},
+{t:'Planes para el sábado',set:'Un amigo te invita a ver el futbol.',a:'Amigo',l:[
+['A','¿Qué onda? ¿Qué vas a hacer el sábado?','What\'s up? What are you doing Saturday?'],
+['B','Nada, ¿por qué? ¿Qué se arma?','Nothing, why? What\'s the plan?',['Hace un ruido raro.','Desde la semana pasada.']],
+['A','Vamos a ver el partido en casa del Toño. ¿Te late?','We\'re watching the game at Toño\'s. You in?'],
+['B','¡Me late! ¿A qué hora?','I\'m in! What time?',['No, gracias, sin piña.','Sí, el kilo a sesenta.']],
+['A','Como a las seis. Cada quien lleva algo.','Around six. Everyone brings something.'],
+['B','Sale, yo llevo las botanas.','Okay, I\'ll bring the snacks.',['Yo llevo las balatas.','Le dejo mi número de póliza.']],
+['A','Chido. Y no llegues tarde como siempre, eh.','Cool. And don\'t show up late like always, huh.'],
+['B','¡No manches! Esa vez fue por el tráfico.','No way! That time it was the traffic.',['Usted también, tía.','¿Me lo deja en cincuenta?']],
+['A','Ajá, ajá. Bueno, ahí te ves.','Uh-huh, sure. Okay, see you.'],
+['B','Va, nos vemos el sábado.','Okay, see you Saturday.',['Mucho gusto, señor.','¿Cuánto le debo?']]],
+g:[['¿qué se arma?','what\'s the plan?'],['¿te late?','are you in? / do you like it?'],['me late','I\'m in, I like it'],['cada quien','everyone, each person'],['botanas','snacks'],['no manches','no way! (friendly disbelief)'],['ahí te ves','see you']]},
+{grp:'seguros',t:'Cotización nueva',set:'Una clienta quiere asegurar su camioneta. Tú eres el agente.',a:'Clienta',l:[
+['A','Buenas tardes, quiero cotizar un seguro para mi camioneta.','Good afternoon, I\'d like a quote to insure my truck.'],
+['B','Con mucho gusto. ¿Qué año y modelo es?','Gladly. What year and model is it?',['¿Hubo alguien herido?','Lo siento, su reclamo ya está cerrado.']],
+['A','Es una Tacoma 2019. La acabo de comprar.','It\'s a 2019 Tacoma. I just bought it.'],
+['B','Muy bien. ¿Me permite su licencia de manejo?','Very good. May I see your driver\'s license?',['¿Me trae la cuenta, por favor?','Su póliza ya está cancelada.']],
+['A','Sí, aquí está. ¿Cuánto me va a salir?','Yes, here it is. How much is it going to cost me?'],
+['B','Depende de la cobertura. ¿Quiere cobertura amplia o solo responsabilidad civil?','It depends on the coverage. Do you want full coverage or liability only?',['Depende del clima de mañana.','Son ochenta varos, jefe.']],
+['A','Amplia, porque todavía la estoy pagando.','Full coverage, because I\'m still paying it off.'],
+['B','Entendido. Con un deducible de quinientos dólares, le sale en ciento diez al mes.','Understood. With a $500 deductible, it comes to $110 a month.',['Entendido. Necesito reportar un choque.','Entendido, se le ponchó la llanta.']],
+['A','¿Y si subo el deducible, baja el pago?','And if I raise the deductible, does the payment go down?'],
+['B','Así es. Con mil de deducible, quedaría en noventa y cinco.','That\'s right. With a $1,000 deductible, it would be $95.',['No, el pago sube si hace frío.','Sí, la posada es el veinte.']],
+['A','Sale, me quedo con el de mil.','Okay, I\'ll go with the thousand.'],
+['B','Perfecto. Firme aquí y desde hoy ya está asegurada.','Perfect. Sign here and you\'re insured starting today.',['Perfecto, le mando una grúa.','Perfecto, quédese con el cambio.']]],
+g:[['cotizar','to get or give a quote'],['camioneta','pickup truck or SUV'],['¿cuánto me va a salir?','how much will it cost me?'],['cobertura amplia','full coverage'],['responsabilidad civil','liability coverage'],['deducible','deductible'],['me quedo con…','I\'ll take…'],['asegurado / asegurada','insured']]},
+{grp:'seguros',t:'Reportar un choque',set:'Un cliente nervioso llama después de un accidente. Tú eres el agente.',a:'Cliente',l:[
+['A','Oiga, acabo de chocar y no sé qué hacer.','Listen, I just had a crash and I don\'t know what to do.'],
+['B','Tranquilo, lo vamos a ayudar. ¿Está usted bien? ¿Hay alguien herido?','Stay calm, we\'re going to help you. Are you okay? Is anyone hurt?',['Tranquilo. ¿Qué año es su camioneta?','¿Me lo deja en cincuenta?']],
+['A','No, gracias a Dios nadie salió lastimado. Nomás fue el golpe.','No, thank God nobody got hurt. It was just the impact.'],
+['B','Qué bueno. ¿Dónde fue el accidente?','I\'m glad. Where was the accident?',['Qué bueno. ¿A qué hora cierran?','Qué bueno, ¿y de tomar?']],
+['A','En el semáforo de la avenida. El otro carro se pasó el alto.','At the traffic light on the avenue. The other car ran the red light.'],
+['B','Entiendo. ¿Tomó fotos y los datos del otro conductor?','I understand. Did you take photos and the other driver\'s information?',['Entiendo. ¿Quiere cobertura amplia?','¿Me da tres de pastor?']],
+['A','Sí, tengo fotos, su nombre, su placa y su aseguradora.','Yes, I have photos, his name, his plate and his insurance company.'],
+['B','Excelente. Ya abrí su reclamo; el número es cuatro, cinco, ocho, dos.','Excellent. I\'ve opened your claim; the number is 4582.',['Excelente, ya le cancelé la póliza.','Excelente, son ochenta y cinco por todo.']],
+['A','¿Y mi carro? No arranca, quedó todo chueco.','And my car? It won\'t start, it\'s all bent up.'],
+['B','No se preocupe, le mando una grúa ahorita mismo.','Don\'t worry, I\'ll send a tow truck right now.',['No se preocupe, ahí nos vemos el sábado.','No se preocupe, su hijo maneja bien.']],
+['A','Muchas gracias, de veras. Me quitó un peso de encima.','Thank you so much, really. That\'s a weight off my shoulders.'],
+['B','Para eso estamos. El ajustador le va a llamar hoy mismo.','That\'s what we\'re here for. The adjuster will call you today.',['Para eso estamos. Firme aquí la cotización.','De nada, ¿qué se arma el sábado?']]],
+g:[['chocar','to crash'],['salir lastimado','to get hurt'],['pasarse el alto','to run a red light or stop sign'],['aseguradora','insurance company'],['reclamo','claim'],['no arranca','it won\'t start'],['chueco','bent, crooked'],['grúa','tow truck'],['ajustador','claims adjuster'],['me quitó un peso de encima','that\'s a weight off my shoulders']]},
+{grp:'seguros',t:'Agregar a un hijo',set:'Una mamá quiere agregar a su hijo de 16 años a la póliza. Tú eres el agente.',a:'Clienta',l:[
+['A','Fíjese que mi hijo ya sacó su licencia y lo quiero agregar al seguro.','Guess what, my son just got his license and I want to add him to the insurance.'],
+['B','¡Felicidades! ¿Cuántos años tiene?','Congratulations! How old is he?',['¡Felicidades! ¿Dónde fue el choque?','¿Me regala un vaso de agua?']],
+['A','Dieciséis. Ya me anda pidiendo la troca todos los días.','Sixteen. He\'s already asking for the truck every day.'],
+['B','Ja, típico. Al agregarlo, el pago va a subir un poco.','Ha, typical. Adding him will raise the payment a bit.',['Ja, típico. Su reclamo ya está cerrado.','Ja, ¿y vas a traer a tu novia?']],
+['A','¿Cuánto más, más o menos?','About how much more?'],
+['B','Unos sesenta dólares al mes, pero hay descuentos.','About sixty dollars a month, but there are discounts.',['Unos sesenta, marchante, están bien bonitos.','Desde la semana pasada, más o menos.']],
+['A','¿Qué descuentos? Échele ganas, que la lana no alcanza.','What discounts? Do your best, money\'s tight.'],
+['B','Si saca buenas calificaciones en la escuela, le baja el precio.','If he gets good grades at school, the price goes down.',['Si saca la basura, le baja el precio.','Si llueve mañana, le baja el precio.']],
+['A','¡Ah, qué bien! Saca puro diez.','Oh, great! He gets straight A\'s.'],
+['B','Perfecto, mándeme una copia de su boleta de calificaciones.','Perfect, send me a copy of his report card.',['Perfecto, mándeme una foto del choque.','Perfecto, póngame medio de jitomate.']],
+['A','Sale, hoy en la noche se la mando por WhatsApp.','Okay, I\'ll send it tonight on WhatsApp.'],
+['B','Muy bien. Y dígale que maneje con cuidado.','Very good. And tell him to drive carefully.',['Muy bien. Y dígale que se pase el alto.','Muy bien, el ajustador va en camino.']]],
+g:[['fíjese que…','guess what… / you know what…'],['sacar la licencia','to get a license'],['troca','truck (border Spanish)'],['lana','money'],['no alcanza','it\'s not enough'],['échele ganas','do your best'],['puro diez','straight A\'s (all 10s)'],['boleta de calificaciones','report card']]},
+{grp:'seguros',t:'Viaje a México',set:'Un cliente va a manejar a Puerto Peñasco (Rocky Point). Tú eres el agente.',a:'Cliente',l:[
+['A','Oiga, vamos a ir a Rocky Point en Semana Santa. ¿Mi seguro me cubre allá?','Hey, we\'re going to Rocky Point for Easter week. Does my insurance cover me there?'],
+['B','Su póliza de aquí no es válida en México. Necesita un seguro mexicano.','Your policy here isn\'t valid in Mexico. You need Mexican insurance.',['Sí, con todo pero sin piña.','Su póliza vence el próximo mes, felicidades.']],
+['A','¿A poco? Yo pensé que sí cubría.','Really? I thought it did.'],
+['B','Es muy común pensarlo, pero si choca allá, le van a pedir una póliza mexicana.','A lot of people think so, but if you crash there, they\'ll ask for a Mexican policy.',['Es muy común, ¿quiere un jugo de naranja?','Es muy común pensarlo; la grúa ya va en camino.']],
+['A','¡Ah, caray! ¿Y dónde la saco?','Oh, wow! And where do I get it?'],
+['B','Se la puedo tramitar aquí mismo, por los días que vaya a estar.','I can arrange it for you right here, for the days you\'ll be there.',['Se la puedo tramitar en el tianguis.','Se la mando a la sierra.']],
+['A','Vamos a estar cinco días, del jueves al lunes.','We\'ll be there five days, Thursday to Monday.'],
+['B','Muy bien. ¿Me da las placas y el número de serie del carro?','Very good. Can you give me the plates and the car\'s VIN?',['Muy bien. ¿Me da su boleta de calificaciones?','Muy bien. ¿A cómo el kilo?']],
+['A','Aquí tiene. ¿Y si me paran en la carretera?','Here you go. And if they stop me on the highway?'],
+['B','Lleve la póliza impresa y en el celular, por si acaso.','Carry the policy printed and on your phone, just in case.',['Lleve botanas y refrescos, por si acaso.','No lleve nada, no pasa nada.']],
+['A','Órale, muchas gracias. Ya me quedo más tranquilo.','Great, thanks a lot. I feel much better now.'],
+['B','Con gusto. ¡Que se la pasen muy bien en la playa!','My pleasure. Have a great time at the beach!',['Con gusto. ¡Que se mejore pronto!','Con gusto, su reclamo es el cuatro, cinco, ocho, dos.']]],
+g:[['Semana Santa','Easter week, a big travel week'],['¿me cubre?','does it cover me?'],['¿a poco?','really?'],['¡ah, caray!','oh, wow!'],['tramitar','to process, arrange paperwork'],['número de serie','VIN'],['por si acaso','just in case'],['que se la pasen bien','have a good time (to a group)']]},
+{grp:'seguros',t:'Llanta ponchada',set:'Un cliente llama desde la carretera. Tú eres el agente.',a:'Cliente',l:[
+['A','¿Bueno? Se me ponchó una llanta en la carretera.','Hello? I got a flat tire on the highway.'],
+['B','¿Está en un lugar seguro, fuera del camino?','Are you somewhere safe, off the road?',['¿Está seguro que quiere cobertura amplia?','¿Está en la posada de su tía?']],
+['A','Sí, ya me orillé y prendí las intermitentes.','Yes, I pulled over and turned on my hazard lights.'],
+['B','Muy bien hecho. Tiene asistencia en el camino. ¿Dónde está exactamente?','Well done. You have roadside assistance. Where exactly are you?',['Muy bien hecho. Su hijo saca puro diez.','Muy bien hecho, ¿qué se arma?']],
+['A','En la carretera 17, como a diez millas al sur del pueblo.','On Highway 17, about ten miles south of town.'],
+['B','Perfecto. Le mando a alguien para cambiarle la llanta.','Perfect. I\'ll send someone to change your tire.',['Perfecto. Le mando la boleta por WhatsApp.','Perfecto, me quedo con el de mil.']],
+['A','¿Y como cuánto se van a tardar? Hace un frío que pela.','And about how long will they take? It\'s freezing out here.'],
+['B','Unos cuarenta minutos. Quédese dentro del carro mientras llegan.','About forty minutes. Stay inside the car until they arrive.',['Unos cuarenta minutos. Salga a caminar un rato.','Unos cuarenta pesos, jefe.']],
+['A','¿Me va a costar algo?','Is it going to cost me anything?'],
+['B','No, está incluido en su póliza. No tiene que pagar nada.','No, it\'s included in your policy. You don\'t have to pay anything.',['Sí, son ochenta varos.','No, pero necesita un seguro mexicano.']],
+['A','¡Uf, qué alivio! Mil gracias.','Phew, what a relief! Thanks a million.'],
+['B','De nada. Le mando un mensaje cuando el técnico vaya en camino.','You\'re welcome. I\'ll text you when the technician is on the way.',['De nada. Firme aquí, por favor.','De nada, ¡qué padre la sierra!']]],
+g:[['ponchar una llanta','to get a flat tire'],['orillarse','to pull over'],['intermitentes','hazard lights'],['asistencia en el camino','roadside assistance'],['hace un frío que pela','it\'s freezing cold'],['¡qué alivio!','what a relief!'],['mil gracias','thanks a million'],['en camino','on the way']]},
+{grp:'seguros',t:'Pago atrasado',set:'Un cliente recibió un aviso de cancelación. Tú eres el agente.',a:'Cliente',l:[
+['A','Buenos días. Me llegó una carta de que van a cancelar mi seguro.','Good morning. I got a letter saying you\'re going to cancel my insurance.'],
+['B','Déjeme revisar su cuenta. ¿Me da su número de póliza?','Let me check your account. Can you give me your policy number?',['Déjeme checar las balatas.','¿Me da tres de pastor?']],
+['A','Es el siete, dos, uno, nueve. Ando bien apurado.','It\'s 7219. I\'m really worried.'],
+['B','Veo que tiene un pago atrasado de este mes.','I see you have a late payment for this month.',['Veo que su hijo ya sacó la licencia.','Veo que se le ponchó la llanta.']],
+['A','Es que ando corto de lana; me bajaron las horas en la chamba.','I\'m short on money; they cut my hours at work.'],
+['B','Lo entiendo. Si paga antes del viernes, su póliza sigue activa.','I understand. If you pay before Friday, your policy stays active.',['Lo entiendo. Le mando una grúa.','Lo entiendo, ¿te late el sábado?']],
+['A','¿Y puedo cambiar el día de pago? Me queda mejor otro día.','And can I change my payment date? Another day works better for me.'],
+['B','Sí, claro. ¿Qué día le conviene más?','Yes, of course. Which day works best for you?',['Sí, podemos cambiarle la llanta.','No, ya está cancelado desde el año pasado.']],
+['A','El quince, que es cuando me pagan.','The fifteenth, that\'s when I get paid.'],
+['B','Listo, ya quedó: su pago es cada día quince.','Done, all set: your payment is on the fifteenth of each month.',['Listo, su reclamo es el cuatro, cinco, ocho, dos.','Listo, nos vemos en la playa.']],
+['A','Gracias por la paciencia, de veras.','Thanks for your patience, really.'],
+['B','Al contrario, gracias a usted por avisarnos.','Not at all, thank you for letting us know.',['Al contrario, que se mejore de la tos.','Al contrario, ¿cuánto le debo?']]],
+g:[['atrasado','late, overdue'],['andar apurado','to be worried or stressed'],['andar corto de lana','to be short on money'],['chamba','work'],['¿qué día le conviene?','which day works for you?'],['ya quedó','it\'s done, all set'],['día de pago','payday'],['al contrario','not at all (reply to thanks)']]}
+
+];
+const SIT=[
+{id:'sal',name:'Saludos y cortesía',ph:[
+['¿Cómo [está] usted?','How are you? (formal)'],['Mucho [gusto], soy Ana.','Nice to meet you, I\'m Ana.'],['¿Qué [onda]? ¿Todo bien?','What\'s up? All good? (Mexico, casual)'],['Que tenga un buen [día].','Have a good day.'],['Disculpe, no [entiendo].','Excuse me, I don\'t understand.'],['¿Puede hablar más [despacio]?','Can you speak more slowly?'],['¿Cómo se [dice] "receipt" en español?','How do you say "receipt" in Spanish?'],['Con [permiso].','Excuse me (to pass by).'],['No hay de [qué].','You\'re welcome / Don\'t mention it.'],['Nos [vemos] mañana.','See you tomorrow.']],
+read:{t:'Primer día en Guadalajara',p:'Marta llega a una oficina nueva en Guadalajara. Saluda a la recepcionista: «Buenos días, ¿cómo está usted?». La recepcionista sonríe y contesta: «Muy bien, gracias. Mucho gusto». Marta habla un poco de español, pero a veces no entiende. Entonces pregunta: «¿Puede hablar más despacio, por favor?». Al final del día, todos le dicen: «Nos vemos mañana».',q:[['¿En qué ciudad está la oficina?',['Guadalajara','Monterrey','Puebla']],['¿Qué pide Marta cuando no entiende?',['Que hablen más despacio','Un café','Un mapa']]]}},
+{id:'res',name:'Restaurante',ph:[
+['Una mesa para [dos], por favor.','A table for two, please.'],['¿Me trae la [cuenta], por favor?','Could you bring me the check, please?'],['¿Qué me [recomienda]?','What do you recommend?'],['Quiero un [jugo] de naranja.','I want an orange juice.'],['Sin [cebolla], por favor.','Without onion, please.'],['¿Está [incluida] la propina?','Is the tip included?'],['Me gustaría [pedir] los tacos al pastor.','I\'d like to order the tacos al pastor.'],['¿Me regala un vaso de [agua]?','Could I get a glass of water?'],['Está muy [rico], gracias.','It\'s delicious, thank you.'],['¿Aceptan [tarjeta]?','Do you take cards?']],
+read:{t:'Cena en la taquería',p:'Luis y Carmen van a una taquería en la Ciudad de México. Piden una mesa para dos. El mesero les recomienda los tacos al pastor. Carmen pide un jugo de naranja y sus tacos sin cebolla. La comida está muy rica. Al final, Luis pide la cuenta y pregunta si aceptan tarjeta. El mesero dice que sí, pero que la propina no está incluida.',q:[['¿Qué recomienda el mesero?',['Los tacos al pastor','Las enchiladas','La sopa']],['¿Está incluida la propina?',['No','Sí','No lo dice']]]}},
+{id:'com',name:'De compras',ph:[
+['¿Cuánto [cuesta] esto?','How much does this cost?'],['¿Tiene una talla más [grande]?','Do you have a bigger size?'],['Solo estoy [mirando], gracias.','I\'m just looking, thanks.'],['¿Me puede hacer un [descuento]?','Can you give me a discount?'],['Me lo [llevo].','I\'ll take it.'],['¿Dónde está el [probador]?','Where is the fitting room?'],['¿Me da una [bolsa], por favor?','Can I have a bag, please?'],['Quisiera [devolver] esta camisa.','I\'d like to return this shirt.'],['¿Tiene [cambio] de quinientos?','Do you have change for five hundred?'],['Está muy [caro] para mí.','It\'s too expensive for me.']],
+read:{t:'En el mercado',p:'Sofía busca una chamarra en un mercado de Lima. Le gusta una azul, pero es pequeña, así que pregunta si tienen una talla más grande. El vendedor dice que cuesta trescientos soles. «Está muy caro para mí», dice Sofía. Ella pide un descuento y el vendedor le da un precio de doscientos cincuenta. «Me la llevo», responde feliz.',q:[['¿Qué busca Sofía?',['Una chamarra','Unos zapatos','Una bolsa']],['¿Cuánto paga al final?',['250 soles','300 soles','200 soles']]]}},
+{id:'tra',name:'Direcciones y transporte',ph:[
+['¿Dónde [queda] la estación?','Where is the station?'],['Siga [derecho] dos cuadras.','Go straight for two blocks.'],['Doble a la [izquierda] en la esquina.','Turn left at the corner.'],['¿Cuánto [tarda] en llegar?','How long does it take to get there?'],['Lléveme a esta [dirección], por favor.','Take me to this address, please.'],['¿Este camión va al [centro]?','Does this bus go downtown? (Mexico: camión = bus)'],['Se me [descompuso] el carro.','My car broke down.'],['¿Dónde puedo [estacionar]?','Where can I park?'],['Está a la [vuelta] de la esquina.','It\'s around the corner.'],['¿Me [avisa] cuando lleguemos?','Will you tell me when we arrive?']],
+read:{t:'Perdido en el centro',p:'Andrés está en el centro de Hermosillo y busca la estación de camiones. Le pregunta a una señora dónde queda. Ella le dice: «Siga derecho dos cuadras y doble a la izquierda en la esquina. Está a la vuelta». Andrés pregunta cuánto tarda en llegar caminando. «Unos diez minutos», contesta la señora.',q:[['¿Qué busca Andrés?',['La estación de camiones','Un hotel','Un restaurante']],['¿Cuánto tarda caminando?',['Unos diez minutos','Una hora','Dos minutos']]]}},
+{id:'seg',name:'Oficina de seguros',ph:[
+['¿En qué le puedo [ayudar]?','How can I help you?'],['¿Tiene su [licencia] de manejo?','Do you have your driver\'s license?'],['Quiero [cotizar] un seguro de auto.','I want a quote for car insurance.'],['Su [póliza] vence el próximo mes.','Your policy expires next month.'],['¿Cuál es el [deducible]?','What is the deductible?'],['Necesito reportar un [choque].','I need to report a crash.'],['¿Hubo alguien [herido]?','Was anyone hurt?'],['El [pago] mensual es de ochenta dólares.','The monthly payment is eighty dollars.'],['Firme [aquí], por favor.','Sign here, please.'],['Le [mando] los documentos por correo.','I\'ll send you the documents by email.']],
+read:{t:'Una llamada a la agencia',p:'El señor Ramírez llama a la agencia de seguros. Dice que su póliza vence el próximo mes y quiere cotizar un seguro para su carro nuevo. La agente le pide su licencia de manejo y le explica el deducible. El pago mensual es de noventa dólares. El señor Ramírez está de acuerdo, y la agente le manda los documentos por correo para firmar.',q:[['¿Por qué llama el señor Ramírez?',['Para cotizar un seguro','Para reportar un choque','Para cancelar su póliza']],['¿Cuánto es el pago mensual?',['Noventa dólares','Ochenta dólares','Cien dólares']]]}},
+{id:'tel',name:'Teléfono y trabajo',ph:[
+['¿Bueno? ¿Quién [habla]?','Hello? Who\'s speaking? (Mexico answers with ¿Bueno?)'],['Le [marco] más tarde.','I\'ll call you later.'],['¿Me puede dar su [número]?','Can you give me your number?'],['Se [cortó] la llamada.','The call dropped.'],['Tengo una [junta] a las tres.','I have a meeting at three.'],['¿Le puedo dejar un [recado]?','Can I leave a message?'],['Ahorita le [atiendo].','I\'ll be right with you.'],['Mándeme un [mensaje] por WhatsApp.','Send me a message on WhatsApp.'],['¿A qué hora [cierran]?','What time do you close?'],['Estoy [ocupado] en este momento.','I\'m busy right now.']],
+read:{t:'Un día ocupado',p:'Daniela trabaja en una oficina en Bogotá. Su celular suena y ella contesta: «¿Aló? ¿Quién habla?». Es un cliente, pero se corta la llamada. Daniela le manda un mensaje por WhatsApp: «Le marco más tarde, tengo una junta a las tres». Después de la junta, lo llama otra vez y resuelven el problema. (En Colombia se contesta «¿Aló?»; en México, «¿Bueno?».)',q:[['¿Por qué no habla con el cliente al principio?',['Se cortó la llamada','No tiene celular','Está de vacaciones']],['¿A qué hora es la junta?',['A las tres','A las dos','A las cinco']]]}},
+{id:'sld',name:'Salud y farmacia',ph:[
+['Me [duele] la cabeza.','My head hurts.'],['Necesito ver a un [médico].','I need to see a doctor.'],['¿Tiene algo para la [tos]?','Do you have something for a cough?'],['Soy [alérgico] a la penicilina.','I\'m allergic to penicillin.'],['¿Cada cuántas [horas] lo tomo?','How many hours apart do I take it?'],['Me siento [mareado].','I feel dizzy.'],['Llame a una [ambulancia].','Call an ambulance.'],['¿Dónde está la [farmacia] más cercana?','Where is the nearest pharmacy?'],['Tengo [fiebre] desde ayer.','I\'ve had a fever since yesterday.'],['¿Necesito [receta]?','Do I need a prescription?']],
+read:{t:'En la farmacia',p:'Rosa tiene tos y fiebre desde ayer. Va a la farmacia más cercana y pregunta si tienen algo para la tos. El farmacéutico le pregunta si es alérgica a algún medicamento. Rosa dice que es alérgica a la penicilina. Él le da un jarabe y le explica cada cuántas horas lo debe tomar. «Si se siente peor, vaya a ver a un médico», le dice.',q:[['¿Desde cuándo tiene fiebre Rosa?',['Desde ayer','Desde hace una semana','Desde hoy en la mañana']],['¿A qué es alérgica Rosa?',['A la penicilina','Al jarabe','A la aspirina']]]}},
+{id:'fam',name:'Familia y plática',ph:[
+['¿De dónde [es] usted?','Where are you from?'],['Tengo dos [hijos].','I have two children.'],['Mi [esposa] es de Sonora.','My wife is from Sonora.'],['¿A qué se [dedica]?','What do you do for a living?'],['Me [encanta] vivir aquí.','I love living here.'],['Los fines de semana me gusta [caminar].','On weekends I like to go walking.'],['¿Cuántos [años] tiene?','How old are you?'],['Hace mucho [calor] hoy.','It\'s really hot today.'],['¿Qué hizo el fin de [semana]?','What did you do on the weekend?'],['¡Qué [padre]!','How cool! (Mexico)']],
+read:{t:'Plática con el vecino',p:'Don Jorge es el nuevo vecino. Es de Sonora y tiene dos hijos. Se dedica a la construcción. Hoy hace mucho calor, así que platican en la sombra. Don Jorge cuenta que los fines de semana le gusta caminar en las montañas. «¡Qué padre!», dice su vecina. «A mí también me encanta caminar».',q:[['¿De dónde es don Jorge?',['De Sonora','De Chihuahua','De Jalisco']],['¿A qué se dedica?',['A la construcción','A la medicina','A los seguros']]]}},
+{id:'not',name:'Noticias de la semana',ph:[
+['El salario [mínimo] sube el próximo año.','The minimum wage goes up next year.'],['Se pronostican [heladas] en el norte.','Frosts are forecast in the north.'],['Ayer hubo un [sismo] en Oaxaca.','Yesterday there was an earthquake in Oaxaca.'],['¿Quién va a [ganar] la final?','Who is going to win the final?'],['Hoy juega mi [equipo] favorito.','My favorite team plays today.'],['Llegaron más [turistas] este año.','More tourists arrived this year.'],['Hoy no [circula] mi carro.','My car can\'t be driven today.'],['¿Viste las [noticias] de hoy?','Did you see today\'s news?'],['Va a hacer mucho [frío] esta semana.','It\'s going to be very cold this week.'],['Según el [periódico], subió el precio.','According to the newspaper, the price went up.']],
+read:null},
+{"id": "cal", "name": "Calle · Saludos de barrio", "ph": [["¿Qué [hubo]? ¿Cómo has estado?", "Hey! How have you been?", "¿Qué hubo? (said 'quiúbo') is a classic Mexican hello."], ["¿Cómo te [va]?", "How's it going?", "Casual. Answer: 'Bien, ¿y a ti?'"], ["¿Qué [cuentas]?", "What's new?", "Literally 'what do you tell?'. It invites news."], ["¿Qué [haces]?", "What are you up to?", "A common greeting in texts too."], ["Aquí, [echándole] ganas.", "Here, giving it my all.", "A typical humble answer to '¿cómo estás?'."], ["Pues aquí, [nomás].", "Just hanging in there.", "Nomás = just (very Mexican)."], ["¡Cuánto [tiempo] sin verte!", "Long time no see!", "Use it with anyone you haven't seen in a while."], ["¿Qué [milagro]?", "What a surprise to see you!", "Literally 'what miracle?'. For someone you haven't seen in ages."], ["Saludos a tu [familia].", "Say hi to your family.", "Mexicans often send greetings to the whole family."], ["Ahí nos [vidrios].", "See ya.", "A joke on 'ahí nos vemos' (vidrios = glass, sounds like vemos)."], ["Cuídate [mucho].", "Take good care.", "A warm goodbye between friends and family."], ["Que te [vaya] bien.", "Have a good one.", "Said when someone leaves. Formal: 'que le vaya bien'."], ["¡Buen [provecho]!", "Enjoy your meal!", "Said even to strangers who are eating as you walk by."], ["Con [permiso], ya me voy.", "Excuse me, I'm heading out.", "A polite way to leave a group."], ["¿Qué [tal] tu fin?", "How was your weekend?", "Fin = fin de semana."], ["Me da [gusto] verte.", "Good to see you.", "Me da gusto = it makes me happy."], ["¡[Órale], qué sorpresa!", "Whoa, what a surprise!", "Órale has many uses: okay, wow, come on."], ["Ahí te [encargo] a los niños.", "Please look after the kids.", "Te encargo = I'm counting on you for it. Very Mexican."], ["Bienvenido, estás en tu [casa].", "Welcome, make yourself at home.", "Mexican hospitality: 'mi casa es tu casa'."], ["Al rato te [hablo].", "I'll call you later.", "Al rato = later. Hablar = to call (on the phone) in Mexico."]]},
+{"id": "chi", "name": "Calle · Modismos mexicanos", "ph": [["Está bien [chido] tu carro.", "Your car is really cool.", "Chido = cool. Bien before an adjective = really."], ["Está [padrísimo] el lugar.", "This place is awesome.", "Padrísimo = super cool (from padre)."], ["No hay [bronca].", "No problem.", "Bronca = problem or fight. 'No hay bronca' = no worries."], ["Está [cañón] el tráfico.", "The traffic is brutal.", "Cañón = tough, intense."], ["Me vale [gorro].", "I don't care.", "A softer version of a ruder phrase. Still very casual."], ["¡Qué [oso]!", "How embarrassing!", "Oso = bear, but here embarrassment. 'Hacer el oso' = to embarrass yourself."], ["Es bien [fresa].", "She's really preppy.", "Fresa = strawberry; also a posh, snobby person."], ["Ese [cuate] es mi vecino.", "That guy is my neighbor.", "Cuate = buddy, guy (from Náhuatl 'twin')."], ["Me [late] mucho la idea.", "I really like the idea.", "Latir = to beat (like a heart). 'Me late' = I like it."], ["¡[Aguas] con el perro!", "Watch out for the dog!", "Aguas = watch out! (literally 'waters')."], ["Échale [ganas].", "Give it your all.", "Classic encouragement before an exam or a hard day."], ["¡No [manches], güey!", "No way, dude!", "Friendly disbelief. Use güey only with close friends."], ["Está bien [gacho].", "That's really bad.", "Gacho = bad, mean or ugly."], ["Ya me [cayó] el veinte.", "It finally clicked.", "From old pay phones: the 20-cent coin dropped and the call went through."], ["Está de [pelos].", "It's awesome.", "De pelos = great (literally 'of hairs')."], ["Hay que [chambear].", "We've got to work.", "Chambear = to work. La chamba = job."], ["¿Me [prestas] una pluma?", "Can I borrow a pen?", "Pluma = pen in Mexico."], ["Está bien [gruesa] la fiesta.", "The party is wild.", "Grueso = intense, wild (slang)."], ["Se me [hizo] tarde.", "I'm running late.", "Literally 'it became late on me'."], ["Ni [modo], ya será otro día.", "Oh well, some other day.", "Ni modo = oh well, nothing to be done."]]},
+{"id": "tac", "name": "Calle · Puestos y antojitos", "ph": [["¿Me da unas [quesadillas]?", "Can I have some quesadillas?", "In Mexico City, quesadillas may come without cheese unless you ask!"], ["¿Con [queso] o sin queso?", "With or without cheese?", "The famous Mexico City quesadilla question."], ["Unos [tamales] de rajas, por favor.", "Some tamales with peppers, please.", "Rajas = strips of poblano pepper."], ["¿Me pone [salsa] verde?", "Can you add green salsa?", "Ask '¿pica?' first to check how hot it is."], ["¿[Pica] mucho?", "Is it very spicy?", "Careful: 'pica poquito' often means it's very hot!"], ["Un [elote] con todo.", "A corn on the cob with everything.", "Con todo = mayo, cheese, chile and lime."], ["Mejor un [esquite] en vaso.", "Better a cup of corn.", "Esquites = corn kernels served in a cup."], ["¿De qué [son] las gorditas?", "What are the gorditas filled with?", "¿De qué son? = what kind are they?"], ["Para [llevar], por favor.", "To go, please.", "'¿Para aquí o para llevar?' = for here or to go?"], ["¿Me regala una [servilleta]?", "Could I get a napkin?", "Me regala = could you give me (polite, not a real gift)."], ["Póngale [limón].", "Add some lime.", "Limón in Mexico is the small green lime."], ["Un [agua] de horchata.", "A horchata (rice drink).", "Aguas frescas: horchata, jamaica, tamarindo."], ["¿Cuánto es de [todo]?", "How much for everything?", "Ask this when you're done eating at a stand."], ["Otro de [pastor], por fa.", "Another al pastor, please.", "Pastor = marinated pork cooked on a spit."], ["¿Tiene [tortillas] de harina?", "Do you have flour tortillas?", "Flour tortillas are typical in the north; corn in the center and south."], ["Están bien [sabrosos].", "They're really tasty.", "Sabroso = tasty, flavorful."], ["Me echo unas [flautas].", "I'll have some flautas.", "Echarse = to eat (casual). Flautas = rolled fried tacos."], ["¿Ya [cerraron]?", "Are you closed already?", "Cerrar = to close."], ["Un [champurrado] calientito.", "A nice warm champurrado.", "Champurrado = chocolate corn drink, great with tamales."], ["Pásele, [güerito].", "Come on in, buddy.", "Vendors call customers güero/güerito (light-skinned) as a friendly term."]]},
+{"id": "mov", "name": "Calle · Camión, metro y taxi", "ph": [["¿Este camión pasa por la [central]?", "Does this bus go by the bus terminal?", "La central (de autobuses) = main bus terminal."], ["¡Bajan en la [esquina]!", "Getting off at the corner!", "Shout this to the driver on a pesero (minibus)."], ["¿Cuánto es el [pasaje]?", "How much is the fare?", "El pasaje = the fare."], ["Súbase, hay [lugar].", "Get on, there's room.", "Lugar = space, seat."], ["Se [subió] mucha gente.", "A lot of people got on.", "Subirse = to get on. Bajarse = to get off."], ["Hágase para [atrás], por favor.", "Move to the back, please.", "Hacerse para atrás = to move back."], ["¿Me deja en la [parada]?", "Can you drop me at the stop?", "La parada = the stop."], ["Pídete un [Uber].", "Get yourself an Uber.", "Ride apps are popular, and often safer than hailing a street taxi."], ["¿Me lleva al [aeropuerto]?", "Can you take me to the airport?", "Llevar = to take someone somewhere."], ["Está bien [lleno] el metro.", "The metro is really packed.", "Lleno = full. Rush hour in the CDMX metro is intense!"], ["Vamos a [transbordar] en Pino Suárez.", "We'll transfer at Pino Suárez.", "Transbordar = to change lines."], ["Ya me [pasé] de mi parada.", "I missed my stop.", "Pasarse = to go past."], ["Agárrese bien, que [frena] feo.", "Hold on tight, he brakes hard.", "Feo = ugly; here 'badly, roughly'."], ["¿Cuánto me [cobra] a Polanco?", "How much to Polanco?", "Agree on the price before getting into a street taxi."], ["Hay mucho [tráfico] en Insurgentes.", "There's a lot of traffic on Insurgentes.", "Insurgentes is one of the longest avenues in Mexico City."], ["¿Dónde [recargo] la tarjeta?", "Where do I top up the card?", "Transit cards are recharged at machines in stations."], ["El [pesero] va hasta Tlalpan.", "The minibus goes all the way to Tlalpan.", "Pesero or micro = minibus; named from when it cost one peso."], ["Aquí [bájeme], por favor.", "Let me off here, please.", "Bajar a alguien = to let someone off."], ["Mejor nos [vamos] caminando.", "Let's just walk.", "Irse caminando = to go on foot."], ["Está a dos [cuadras].", "It's two blocks away.", "Una cuadra = a city block."]]},
+{"id": "ani", "name": "Calle · Ánimo y emociones", "ph": [["Ando bien [contento].", "I'm really happy.", "Andar + adjective = to be (lately). Very Mexican."], ["Ando [bajoneado].", "I'm feeling down.", "Un bajón = a slump."], ["Me dio mucho [coraje].", "It made me really mad.", "In Mexico coraje = anger, not courage!"], ["Ya me [hartó].", "I'm fed up with it.", "Hartar = to get sick of something."], ["Me da [flojera].", "I can't be bothered.", "La flojera = laziness."], ["Me muero de [nervios].", "I'm so nervous.", "Literally 'I'm dying of nerves'."], ["¡Qué [emoción]!", "How exciting!", "Emoción = excitement."], ["Me dio [pena].", "I felt embarrassed.", "In Mexico pena often means embarrassment (it can also mean sorrow)."], ["Estoy [agüitado].", "I'm bummed.", "Agüitado = sad, down (northern Mexico)."], ["Me cae [bien] tu hermano.", "I like your brother.", "Caer bien / mal = to like / dislike a person."], ["Me cae [gordo].", "I can't stand him.", "Literally 'he falls fat on me'."], ["Estoy [feliz] de la vida.", "I'm happy as can be.", "Literally 'happy with life'."], ["No te [agüites].", "Cheer up.", "Agüitarse = to get down. Northern Mexican."], ["Me [espanté] bien feo.", "I got really scared.", "Espantarse = to get scared."], ["Ando de [malas].", "I'm in a bad mood.", "Andar de malas = to be grumpy."], ["Ando de [buenas].", "I'm in a good mood.", "The opposite of 'ando de malas'."], ["Me puse bien [rojo].", "I turned bright red.", "Ponerse rojo = to blush."], ["Me [preocupa] mi mamá.", "I'm worried about my mom.", "Preocupar = to worry."], ["Estoy [orgulloso] de ti.", "I'm proud of you.", "A woman says orgullosa."], ["Te [extraño] un montón.", "I miss you so much.", "Extrañar = to miss (Mexico). Un montón = a lot."]]},
+{"id": "ple", "name": "Calle · Pláticas y chismes", "ph": [["¿Ya te [enteraste]?", "Did you hear?", "Enterarse = to find out. The classic gossip opener."], ["Te voy a contar un [chisme].", "I'm going to tell you some gossip.", "Chisme = gossip. Chismoso = gossipy."], ["¡No me [digas]!", "You don't say!", "Real surprise, or teasing."], ["¿Y luego, qué [pasó]?", "And then what happened?", "Keeps the story going."], ["Me [platicaron] que se casa.", "They told me she's getting married.", "Platicar = to chat (Mexico)."], ["Eso dicen las [malas] lenguas.", "That's what the gossips say.", "Literally 'bad tongues'."], ["No le [cuentes] a nadie.", "Don't tell anyone.", "Contar = to tell."], ["¿En [serio]?", "Seriously?", "Very common reaction."], ["Te lo [juro].", "I swear.", "Jurar = to swear (a promise)."], ["¡Qué [chismoso] eres!", "You're such a gossip!", "Chismosa for a woman."], ["Ya ni me [acuerdo].", "I don't even remember anymore.", "Acordarse = to remember."], ["¿Cómo [crees]?", "No way!", "Literally 'how do you believe?'. Very common."], ["¿A [poco]?", "Really?", "Classic Mexican surprise."], ["Ya [sabía] yo.", "I knew it.", "Said with a smile when the gossip confirms a suspicion."], ["Está de [moda].", "It's trendy.", "Estar de moda = to be in fashion."], ["Me quedé con el [ojo] cuadrado.", "I was stunned.", "Literally 'with a square eye'."], ["Échame la [mano] con esto.", "Give me a hand with this.", "Echar la mano = to help."], ["Ya [estuvo] de plática, a trabajar.", "Enough chatting, back to work.", "Ya estuvo = that's enough."], ["La [neta], no sé.", "Honestly, I don't know.", "La neta = the truth, honestly."], ["Luego te [cuento].", "I'll tell you later.", "Luego = later (in Mexico)."]]},
+{"id": "fie", "name": "Calle · Fiesta y fin de semana", "ph": [["¿Qué [planes] para el fin?", "What are your plans for the weekend?", "El fin = el fin de semana."], ["Vamos a hacer una [carnita] asada.", "We're having a barbecue.", "Carne asada = Sunday barbecue, a northern Mexico tradition."], ["Trae unas [chelas].", "Bring some beers.", "Chela = beer (slang)."], ["Una [michelada], por favor.", "A michelada, please.", "Beer with lime, salt and sauces."], ["¡Arriba, abajo, al centro y pa' [dentro]!", "Up, down, to the middle and down the hatch!", "A classic Mexican toast."], ["Se puso buena la [fiesta].", "The party got really good.", "Ponerse bueno = to get good."], ["Vamos a [echar] la reta.", "Let's play a pickup game.", "La reta = a friendly match (soccer, basketball)."], ["¿Quién [pone] la música?", "Who's in charge of the music?", "Poner música = to play music."], ["Ponle una de [banda].", "Put on some banda music.", "Banda = brass music from Sinaloa."], ["Ya me voy, que mañana [madrugo].", "I'm leaving, I have to get up early.", "Madrugar = to get up very early."], ["Me [desvelé] mucho.", "I stayed up really late.", "Desvelarse = to stay up late."], ["Traigo una [cruda] terrible.", "I have a terrible hangover.", "La cruda = hangover in Mexico."], ["¿Quién [trae] el hielo?", "Who's bringing the ice?", "Traer = to bring."], ["Vamos a la [playa] en Semana Santa.", "We're going to the beach for Easter week.", "Semana Santa is the busiest beach week of the year."], ["Hay que [cooperar] para la comida.", "We need to chip in for the food.", "La cooperacha = pooling money."], ["Nos vemos en el [antro].", "See you at the club.", "Antro = nightclub."], ["Me sacaron a [bailar].", "They asked me to dance.", "Sacar a bailar = to ask someone to dance."], ["¡Se armó el [relajo]!", "The party really got going!", "Relajo = fun chaos."], ["Hay [pozole] en casa de mi tía.", "There's pozole at my aunt's.", "Pozole = hominy stew, a party classic."], ["Estuvo de [poca].", "It was amazing.", "Short for a ruder phrase. Fine with friends, not at work."]]},
+{"id": "cas", "name": "Calle · En casa y en familia", "ph": [["¡Ya está la [comida]!", "Lunch is ready!", "La comida = the main midday meal (around 2 to 4 pm)."], ["Lávate las [manos].", "Wash your hands.", "Lavarse = to wash (yourself)."], ["¿Ya hiciste la [tarea]?", "Did you do your homework?", "La tarea = homework."], ["Apaga la [luz].", "Turn off the light.", "Apagar = to turn off. Prender = to turn on."], ["Tiende tu [cama].", "Make your bed.", "Tender la cama = to make the bed."], ["Mi [jefa] me regañó.", "My mom scolded me.", "Jefa / jefe = mom / dad (slang)."], ["Mi [suegra] viene a comer.", "My mother-in-law is coming for lunch.", "Suegro / suegra = father / mother-in-law."], ["Ayúdame a [levantar] la mesa.", "Help me clear the table.", "Levantar la mesa = to clear the table."], ["¿Quién se [acabó] la leche?", "Who finished the milk?", "Acabarse algo = to finish something off."], ["¡Ya [llegué]!", "I'm home!", "Said when you walk in the door."], ["Bájale a la [tele].", "Turn down the TV.", "Bajarle = to turn down. Súbele = turn it up."], ["Pásame el [control].", "Pass me the remote.", "El control = TV remote in Mexico."], ["Ve a la [tienda] por tortillas.", "Go to the store for tortillas.", "Ir por = to go get."], ["Mi [abuelita] hace los mejores tamales.", "My grandma makes the best tamales.", "Abuelita = grandma (affectionate)."], ["Se fue el [agua].", "The water's out.", "Water cuts happen in some areas."], ["Hay que [barrer] el patio.", "We need to sweep the patio.", "Barrer = to sweep."], ["¿Dónde [dejaste] las llaves?", "Where did you leave the keys?", "Dejar = to leave something."], ["Mi [chamaco] ya camina.", "My kid is already walking.", "Chamaco = kid, boy."], ["Ponte un [suéter].", "Put on a sweater.", "Every Mexican mom's favorite advice."], ["Que [descanses].", "Rest well.", "A warm good night."]]},
+{"id": "pro", "name": "Calle · Problemas y quejas", "ph": [["Se me [acabó] la pila.", "My battery died.", "La pila = battery (also for phones) in Mexico."], ["No hay [señal].", "There's no signal.", "Also 'no hay cobertura'."], ["Me cobraron de [más].", "They overcharged me.", "De más = too much, extra."], ["Está [cerrado] por inventario.", "It's closed for inventory.", "A common sign on store doors."], ["Se fue la [luz].", "The power went out.", "La luz = electricity (casual)."], ["La fila está [eterna].", "The line is endless.", "Eterno = eternal."], ["Me dejaron [plantado].", "I got stood up.", "Literally 'they left me planted'."], ["Ya [valió].", "Well, that's ruined.", "Short for a ruder phrase. It means it's over, it failed."], ["No me [alcanza] el dinero.", "I don't have enough money.", "Alcanzar = to be enough."], ["Hay [baches] por todos lados.", "There are potholes everywhere.", "Un bache = a pothole."], ["Me [perdí].", "I got lost.", "Perderse = to get lost."], ["Está [descompuesto] el elevador.", "The elevator is broken.", "Descompuesto = broken, out of order."], ["Llegó [tarde] el pedido.", "The order arrived late.", "El pedido = the order."], ["No [sirve] el cajero.", "The ATM doesn't work.", "No sirve = it doesn't work (Mexico)."], ["Me [mojé] todo.", "I got soaked.", "Mojarse = to get wet."], ["Me [quedé] sin gasolina.", "I ran out of gas.", "Quedarse sin = to run out of."], ["Está [carísimo] todo.", "Everything is so expensive.", "-ísimo = super."], ["Nos tocó [esperar] dos horas.", "We had to wait two hours.", "Tocar = to be your turn, or your bad luck."], ["Qué [lata].", "What a pain.", "Dar lata = to bother someone."], ["¿Qué le [hacemos]?", "What can you do?", "Resigned acceptance."]]},
+{"id": "tie", "name": "Calle · Tiendita y mercado", "ph": [["¿Me da [cambio], porfa?", "Can you give me change, please?", "Small stores often lack change for big bills."], ["Un [refresco] de dos litros.", "A two-liter soda.", "Refresco = soda."], ["Me da un [kilo] de tortillas.", "A kilo of tortillas, please.", "Tortillas are sold by weight at the tortillería."], ["¿A cómo el [aguacate]?", "How much are the avocados?", "¿A cómo? = how much per unit or per kilo?"], ["¿Me lo da más [barato]?", "Can you give it to me cheaper?", "Haggling is normal at markets, not in stores."], ["Le doy cien y [quedamos].", "I'll give you a hundred and we're good.", "Quedar = to agree on something."], ["¿Le [pongo] algo más?", "Anything else?", "Vendors also say '¿qué más le pongo?'."], ["Ya [nada] más, gracias.", "That's all, thanks.", "Nada más = nothing else."], ["¿Tiene [papitas]?", "Do you have chips?", "Papitas = potato chips."], ["¿Me regala una [bolsita]?", "Could I get a little bag?", "-ita makes things small and polite."], ["Le [encargo] el pan.", "Please save me some bread.", "Encargar = to ask someone to keep or do something for you."], ["Fíamelo, mañana te [pago].", "Put it on my tab, I'll pay you tomorrow.", "Fiar = to give credit. An old corner-store custom."], ["¿Aceptan [transferencia]?", "Do you take bank transfers?", "Many small shops now take transfers."], ["Ese mango está bien [maduro].", "That mango is really ripe.", "Maduro = ripe."], ["Déme medio de [jamón].", "Give me half a kilo of ham.", "Medio = half a kilo."], ["¿Está [fresco] el pescado?", "Is the fish fresh?", "Fresco = fresh."], ["Pruebe, [güerita], sin compromiso.", "Have a taste, miss, no obligation.", "Vendors offer samples: 'pruébele'."], ["Se me [olvidó] la cartera.", "I forgot my wallet.", "Se me olvidó = I forgot (it slipped my mind)."], ["Al rato [regreso].", "I'll be back in a bit.", "Al rato = in a while."], ["Gracias, [marchante].", "Thanks, friend.", "Marchante = regular customer or vendor."]]},
+{"id": "des", "name": "Menú · Desayunos", "ph": [["Quiero unos [chilaquiles] verdes.", "I'd like green chilaquiles.", "Fried tortilla chips simmered in green salsa, topped with cream, cheese and onion."], ["¿Me trae unos [huevos] rancheros?", "Can I get huevos rancheros?", "Fried eggs on tortillas covered in red salsa."], ["Unos huevos a la [mexicana], por favor.", "Mexican-style scrambled eggs, please.", "Scrambled with tomato, onion and chile: the colors of the flag."], ["Unas [enfrijoladas] con queso.", "Enfrijoladas with cheese.", "Tortillas dipped in bean sauce, folded and topped with cheese and cream."], ["Me da unos [molletes].", "I'll have molletes.", "Open rolls with refried beans and melted cheese, topped with pico de gallo."], ["Un [jugo] verde, por favor.", "A green juice, please.", "Usually nopal, celery, pineapple and orange. A popular healthy breakfast."], ["¿Tienen [hotcakes]?", "Do you have pancakes?", "In Mexico pancakes are called hotcakes."], ["Una orden de [machaca] con huevo.", "An order of machaca with egg.", "Shredded dried beef scrambled with egg, typical of the north (Sonora!)."], ["Unos huevos [divorciados].", "Divorced eggs.", "Two fried eggs, one with red salsa and one with green, separated by beans."], ["¿Me trae un [café] de olla?", "Can I get a café de olla?", "Coffee brewed in a clay pot with cinnamon and piloncillo (raw cane sugar)."], ["Un pan [dulce] para acompañar.", "A sweet bread on the side.", "Pan dulce = Mexican pastries: conchas, cuernos, orejas…"], ["Una [concha] de chocolate.", "A chocolate concha.", "A round sweet bun with a shell-patterned sugar topping."], ["Un plato de [fruta] con granola.", "A plate of fruit with granola.", "Often served with yogurt and honey."], ["¿El [paquete] incluye café y jugo?", "Does the combo include coffee and juice?", "Breakfast paquetes usually include juice, coffee and bread."], ["Unas [tortillas] de maíz aparte.", "Some corn tortillas on the side.", "Aparte = on the side."], ["Unos [frijoles] refritos.", "Some refried beans.", "Refritos = mashed and fried (only once, despite the name!)."], ["Un [atole] de vainilla.", "A vanilla atole.", "A warm, thick corn drink."], ["¿Me pone [crema] y queso?", "Can you add cream and cheese?", "Mexican crema is thinner and tangier than sour cream."], ["Una [torta] de tamal.", "A tamal sandwich.", "Also called guajolota: a tamal inside a bolillo roll. A Mexico City breakfast classic."], ["Los huevos [estrellados], por favor.", "Fried eggs, please.", "Estrellados = fried. Revueltos = scrambled."]]},
+{"id": "ant", "name": "Menú · Tacos y antojitos", "ph": [["Una orden de tacos de [suadero].", "An order of suadero tacos.", "Suadero = soft, thin beef cut cooked in fat. A Mexico City favorite."], ["Tres de [carnitas], por favor.", "Three carnitas, please.", "Pork slow-cooked in lard, from Michoacán."], ["Unos tacos de [barbacoa].", "Some barbacoa tacos.", "Lamb or beef slow-cooked in an earth pit. A weekend favorite."], ["Unos tacos de [cochinita] pibil.", "Cochinita pibil tacos.", "Yucatán pork marinated in achiote and sour orange."], ["Una orden de [sopes].", "An order of sopes.", "Thick corn bases with a pinched rim, topped with beans, meat, cream and cheese."], ["Unos [tlacoyos] de frijol.", "Bean tlacoyos.", "Oval masa cakes stuffed with beans, topped with nopales and cheese."], ["Unas [enchiladas] suizas.", "Swiss enchiladas.", "Enchiladas in creamy green salsa with melted cheese. Not Swiss at all!"], ["Unas [tostadas] de tinga.", "Chicken tinga tostadas.", "Shredded chicken in chipotle-tomato sauce on a crispy tortilla."], ["Un [huarache] con bistec.", "A huarache with steak.", "A long oval masa base, named after the sandal."], ["Unos tacos de [canasta].", "Basket tacos.", "Steamed tacos sold from a basket on a bicycle, usually in the morning."], ["Unos tacos [dorados].", "Some crispy tacos.", "Dorados = rolled and fried until golden."], ["Una [gringa] de pastor.", "A gringa al pastor.", "A flour tortilla with al pastor meat and melted cheese."], ["Unas [gorditas] de chicharrón.", "Gorditas with chicharrón.", "Stuffed thick masa pockets. Chicharrón prensado = pressed pork crackling."], ["Un tamal [oaxaqueño].", "An Oaxacan tamal.", "Wrapped in banana leaf, often filled with mole."], ["Unos [chiles] toreados.", "Some blistered chiles.", "Chiles fried until blistered, served on the side. Hot!"], ["Un [pambazo], por favor.", "A pambazo, please.", "A roll dipped in guajillo sauce, filled with potato and chorizo."], ["Unas [quesadillas] de flor de calabaza.", "Squash blossom quesadillas.", "Flor de calabaza = squash blossom, a delicate filling."], ["Unos tacos de [birria] con consomé.", "Birria tacos with broth.", "Spiced stewed goat or beef from Jalisco. Dip the taco in the consomé!"], ["¿Qué [salsas] tienen?", "What salsas do you have?", "Roja, verde, de molcajete, habanero…"], ["Una orden de [guacamole] con totopos.", "An order of guacamole with chips.", "Totopos = tortilla chips."]]},
+{"id": "pla", "name": "Menú · Platos fuertes y sopas", "ph": [["El [mole] poblano, por favor.", "The mole poblano, please.", "A rich sauce of chiles, chocolate and spices, from Puebla."], ["Unos chiles en [nogada].", "Chiles en nogada.", "Stuffed poblano with walnut cream and pomegranate. In season August to September."], ["Un [pozole] rojo grande.", "A large red pozole.", "Add lettuce, radish, oregano and lime yourself."], ["Una sopa de [tortilla].", "A tortilla soup.", "Also called sopa azteca: tomato broth, fried tortilla strips, avocado and cheese."], ["Un [caldo] de pollo.", "A chicken soup.", "Caldo = broth. A Mexican grandma's cure for everything."], ["La [arrachera] con guarnición.", "The skirt steak with sides.", "Arrachera = marinated skirt steak."], ["Una [carne] asada a la tampiqueña.", "Carne asada Tampico-style.", "Steak served with an enchilada, beans, rice and guacamole."], ["El [pescado] a la veracruzana.", "Veracruz-style fish.", "Fish in tomato sauce with olives, capers and chiles."], ["Unos [camarones] al mojo de ajo.", "Garlic shrimp.", "Al mojo de ajo = in garlic butter."], ["Un [coctel] de camarón.", "A shrimp cocktail.", "Served cold with tomato sauce, avocado and onion, with crackers."], ["Un [ceviche] de pescado.", "A fish ceviche.", "Raw fish cured in lime juice. Common on the coasts."], ["¿Cuál es la [sopa] del día?", "What's the soup of the day?", "Set lunch menus start with a soup."], ["Con arroz a la [mexicana].", "With Mexican rice.", "Red rice cooked with tomato."], ["Unas [milanesas] de res.", "Breaded beef cutlets.", "Milanesa = breaded cutlet, very common."], ["Un [pollo] en salsa verde.", "Chicken in green salsa.", "Salsa verde = tomatillo and green chile sauce."], ["Una [comida] corrida, por favor.", "The set lunch, please.", "A cheap daily menu: soup, rice, main, drink and dessert."], ["Unos [nopales] asados.", "Grilled cactus paddles.", "Nopal = prickly pear cactus. Tastes a bit like green beans."], ["Un [menudo] para la cruda.", "A menudo for the hangover.", "Tripe soup, the famous Sunday-morning hangover cure."], ["La [cecina] con frijoles.", "The cecina with beans.", "Thin, salted dried beef from Morelos."], ["¿Qué [guarnición] trae?", "What does it come with?", "Guarnición = side dish."]]},
+{"id": "beb", "name": "Menú · Bebidas", "ph": [["Un agua de [jamaica].", "A hibiscus water.", "A sweet iced drink made from hibiscus flowers. Deep red."], ["Un agua de [tamarindo].", "A tamarind water.", "Sweet and tangy."], ["Una [horchata] grande.", "A large horchata.", "A sweet rice and cinnamon drink."], ["Un [licuado] de plátano.", "A banana smoothie.", "Licuado = smoothie made with milk."], ["Un [tepache], por favor.", "A tepache, please.", "A lightly fermented pineapple drink. Refreshing and cheap."], ["Un agua [mineral] con limón.", "A sparkling water with lime.", "Agua mineral = sparkling water."], ["Una [chela] bien fría.", "A really cold beer.", "Chela = beer (slang)."], ["Un [mezcal] con naranja.", "A mezcal with orange.", "Sipped with orange slices and sal de gusano (worm salt)."], ["Un [tequila] derecho.", "A straight tequila.", "Derecho = neat. Often served with sangrita on the side."], ["Una [margarita] de mango.", "A mango margarita.", "Frozen or on the rocks: 'frappé' or 'en las rocas'."], ["Una [paloma], por favor.", "A paloma, please.", "Tequila with grapefruit soda, Mexico's favorite tequila cocktail."], ["Un [chocolate] caliente.", "A hot chocolate.", "Mexican hot chocolate has cinnamon and is whisked frothy."], ["Un [café] americano.", "An americano coffee.", "Ask for 'con leche' if you want milk."], ["¿Tienen [refrescos] de vidrio?", "Do you have sodas in glass bottles?", "Many say Mexican soda in glass tastes better (cane sugar)."], ["Un [vaso] con hielo, por favor.", "A glass with ice, please.", "Un vaso = a glass."], ["Sin [hielo], por favor.", "No ice, please.", "Restaurants use purified ice, but street stands may not."], ["Una [cerveza] oscura.", "A dark beer.", "Clara = light, oscura = dark."], ["Un [pulque] curado de guayaba.", "A guava-flavored pulque.", "Pulque = ancient fermented agave sap. Curado = blended with fruit."], ["Una [limonada] mineral.", "A sparkling limeade.", "Mineral = made with sparkling water. Natural = still."], ["Otra [ronda], por favor.", "Another round, please.", "Una ronda = a round of drinks."]]},
+{"id": "pos", "name": "Menú · Postres y panes", "ph": [["Unos [churros] con chocolate.", "Churros with hot chocolate.", "Fried dough sticks rolled in sugar, for dipping."], ["Un [flan] napolitano.", "A flan.", "Creamy caramel custard, the classic Mexican dessert."], ["Un pastel de tres [leches].", "A tres leches cake.", "Sponge cake soaked in three kinds of milk."], ["Un [arroz] con leche.", "Rice pudding.", "With cinnamon, sometimes raisins."], ["Una [rosca] de Reyes.", "A Kings' Day cake.", "Eaten on January 6. Find the baby figurine and you buy the tamales on February 2!"], ["Un pan de [muerto].", "A pan de muerto.", "Sweet bread for Day of the Dead (Oct–Nov) with bone-shaped decorations."], ["Unas crepas de [cajeta].", "Cajeta crepes.", "Cajeta = goat's milk caramel from Celaya."], ["Una [nieve] de limón.", "A lime sorbet.", "Nieve = sorbet (water-based). Helado = ice cream (milk-based)."], ["Una [paleta] de mango con chile.", "A mango ice pop with chile.", "Paletas from a paletería, often sprinkled with chile powder."], ["Unos [buñuelos] con piloncillo.", "Buñuelos with syrup.", "Crispy fried dough discs, a Christmas favorite."], ["Unas [galletas] de nata.", "Cream cookies.", "Galletas = cookies."], ["Un [bolillo], por favor.", "A bread roll, please.", "A crusty white roll. Also a folk remedy for scares and hangovers!"], ["Un [cuernito] de mantequilla.", "A butter croissant.", "Cuerno = the Mexican croissant."], ["Una [oreja] de hojaldre.", "A palmier.", "An ear-shaped puff pastry."], ["Unas [marquesitas].", "Marquesitas.", "Crispy rolled crepes with Edam cheese and Nutella, from Yucatán."], ["Un [mazapán] de cacahuate.", "A peanut marzipan.", "The famous crumbly candy that breaks if you look at it!"], ["Unos [chongos] zamoranos.", "Chongos zamoranos.", "Sweet milk curds in syrup with cinnamon, from Michoacán."], ["Una [jericalla].", "A jericalla.", "Guadalajara custard with a burnt top, like crème brûlée."], ["¿Qué [postres] tienen?", "What desserts do you have?", "Ask the waiter: often not on the menu."], ["Para mí, solo un [cafecito].", "Just a little coffee for me.", "-ito makes it small and friendly."]]}
+];
+const PAR=[
+{t:'El sábado con los compas',en:'A Saturday barbecue with friends.',s:['El sábado en la mañana me marcó el Toño para invitarme a una carne asada.','Le dije que sí, pero primero tenía que pasar al súper por unas chelas.','Llegué como a las tres y el carbón ya estaba bien prendido.','Al final nos quedamos platicando hasta bien noche; estuvo bien chido.'],
+g:[['marcar','to call (on the phone)'],['carne asada','backyard barbecue'],['chelas','beers'],['bien prendido','really lit, going strong'],['platicar','to chat'],['bien chido','really cool']]},
+{t:'Un lunes pesado',en:'A rough Monday morning on the way to work.',s:['El lunes me levanté tarde porque no sonó la alarma.','Salí de volada, pero había un tráfico de aquellos en el Periférico.','Cuando por fin llegué a la chamba, mi jefe ya estaba en la junta.','Ni modo, le pedí una disculpa y me puse a trabajar.'],
+g:[['de volada','in a rush, right away'],['de aquellos','huge, epic'],['chamba','work, job'],['junta','meeting'],['ni modo','oh well, nothing to be done']]},
+{t:'Tacos de noche',en:'Late-night tacos at the corner stand.',s:['Anoche como a las once me dio un hambre bien cañón.','Me lancé al puesto de la esquina por unos tacos de suadero.','El taquero me preguntó si los quería con todo y le dije que sí.','Me eché cinco tacos y quedé bien a gusto.'],
+g:[['cañón','intense, extreme'],['lanzarse','to head over'],['puesto','street stand'],['con todo','with cilantro and onion'],['echarse','to eat, to down'],['a gusto','satisfied, comfortable']]},
+{t:'La posada de la oficina',en:'The office Christmas party.',s:['Este año la posada de la oficina fue el viernes en la noche.','Primero rompimos la piñata y todos se aventaron por los dulces.','Luego cenamos pozole y tomamos ponche calientito.','Ya tarde, todos se pusieron a bailar y la neta estuvo padrísimo.'],
+g:[['posada','December Christmas party'],['aventarse','to dive in, go for it'],['pozole','hominy stew'],['calientito','nice and warm'],['la neta','honestly, for real'],['padrísimo','super cool']]},
+{t:'Se descompuso el carro',en:'Car trouble on the way home.',s:['Iba rumbo a la casa cuando el carro empezó a hacer un ruido bien raro.','Me orillé y le hablé a mi compadre, que sabe de mecánica.','Llegó en veinte minutos, le echó un ojo y me dijo que era la batería.','Le pasamos corriente con unos cables y ya pude llegar a la casa.'],
+g:[['rumbo a','heading to'],['orillarse','to pull over'],['compadre','close friend (also godfather of your child)'],['echar un ojo','to take a look'],['pasar corriente','to jump-start']]},
+{t:'Domingo de tianguis',en:'Sunday shopping at the street market.',s:['El domingo temprano fuimos al tianguis con mi suegra.','Ella regateó un buen con el marchante de la fruta.','Al final le dejaron el kilo de aguacate en cuarenta varos.','De regreso nos echamos unos tamales con atole, bien sabrosos.'],
+g:[['tianguis','street market'],['regatear','to haggle'],['un buen','a lot'],['marchante','vendor or regular customer'],['varos','pesos'],['atole','warm corn drink']]},
+{t:'Los quince de mi sobrina',en:'A quinceañera party.',s:['Mi sobrina cumplió quince años y le hicieron una fiesta en un salón.','Llegamos tarde porque mi esposa no encontraba sus zapatos.','Cuando entramos, ya estaban bailando el vals. ¡Qué oso!','Después la banda se puso bien buena y bailamos hasta la madrugada.'],
+g:[['los quince','15th birthday party'],['salón','event hall'],['¡qué oso!','how embarrassing!'],['ponerse buena','to get really good (a party, music)'],['madrugada','early morning hours']]},
+{t:'Ahorita vengo',en:'A friend who said he would be right back.',s:['Mi compa me dijo: «Ahorita vengo, voy a la tienda».','Pasó media hora y el güey no regresaba.','Le mandé un WhatsApp para ver qué onda.','Me contestó que se encontró a su prima y se quedó echando chisme.'],
+g:[['compa','buddy'],['ahorita','in a bit (could be now, could be much later)'],['güey','dude (only with friends)'],['¿qué onda?','what is going on?'],['echar chisme','to gossip']]},
+{t:'Un aguacero',en:'Caught in a sudden rainstorm.',s:['En la tarde se soltó un aguacero de esos que inundan la calle.','Yo andaba sin sombrilla y me empapé todito.','Me metí a una tiendita a esperar a que bajara el agua.','Ya cuando paró, me fui a la casa muerto de frío.'],
+g:[['aguacero','downpour'],['sombrilla','umbrella (Mexico)'],['empaparse','to get soaked'],['todito','completely'],['tiendita','corner store'],['muerto de frío','freezing']]},
+{t:'Un cliente apurado',en:'A worried customer at the insurance office.',s:['Un señor llegó a la oficina bien apurado porque su seguro vencía ese día.','Le dije: «No se preocupe, ahorita lo checamos».','Revisé su póliza y en cinco minutos le hice el pago de la renovación.','Se fue bien contento y me dijo: «Usted sí es a todo dar».'],
+g:[['apurado','worried, in a hurry'],['vencer','to expire'],['checar','to check'],['renovación','renewal'],['a todo dar','great, awesome']]},
+{t:'Fin de semana en la playa',en:'A weekend trip to Rocky Point.',s:['Nos fuimos a Rocky Point el viernes saliendo de la chamba.','El sábado nos la pasamos en la playa echando relajo con los primos.','El domingo regresamos bien quemados por el sol, pero felices.'],
+g:[['saliendo de','right after leaving'],['pasársela','to spend the time'],['echar relajo','to goof around, have fun'],['quemado','sunburned']]},
+{t:'La chamarra nueva',en:'Bargaining for a jacket downtown.',s:['Ayer vi una chamarra bien padre en el centro, pero estaba carísima.','Le pregunté a la señora si me hacía un descuentito.','Me la dejó en trescientos pesos y me la llevé de volada.'],
+g:[['chamarra','jacket (Mexico)'],['bien padre','really cool'],['carísima','super expensive'],['descuentito','a little discount'],['dejar en','to let you have it for (a price)']]}
+];
+const RTR={"sal": ["Marta arrives at a new office in Guadalajara.", "She greets the receptionist: \"Good morning, how are you?\"", "The receptionist smiles and answers: \"Very well, thank you. Nice to meet you.\"", "Marta speaks a little Spanish, but sometimes she doesn't understand.", "So she asks: \"Can you speak more slowly, please?\"", "At the end of the day, everyone tells her: \"See you tomorrow.\""], "res": ["Luis and Carmen go to a taquería in Mexico City.", "They ask for a table for two.", "The waiter recommends the tacos al pastor.", "Carmen orders an orange juice and her tacos without onion.", "The food is really delicious.", "At the end, Luis asks for the check and asks if they take cards.", "The waiter says yes, but that the tip isn't included."], "com": ["Sofía is looking for a jacket at a market in Lima.", "She likes a blue one, but it's small, so she asks if they have a bigger size.", "The seller says it costs three hundred soles.", "\"It's too expensive for me,\" says Sofía.", "She asks for a discount and the seller gives her a price of two hundred fifty.", "\"I'll take it,\" she answers happily."], "tra": ["Andrés is in downtown Hermosillo and he's looking for the bus station.", "He asks a lady where it is.", "She tells him: \"Go straight two blocks and turn left at the corner. It's right around the corner.\"", "Andrés asks how long it takes to walk there.", "\"About ten minutes,\" the lady answers."], "seg": ["Mr. Ramírez calls the insurance agency.", "He says his policy expires next month and he wants a quote for his new car.", "The agent asks for his driver's license and explains the deductible to him.", "The monthly payment is ninety dollars.", "Mr. Ramírez agrees, and the agent emails him the documents to sign."], "tel": ["Daniela works in an office in Bogotá.", "Her cell phone rings and she answers: \"Hello? Who's calling?\"", "It's a client, but the call drops.", "Daniela sends him a WhatsApp message: \"I'll call you later, I have a meeting at three.\"", "After the meeting, she calls him again and they solve the problem. (In Colombia people answer \"¿Aló?\"; in Mexico, \"¿Bueno?\".)"], "sld": ["Rosa has had a cough and a fever since yesterday.", "She goes to the nearest pharmacy and asks if they have something for a cough.", "The pharmacist asks her if she is allergic to any medicine.", "Rosa says she is allergic to penicillin.", "He gives her a syrup and explains how many hours apart she should take it.", "\"If you feel worse, go see a doctor,\" he tells her."], "fam": ["Don Jorge is the new neighbor.", "He's from Sonora and he has two children.", "He works in construction.", "Today it's very hot, so they chat in the shade.", "Don Jorge says that on weekends he likes to walk in the mountains.", "\"How cool!\" says his neighbor.", "\"I love walking too.\""]};
+SIT.forEach(x=>{if(RTR[x.id]&&x.read&&!x.read.e)x.read.e=RTR[x.id]});
+const SPL=p=>{const o=[];let d=0,c='';for(let i=0;i<p.length;i++){const h=p[i];c+=h;if(h==='«')d++;else if(h==='»')d=Math.max(0,d-1);
+ if(d===0&&/[.!?…»]/.test(h)&&/^\s+[«¿¡A-ZÀ-ÖØ-Þ]/.test(p.slice(i+1))&&!/(^|\s)[A-Z]\.$/.test(c)){o.push(c.trim());c=''}}if(c.trim())o.push(c.trim());return o};
+const brk=(p,e)=>{const ss=SPL(p);return `<details class="brk" id="brkd"><summary>Frase por frase, con traducción (${ss.length})</summary><ol>${ss.map((x,i)=>`<li><button class="tool" data-say="${esc(x)}" aria-label="Escuchar">▶</button>${esc(x)}${e&&e[i]?`<span class="tr">${esc(e[i])}</span>`:''}</li>`).join('')}</ol></details>`};
+const CARDS=[];SIT.forEach((s,si)=>s.ph.forEach((p,i)=>CARDS.push({id:s.id+i,si,es:p[0],en:p[1],nt:p[2]||''})));
+const NT=c=>c&&c.nt?`<p class="note"><b>Ojo:</b> ${esc(c.nt)}</p>`:'';
+const MODES=[['mix','Mixta'],['tar','Tarjetas'],['com','Completar'],['esc','Escuchar'],['ord','Ordenar'],['tra','Traducir'],['con','Conversaciones'],['lec','Lectura'],['not','Noticias']];
+const IV=[0,1,3,7,14,30,60],GOAL=60,BLOCK=15*60,NEWMAX=25,KEY='espanol_diario_v1';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const clean=s=>s.replace(/[\[\]]/g,'');
+const blankW=s=>(s.match(/\[(.+?)\]/)||[])[1]||'';
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[¿¡?!.,;:'"«»()]/g,'').replace(/\s+/g,' ').trim();
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const lev=(a,b)=>{const d=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){let p=d[0];d[0]=i;for(let j=1;j<=b.length;j++){const t=d[j];d[j]=Math.min(d[j]+1,d[j-1]+1,p+(a[i-1]===b[j-1]?0:1));p=t}}return d[b.length]};
+const dk=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const today=()=>dk(new Date());
+const dnum=()=>{const n=new Date();return Math.floor(Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())/864e5)};
+const isWE=()=>{const g=new Date().getDay();return g===0||g===6};
+const fresh=()=>({v:1,days:{},xp:0,cards:{},nw:{d:'',n:0},reads:0,conv:{},auto:false});
+let S=fresh(),dirty=false,ref=null,dbOk=false,mode='mix',sit='all',mixN=0;
+try{const l=JSON.parse(localStorage.getItem(KEY));if(l&&l.v)S=Object.assign(fresh(),l)}catch(e){}
+
+const AU=()=>S.auto!=='off';
+function merge(a,b){const o=fresh();o.xp=Math.max(a.xp||0,b.xp||0);o.reads=Math.max(a.reads||0,b.reads||0);
+ for(const k of new Set([...Object.keys(a.days||{}),...Object.keys(b.days||{})]))o.days[k]=Math.max((a.days||{})[k]||0,(b.days||{})[k]||0);
+ for(const k of new Set([...Object.keys(a.cards||{}),...Object.keys(b.cards||{})])){const x=(a.cards||{})[k],y=(b.cards||{})[k];o.cards[k]=!x?y:!y?x:((x.t||0)>=(y.t||0)?x:y)}
+ o.nw=(a.nw&&a.nw.d===today())?a.nw:(b.nw||o.nw);o.conv=Object.assign({},b.conv||{},a.conv||{});o.auto=(a.auto===true||a.auto==='off')?a.auto:((b.auto===true||b.auto==='off')?b.auto:true);return o}
+function save(force){if(!dirty&&!force)return;dirty=false;
+ try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+ if(dbOk&&ref)ref.set(JSON.parse(JSON.stringify(S))).catch(()=>{})}
+
+/* ---------- timer ---------- */
+let last=Date.now(),paused=false,block=0,blockNo=1,goalShown=false,breakShown=false;
+['pointerdown','keydown','touchstart','wheel'].forEach(e=>addEventListener(e,()=>{const n=Date.now();if(n-last>5*60e3&&block>0){block=0;blockNo++;breakShown=false;$('#brk').style.display='none'}last=n},{passive:true}));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)save(true)});
+addEventListener('pagehide',()=>save(true));
+setInterval(()=>{const act=!paused&&!document.hidden&&Date.now()-last<90e3;
+ if(act){const k=today();S.days[k]=(S.days[k]||0)+1;block++;dirty=true;
+  if(block>=BLOCK&&!breakShown){breakShown=true;$('#brk').style.display='block'}}
+ const c=$('#st');c.textContent=paused?'En pausa':act?'Contando tiempo':'Inactivo, en pausa';c.className='chip'+(act?'':' off');
+ drawRing()},1000);
+setInterval(()=>save(),20e3);
+$('#pz').onclick=()=>{paused=!paused;$('#pz').textContent=paused?'Reanudar reloj':'Pausar reloj'};
+$('#brkOk').onclick=()=>{$('#brk').style.display='none';block=0;blockNo++;breakShown=false};
+
+function drawRing(){const s=S.days[today()]||0,m=Math.floor(s/60),g=isWE()?20:GOAL;
+ $('#rmin').textContent=m;$('#rgoal').textContent=isWE()?'de 20 min bonus':'de 60 min';
+ $('#rg').setAttribute('stroke-dasharray',(Math.min(1,s/(g*60))*326.7).toFixed(1)+' 400');
+ $('#blk').textContent='Bloque '+blockNo+' · '+Math.min(15,Math.floor(block/60))+' de 15 min';
+ if(m>=g&&!goalShown){goalShown=true;$('#dayname').textContent=isWE()?'¡Bonus cumplido!':'¡Meta cumplida!'}
+ }
+setInterval(()=>stats(),30e3);
+
+/* ---------- stats ---------- */
+const fmt=s=>{const m=Math.floor(s/60);return m<60?m+' min':Math.floor(m/60)+' h '+(m%60)+' min'};
+function streak(){let n=0;const d=new Date();for(let i=0;i<500;i++){const g=d.getDay(),m=(S.days[dk(d)]||0)/60;
+ if(g!==0&&g!==6){if(m>=GOAL)n++;else if(i>0)break}d.setDate(d.getDate()-1)}return n}
+function stats(){const tot=Object.values(S.days).reduce((a,b)=>a+b,0),lvl=Math.floor(Math.sqrt(S.xp/60))+1;
+ const nxt=(lvl**2)*60;
+ $('#sStreak').textContent=streak();$('#sTotal').textContent=fmt(tot);$('#sLvl').textContent='Nivel '+lvl;
+ $('#sXp').textContent=S.xp+' XP · '+(nxt-S.xp)+' para el siguiente';
+ const cs=Object.values(S.cards);$('#sMast').textContent=cs.filter(c=>c.b>=5).length;
+ $('#sMastL').textContent='frases dominadas de '+CARDS.length+' · '+cs.filter(c=>c.b>=1).length+' aprendidas';
+ const days=['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'],d=new Date(),off=(d.getDay()+6)%7;d.setDate(d.getDate()-off);
+ $('#week').innerHTML=days.map((n,i)=>{const x=new Date(d);x.setDate(d.getDate()+i);const m=Math.floor((S.days[dk(x)]||0)/60),we=i>4;
+  return `<div class="wk"><span>${n}</span><div class="trk"><i class="${we?'we':''}" style="width:${Math.min(100,m/(we?20:GOAL)*100)}%"></i></div><span>${m} min</span></div>`}).join('');
+ $('#sits').innerHTML=SIT.map((s,si)=>{const cc=CARDS.filter(c=>c.si===si).map(c=>S.cards[c.id]).filter(Boolean);const l=cc.filter(c=>c.b>=1).length,m=cc.filter(c=>c.b>=5).length,n=s.ph.length;
+  return `<div class="wk" style="grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.6em"><span>${esc(s.name)}</span><div class="trk" style="position:relative"><i class="lrn" style="width:${l/n*100}%"></i><i style="width:${m/n*100}%;position:absolute;top:0;left:0"></i></div><span>${l}/${n}</span></div>`}).join('');
+ const due=CARDS.filter(c=>{const s=S.cards[c.id];return s&&s.b>0&&s.due<=dnum()}).length;
+ const we=isWE();
+ $('#plan').innerHTML=(we?[`Repaso: ${due} frases pendientes en Tarjetas`,'Una Lectura de una situación nueva','Mixta hasta los 20 min de bonus']:[`Bloque 1 · Tarjetas: ${due} repasos pendientes y frases nuevas`,'Bloque 2 · Lectura y Escuchar','Bloque 3 · Completar y Ordenar','Bloque 4 · Mixta y Traducir']).map(x=>`<li>${esc(x)}</li>`).join('');
+ $('#planNote').textContent=we?'Fin de semana: práctica ligera opcional. No rompe tu racha si descansas.':'Descansa unos minutos entre bloques. Puedes repartir los bloques durante el día.';
+ $('#dayname').textContent=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'][new Date().getDay()]+(we?' · bonus':'')}
+
+/* ---------- SRS ---------- */
+function pool(){return CARDS.filter(c=>sit==='all'||c.si===+sit)}
+let recent=[];
+function pick(){const p=pool(),t=dnum(),gap=Math.min(8,Math.floor(p.length*.6)),ok=c=>!recent.includes(c.id);let c=null;
+ const due=p.filter(c=>{const s=S.cards[c.id];return s&&s.b>0&&s.due<=t&&ok(c)}).sort((a,b)=>S.cards[a.id].due-S.cards[b.id].due||(S.cards[a.id].t||0)-(S.cards[b.id].t||0));
+ if(S.nw.d!==today())S.nw={d:today(),n:0};
+ const nw=p.filter(c=>!S.cards[c.id]&&ok(c));
+ if(due.length&&!(nw.length&&S.nw.n<NEWMAX&&Math.random()<.35))c=due[0];
+ else if(nw.length&&S.nw.n<NEWMAX)c=nw[0];
+ else{const seen=p.filter(x=>S.cards[x.id]&&ok(x)).sort((a,b)=>(S.cards[a.id].t||0)-(S.cards[b.id].t||0));c=seen[0]||p.filter(ok)[0]||p[Math.floor(Math.random()*p.length)]}
+ recent.push(c.id);while(recent.length>gap)recent.shift();return c}
+function box(c){return (S.cards[c.id]||{b:0}).b}
+function grade(c,ok,bonus){const s=Object.assign({b:0},S.cards[c.id]);if(!S.cards[c.id]){if(S.nw.d!==today())S.nw={d:today(),n:0};S.nw.n++}
+ s.b=ok?Math.min(6,s.b+1+(bonus?1:0)):1;s.due=dnum()+(ok?IV[s.b]:0);s.t=Date.now();S.cards[c.id]=s;addXp(ok?10:2)}
+function addXp(n){S.xp+=Math.round(n*(isWE()?1.5:1));dirty=true;stats()}
+
+/* ---------- speech ---------- */
+let voice=null;function pickVoice(){try{const v=speechSynthesis.getVoices();voice=v.find(x=>/es[-_](MX|US|419)/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))||null}catch(e){}}
+try{pickVoice();speechSynthesis.onvoiceschanged=pickVoice}catch(e){}
+let tts=null;(async()=>{try{if(window.claude&&claude.use)tts=await claude.use('tts')}catch(e){}})();
+function bsay(t,slow){try{if(!window.speechSynthesis)throw 0;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang=voice?voice.lang:'es-MX';if(voice)u.voice=voice;u.rate=slow?.6:.9;speechSynthesis.speak(u)}catch(e){sayNote()}}
+function sayNote(){const n=document.getElementById('sayn');if(n)n.textContent='No se pudo reproducir el audio aquí. Usa «Ver texto» o abre la página en otro navegador.'}
+let lastSay='';function say(t,slow){const txt=clean(t);lastSay=txt;const rb=document.getElementById('rep');if(rb)rb.style.display='inline-flex';
+ if(tts){const t0=Date.now();tts.speak(txt,{language:'es-MX',rate:slow?.7:.95}).catch(e=>{const c=e&&e.code;if(c==='busy'||c==='rate_limited')return;if(c==='not_granted'||Date.now()-t0<400)bsay(txt,slow)});return}
+ bsay(txt,slow)}
+const sayBtns=t=>`<button class="tool" data-say="${esc(t)}">Escuchar</button><button class="tool" data-say="${esc(t)}" data-slow="1">Lento</button><span class="small hint" id="sayn"></span>`;
+
+/* ---------- exercises ---------- */
+const st=$('#stage');
+const head=(k,c)=>`<div class="kind">${k}${c?`<span class="sit">${esc(SIT[c.si].name)}</span>`:''}</div>`;
+function next(){const m=mode==='mix'?mixPick():mode;({tar,com,esc:lis,ord,tra,lec,not:nws,con:cnv})[m]()}
+function mixPick(){mixN++;if(mixN%7===0)return mixN%14===0&&NEWS.length?'not':'lec';if(mixN%11===0)return 'con';return ['tar','com','esc','ord','tra'][Math.floor(Math.random()*5)]}
+function done(ok,msg,ans,c){const d=document.createElement('div');d.className='fb '+(ok?'ok':'no');d.innerHTML=(ok?'¡Correcto!':'Casi.')+(msg?' '+esc(msg):'')+(ans?`<span>${esc(ans)}</span>`:'');
+ const r=document.createElement('div');r.className='row';r.innerHTML='<button class="pri" id="nx">Siguiente</button>';st.append(d);if(c&&c.nt)st.insertAdjacentHTML('beforeend',NT(c));st.append(r);$('#nx').focus();$('#nx').onclick=next}
+function mc(el,opts,right,cb){el.innerHTML=opts.map((o,i)=>`<button data-i="${i}">${esc(o)}</button>`).join('');
+ el.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(el.dataset.done)return;el.dataset.done=1;const ok=opts[+b.dataset.i]===right;
+  b.classList.add(ok?'ok':'no');el.querySelectorAll('button').forEach(x=>{if(opts[+x.dataset.i]===right)x.classList.add('ok')});cb(ok)})}
+
+function tar(){const c=pick(),rev=box(c)>=2&&Math.random()<.6;
+ st.innerHTML=head(rev?'Tarjeta · inglés → español':'Tarjeta · español → inglés',c)+`<div class="big">${esc(rev?c.en:clean(c.es))}</div>`+(rev?'<p class="hint">Di la frase en español en voz alta y luego voltea la tarjeta.</p>':`<div class="row">${sayBtns(c.es)}</div>`)+'<div class="row"><button class="pri" id="flip">Voltear</button></div>';
+ $('#flip').focus();$('#flip').onclick=()=>{$('#flip').parentElement.remove();
+  st.insertAdjacentHTML('beforeend',`<div class="big" style="color:var(--rosa)">${esc(rev?clean(c.es):c.en)}</div>${NT(c)}${rev?`<div class="row">${sayBtns(c.es)}</div>`:''}<p class="hint">¿Qué tan bien la recordaste?</p><div class="row" id="rate"><button data-r="0">Otra vez</button><button data-r="1">Bien</button><button data-r="2">Fácil</button></div>`);
+  say(c.es);
+  st.querySelectorAll('#rate button').forEach(b=>b.onclick=()=>{const r=+b.dataset.r;grade(c,r>0,r===2);next()})}}
+
+function com(){const c=pick(),w=blankW(c.es),typed=box(c)>=3;
+ const html=esc(c.es).replace(/\[(.+?)\]/,'<span class="blank">&nbsp;?&nbsp;</span>');
+ st.innerHTML=head('Completar'+(typed?' · escríbelo':''),c)+`<div class="big">${html}</div><p class="hint">${esc(c.en)}</p>`+(typed?'<input type="text" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe la palabra"><div class="row"><button class="pri" id="chk">Comprobar</button></div>':'<div class="opts" id="op"></div>');
+ const fin=ok=>{grade(c,ok);st.querySelector('.blank').textContent=w;say(c.es);done(ok,'',ok?'':'Respuesta: '+w,c)};
+ if(typed){const i=$('#ans');i.focus();const go=()=>{if(i.disabled)return;i.disabled=true;const a=norm(i.value),b=norm(w);fin(a===b||(b.length>5&&lev(a,b)<=1))};$('#chk').onclick=go;i.onkeydown=e=>{if(e.key==='Enter')go()}}
+ else{const cap=!/[A-Za-zÀ-ÿ]/.test(c.es.slice(0,c.es.indexOf('['))),fx=o=>cap?o.charAt(0).toUpperCase()+o.slice(1):(o===w?o:o.charAt(0).toLowerCase()+o.slice(1));const seen=new Set([norm(w)]),others=[];for(const o of shuf(CARDS.filter(x=>x.si===c.si&&x!==c).map(x=>blankW(x.es)))){if(others.length<3&&!seen.has(norm(o))){seen.add(norm(o));others.push(o)}}mc($('#op'),shuf([w,...others]).map(fx),fx(w),fin)}}
+
+function lis(){const c=pick();
+ st.innerHTML=head('Escuchar',c)+`<p class="hint">Escucha la frase y elige lo que significa.</p><div class="row">${sayBtns(c.es)}<button class="tool" id="show">Ver texto</button></div><div class="big" id="txt" style="display:none">${esc(clean(c.es))}</div><div class="opts" id="op"></div><p class="small hint">Si no oyes nada, revisa el volumen y que el teléfono no esté en silencio.</p>`;
+ $('#show').onclick=()=>{$('#txt').style.display='block';say(c.es)};
+ const others=shuf(CARDS.filter(x=>x!==c&&(x.si===c.si))).slice(0,3).map(x=>x.en);
+ mc($('#op'),shuf([c.en,...others]),c.en,ok=>{grade(c,ok);$('#txt').style.display='block';say(c.es);done(ok,'','',c)})}
+
+let oN=0,oPref='alt',pI=Math.floor(Math.random()*PAR.length);
+const oPk=()=>`<div class="cpick grp"><button data-o="alt" aria-pressed="${oPref==='alt'}">Alternar</button><button data-o="fra" aria-pressed="${oPref==='fra'}">Frases</button><button data-o="lar" aria-pressed="${oPref==='lar'}">Largas</button><button data-o="par" aria-pressed="${oPref==='par'}">Párrafos</button></div>`;
+const oBind=()=>st.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{oPref=b.dataset.o;oN=0;ord()});
+function ord(){if(oPref==='par')return ordP();if(oPref==='lar')return ordL();if(oPref==='alt'){const k=oN++%3;if(k===1)return ordL();if(k===2)return ordP()}const c=pick(),words=clean(c.es).split(' ');let ws=shuf(words.map((w,i)=>({w,i})));if(words.length>2&&ws.every((x,i)=>x.i===i))ws=ws.reverse();
+ st.innerHTML=head('Ordenar',c)+oPk()+`<p class="hint">${esc(c.en)}</p><p class="hint">Toca las palabras en orden.</p><div class="line" id="ln"></div><div class="pool" id="pl"></div><div class="row"><button id="undo" class="tool">Borrar</button><button class="pri" id="chk">Comprobar</button></div>`;
+ const pick_=[];const draw=()=>{$('#ln').innerHTML=pick_.map((x,k)=>`<button class="chipw" data-k="${k}">${esc(x.w)}</button>`).join('');
+  $('#pl').innerHTML=ws.map((x,k)=>pick_.includes(x)?'':`<button class="chipw" data-p="${k}">${esc(x.w)}</button>`).join('');
+  st.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pick_.push(ws[+b.dataset.p]);draw()});
+  st.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{pick_.splice(+b.dataset.k,1);draw()})};draw();
+ oBind();$('#undo').onclick=()=>{pick_.length=0;draw()};
+ $('#chk').onclick=()=>{if($('#chk').disabled)return;const a=pick_.map(x=>x.w).join(' ');const ok=norm(a)===norm(clean(c.es));$('#chk').disabled=true;$('#undo').disabled=true;grade(c,ok);done(ok,'',ok?'':clean(c.es),c);say(c.es)}}
+
+const LONG=[
+["Mañana en la mañana tengo que llevar el carro al taller porque hace un ruido raro.","Tomorrow morning I have to take the car to the shop because it makes a weird noise."],
+["Si sales temprano de la chamba, pasa por unas tortillas a la tortillería de la esquina.","If you get off work early, pick up some tortillas at the tortillería on the corner."],
+["Mi abuelita siempre dice que el pozole sabe mejor al día siguiente de la fiesta.","My grandma always says pozole tastes better the day after the party."],
+["¿Me podría decir cuánto me sale el seguro si agrego a mi hijo de dieciséis años?","Could you tell me how much the insurance comes to if I add my sixteen-year-old son?"],
+["No te preocupes por la cuenta, hoy invito yo porque me pagaron el aguinaldo.","Don't worry about the check, it's on me today because I got my Christmas bonus."],
+["Ahorita no puedo hablar porque estoy manejando, pero te marco en cuanto llegue a la casa.","I can't talk right now because I'm driving, but I'll call you as soon as I get home."],
+["El camión que va al centro pasa cada veinte minutos enfrente del mercado municipal.","The bus to downtown comes by every twenty minutes in front of the municipal market."],
+["Antes de firmar la póliza, léala con calma y pregúnteme cualquier duda que tenga.","Before signing the policy, read it carefully and ask me any questions you have."],
+["Nos quedamos platicando en la cocina hasta la medianoche y ni cuenta nos dimos.","We stayed chatting in the kitchen until midnight and didn't even notice."],
+["Para la posada de este año cada quien va a traer un plato para compartir.","For this year's posada, everyone is going to bring a dish to share."],
+["Se me olvidó la cartera en la casa, ¿me prestas cien pesos hasta el viernes?","I left my wallet at home, can you lend me a hundred pesos until Friday?"],
+["El doctor me dijo que tomara mucha agua y que descansara por lo menos tres días.","The doctor told me to drink lots of water and rest for at least three days."],
+["Cuando era niño, pasaba las vacaciones de verano en el rancho de mis abuelos en Sonora.","When I was a kid, I spent summer vacations at my grandparents' ranch in Sonora."],
+["Oiga, disculpe, ¿sabe si hay una farmacia abierta por aquí a esta hora de la noche?","Excuse me, do you know if there's a pharmacy open around here at this time of night?"],
+["Le recomiendo subir el deducible si casi no maneja, así su pago mensual baja bastante.","I recommend raising the deductible if you hardly drive; that way your monthly payment drops quite a bit."],
+["El fin de semana pasado fuimos a Rocky Point y comimos camarones frente al mar.","Last weekend we went to Rocky Point and ate shrimp by the ocean."],
+["No hay bronca si llegas tarde, la carne asada empieza como a las cuatro.","No problem if you're late, the barbecue starts around four."],
+["Mi suegra hace unos tamales de rajas con queso que están para chuparse los dedos.","My mother-in-law makes pepper-and-cheese tamales that are finger-licking good."],
+["Tengo que renovar mi licencia de manejo antes de que se venza el próximo mes.","I have to renew my driver's license before it expires next month."],
+["Si quieres ahorrar en los boletos de avión, cómpralos con dos o tres meses de anticipación.","If you want to save on plane tickets, buy them two or three months in advance."],
+["Llovió tanto anoche que la calle de enfrente se inundó y no pudimos salir.","It rained so much last night that the street out front flooded and we couldn't go out."],
+["Su reclamo ya está abierto y el ajustador le va a llamar mañana en la mañana.","Your claim is already open and the adjuster will call you tomorrow morning."],
+["¿Te late si vamos al cine el sábado y luego cenamos unos tacos de pastor?","Are you up for the movies on Saturday and then some al pastor tacos for dinner?"],
+["Mi hija está aprendiendo a manejar y me da un poco de nervios ir con ella.","My daughter is learning to drive and riding with her makes me a little nervous."],
+["En diciembre las tiendas del centro se llenan de gente comprando regalos de Navidad.","In December the downtown stores fill up with people buying Christmas presents."],
+["Disculpe la molestia, pero creo que me cobraron dos veces el mismo refresco.","Sorry to bother you, but I think I was charged twice for the same soda."],
+["Cada mañana me tomo un café de olla antes de salir a caminar con el perro.","Every morning I have a café de olla before going for a walk with the dog."],
+["Para cotizar su seguro necesito el año, la marca y el modelo de su carro.","To quote your insurance I need the year, make and model of your car."],
+["Mi compadre me echó la mano con la mudanza y terminamos antes de lo que pensábamos.","My compadre gave me a hand with the move and we finished sooner than we thought."],
+["Si no traes chamarra, te vas a morir de frío en la sierra esta noche.","If you don't bring a jacket, you're going to freeze in the mountains tonight."],
+["Ya me cayó el veinte de que el español se aprende mejor un poquito cada día.","It finally clicked for me that Spanish is learned best a little bit every day."],
+["Los niños salen de vacaciones el viernes y regresan a la escuela después de Reyes.","The kids go on break Friday and go back to school after Three Kings Day."],
+["Te encargo mucho que cierres bien la puerta con llave cuando salgas de la casa.","Please be sure to lock the door when you leave the house."],
+["En la tiendita de la esquina venden pan dulce recién hecho todas las tardes a las cinco.","The corner store sells fresh pan dulce every afternoon at five."],
+["No se preocupe, la asistencia en el camino está incluida en su póliza sin costo extra.","Don't worry, roadside assistance is included in your policy at no extra cost."],
+["Mi esposa y yo queremos conocer Oaxaca para probar el mole y ver la Noche de Rábanos.","My wife and I want to visit Oaxaca to try the mole and see the Night of the Radishes."],
+["Ayer se fue la luz toda la tarde y tuvimos que cenar con velas.","Yesterday the power was out all afternoon and we had to eat dinner by candlelight."],
+["Necesito que me mande una foto de su licencia y del número de serie del carro.","I need you to send me a photo of your license and the car's VIN."],
+["Cuando vayas al tianguis, no se te olvide regatear un poquito con el marchante.","When you go to the street market, don't forget to haggle a little with the vendor."],
+["La neta, prefiero quedarme en la casa viendo el partido que salir con este frío.","Honestly, I'd rather stay home watching the game than go out in this cold."],
+["El mesero nos recomendó las enchiladas suizas y la verdad estaban riquísimas.","The waiter recommended the enchiladas suizas and they were truly delicious."],
+["Hoy no puedo salir a comer porque tengo tres juntas seguidas con clientes nuevos.","I can't go out for lunch today because I have three back-to-back meetings with new clients."],
+["Si chocas, primero revisa que nadie esté herido y luego toma fotos de los daños.","If you crash, first check that nobody is hurt and then take photos of the damage."],
+["Mis primos de Guadalajara vienen a pasar la Navidad con nosotros este año.","My cousins from Guadalajara are coming to spend Christmas with us this year."],
+["Échale ganas a tu examen, que estudiaste mucho y sé que te va a ir bien.","Give your exam your all; you studied hard and I know you'll do well."]
+];
+let lI=Math.floor(Math.random()*LONG.length);
+function ordL(){const L=LONG[lI++%LONG.length],es=L[0],words=es.split(' ');let ws=shuf(words.map((w,i)=>({w,i})));if(ws.every((x,i)=>x.i===i))ws=ws.reverse();
+ st.innerHTML=head('Ordenar · frase larga')+oPk()+`<p class="hint">${esc(L[1])}</p><p class="hint">Toca las palabras en orden. Frase ${(lI-1)%LONG.length+1} de ${LONG.length}.</p><div class="line" id="ln"></div><div class="pool" id="pl"></div><div class="row"><button id="undo" class="tool">Borrar</button><button class="pri" id="chk">Comprobar</button></div>`;
+ oBind();const sel=[];const draw=()=>{$('#chk').textContent='Comprobar';
+  $('#ln').innerHTML=sel.map((x,k)=>`<button class="chipw" data-k="${k}">${esc(x.w)}</button>`).join('');
+  $('#pl').innerHTML=ws.map((x,k)=>sel.includes(x)?'':`<button class="chipw" data-p="${k}">${esc(x.w)}</button>`).join('');
+  st.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{sel.push(ws[+b.dataset.p]);draw()});
+  st.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if($('#chk').disabled)return;sel.splice(+b.dataset.k,1);draw()})};draw();
+ $('#undo').onclick=()=>{sel.length=0;draw()};
+ $('#chk').onclick=()=>{if($('#chk').disabled)return;if(sel.length<words.length){$('#chk').textContent='Faltan '+(words.length-sel.length);return}
+  $('#chk').disabled=true;$('#undo').disabled=true;const ok=norm(sel.map(x=>x.w).join(' '))===norm(es);addXp(ok?15:3);
+  st.insertAdjacentHTML('beforeend',`<div class="row">${sayBtns(es)}</div>`);done(ok,'',ok?'':es);say(es)}}
+
+function ordP(){const P=PAR[pI++%PAR.length],n=P.s.length,full=P.s.join(' ');let ws=shuf(P.s.map((w,i)=>({w,i})));if(ws.every((x,i)=>x.i===i))ws=ws.reverse();
+ st.innerHTML=head('Ordenar · párrafo')+oPk()+`<h3 style="font-size:clamp(20px,4vw,26px);margin:8px 0 4px">${esc(P.t)}</h3><p class="hint">${esc(P.en)} Toca las oraciones en orden para armar el párrafo.</p><div class="line" id="ln" style="flex-direction:column"></div><div class="pool" id="pl" style="flex-direction:column"></div><div class="row"><button id="undo" class="tool">Borrar</button><button class="pri" id="chk">Comprobar</button></div>`;
+ oBind();const sel=[];const draw=()=>{$('#chk').textContent='Comprobar';
+  $('#ln').innerHTML=sel.map((x,k)=>`<button class="chipw" style="text-align:left" data-k="${k}">${k+1}. ${esc(x.w)}</button>`).join('');
+  $('#pl').innerHTML=ws.map((x,k)=>sel.includes(x)?'':`<button class="chipw" style="text-align:left" data-p="${k}">${esc(x.w)}</button>`).join('');
+  st.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{sel.push(ws[+b.dataset.p]);draw()});
+  st.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if($('#chk').disabled)return;sel.splice(+b.dataset.k,1);draw()})};draw();
+ $('#undo').onclick=()=>{sel.length=0;draw()};
+ $('#chk').onclick=()=>{if($('#chk').disabled)return;if(sel.length<n){$('#chk').textContent='Faltan '+(n-sel.length);return}
+  $('#chk').disabled=true;$('#undo').disabled=true;const ok=sel.every((x,k)=>x.i===k);addXp(ok?15:3);
+  st.insertAdjacentHTML('beforeend',`<div class="row">${sayBtns(full)}</div><h3 style="font-size:20px;margin-top:18px">Vocabulario mexicano</h3><div class="opts">${P.g.map(x=>`<div style="padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg)"><b>${esc(x[0])}</b> · ${esc(x[1])}</div>`).join('')}</div>`);
+  done(ok,ok?'':'Así va el párrafo:',ok?'':full);say(full)}}
+
+function tra(){const c=pick();
+ st.innerHTML=head('Traducir al español',c)+`<div class="big">${esc(c.en)}</div><input type="text" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Escribe en español"><div class="row"><button class="pri" id="chk">Comprobar</button><button class="tool" id="hint">Pista</button></div><p class="hint" id="hn"></p>`;
+ const i=$('#ans');i.focus();let used=false;
+ $('#hint').onclick=()=>{used=true;const w=clean(c.es).split(' ');$('#hn').textContent='Empieza así: '+w.slice(0,Math.ceil(w.length/3)).join(' ')+' …'};
+ const go=()=>{if(i.disabled)return;i.disabled=true;const a=norm(i.value),b=norm(clean(c.es)),d=lev(a,b),ok=d<=Math.max(1,Math.floor(b.length*.08));
+  grade(c,ok&&!used||ok&&box(c)<2);done(ok,ok&&d>0?'Revisa los detalles:':'',ok&&d===0?'':clean(c.es),c);say(c.es)};
+ $('#chk').onclick=go;i.onkeydown=e=>{if(e.key==='Enter')go()}}
+
+let rI=-1,lastR=-1;
+function lec(){let si;if(sit!=='all'&&lastR!==+sit)si=+sit;else{rI=(rI+1)%SIT.length;if(rI===lastR)rI=(rI+1)%SIT.length;si=rI}while(!SIT[si].read)si=(si+1)%SIT.length;rI=si;lastR=si;const r=SIT[si].read;
+ st.innerHTML=head('Lectura · '+esc(r.t))+`<span class="sit">${esc(SIT[si].name)}</span><p class="read">${esc(r.p)}</p><div class="row">${sayBtns(r.p)}</div>${brk(r.p,r.e)}`+r.q.map((q,k)=>`<div class="q"><p>${esc(q[0])}</p><div class="opts" id="q${k}"></div></div>`).join('');
+ let n=0,good=0;r.q.forEach((q,k)=>mc($('#q'+k),shuf(q[1]),q[1][0],ok=>{n++;if(ok)good++;addXp(ok?15:3);if(n===r.q.length){S.reads=(S.reads||0)+1;const bd=$('#brkd');if(bd)bd.open=true;done(good===n,good+' de '+n+' correctas.')}}))}
+
+let cI=0;
+let cG=null;const cIx={calle:0,seguros:0},gp=x=>x.grp||'calle';
+function cnv(start){if(!CONV.length){st.innerHTML=head('Conversación')+'<p class="read">Cargando conversaciones…</p>';return}if(cG===null)cG=sit==='4'?'seguros':'calle';if(typeof start==='number'){cG=gp(CONV[start]);cIx[cG]=CONV.filter(x=>gp(x)===cG).indexOf(CONV[start])}const LS=CONV.filter(x=>gp(x)===cG),C=LS[cIx[cG]%LS.length],me=CONV.indexOf(C);cIx[cG]++;
+ const pk=`<button data-g="calle" aria-pressed="${cG==='calle'}">De la calle</button><button data-g="seguros" aria-pressed="${cG==='seguros'}">Oficina de seguros</button>`;const pk2=CONV.map((x,i)=>gp(x)!==cG?'':`<button data-c="${i}" aria-pressed="${i===me}">${esc(x.t)}${S.conv&&S.conv[x.t]!=null?' · '+S.conv[x.t]+'/'+x.l.filter(y=>y[0]==='B').length:''}</button>`).join('');
+ st.innerHTML=head('Conversación · español mexicano coloquial')+`<div class="cpick grp">${pk}</div><div class="cpick">${pk2}</div><h3 style="font-size:clamp(22px,4vw,30px);margin:6px 0 2px">${esc(C.t)}</h3><p class="hint" style="margin:0">${esc(C.set)} Elige tu respuesta. Toca un mensaje para ver el inglés.</p><label class="small hint" style="display:flex;gap:8px;align-items:center;margin-top:8px;min-height:44px"><input type="checkbox" id="auto" ${AU()?'checked':''} style="width:20px;height:20px"> Leer cada mensaje en voz alta</label><div class="chat" id="chat"></div><div class="opts" id="op"></div><details style="margin-top:10px;border:2px solid var(--line);border-radius:14px;background:var(--bg);padding:10px 14px"><summary style="cursor:pointer;font-weight:800;min-height:28px">Vocabulario de esta conversación (${C.g.length})</summary><div class="opts" style="margin:10px 0 0">${C.g.map(x=>`<div style="padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--card)"><b>${esc(x[0])}</b> · ${esc(x[1])}</div>`).join('')}</div></details>`;
+ st.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>cnv(+b.dataset.c));st.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{cG=b.dataset.g;cnv()});
+ $('#auto').onchange=e=>{S.auto=e.target.checked?true:'off';dirty=true};
+ const chat=$('#chat');let i=0,good=0,turns=C.l.filter(y=>y[0]==='B').length;
+ const bub=(L,me_)=>{const d=document.createElement('div');d.className='bub'+(me_?' me':'');d.innerHTML=`<small>${me_?'Tú':esc(C.a)}</small>${esc(L[1])}<span class="en">${esc(L[2])}</span>`;d.onclick=()=>{if(d.classList.toggle('open'))say(L[1])};chat.append(d);d.scrollIntoView({block:'nearest'});if(AU())say(L[1])};
+ const step=()=>{const op=$('#op');op.innerHTML='';op.removeAttribute('data-done');
+  while(i<C.l.length&&C.l[i][0]==='A'){bub(C.l[i],false);i++}
+  if(i>=C.l.length)return fin();
+  const L=C.l[i];mc(op,shuf([L[1],...L[3]]),L[1],ok=>{if(ok)good++;if(!AU())say(L[1]);addXp(ok?10:2);setTimeout(()=>{bub(L,true);i++;if(!AU()||!C.l[i])step();else setTimeout(step,900)},ok?350:1100)})};
+ const fin=()=>{S.conv=S.conv||{};S.conv[C.t]=Math.max(S.conv[C.t]||0,good);dirty=true;
+  st.insertAdjacentHTML('beforeend',`<div class="fb ${good===turns?'ok':'no'}">${good===turns?'¡Perfecto!':'Bien hecho.'} ${good} de ${turns} respuestas correctas.</div><div class="row"><button class="tool" id="all">Escuchar toda la conversación</button></div><h3 style="font-size:20px;margin-top:18px">Vocabulario coloquial</h3><div class="opts">${C.g.map(x=>`<div style="padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg)"><b>${esc(x[0])}</b> · ${esc(x[1])}</div>`).join('')}</div><div class="row"><button class="pri" id="nx">Siguiente conversación</button><button id="again">Repetir</button></div>`);
+  $('#nx').onclick=()=>cnv();$('#again').onclick=()=>cnv(me);
+  $('#all').onclick=()=>{const lines=C.l.map(x=>({text:x[1],voice:x[0]==='A'?'rounded':'airy',language:'es-MX'}));
+   if(tts){tts.speak(lines).catch(()=>{})}else{try{speechSynthesis.cancel();C.l.forEach(x=>{const u=new SpeechSynthesisUtterance(x[1]);u.lang=voice?voice.lang:'es-MX';if(voice)u.voice=voice;u.rate=.9;u.pitch=x[0]==='A'?.9:1.15;speechSynthesis.speak(u)})}catch(e){sayNote()}}}};
+ step()}
+let nI=0,nBag=[],nLast=-1;
+const nNext=()=>{if(!nBag.length){nBag=shuf([...Array(NEWS.length).keys()]);if(nBag[0]===nLast&&nBag.length>1)nBag.push(nBag.shift())}nLast=nBag.shift();nI++;return NEWS[nLast]};
+function nws(){if(!NEWS.length){st.innerHTML=head('Noticias de México')+'<p class="read">'+(newsTried?'No se pudieron cargar las noticias. Revisa tu conexión y vuelve a intentar.':'Cargando noticias…')+'</p>';return}const n=nNext();
+ st.innerHTML=head('Noticias de México · '+NEWS_DATE)+`<h3 style="font-size:clamp(22px,4vw,30px);margin:8px 0 4px">${esc(n.t)}</h3><p class="small hint" style="margin:0">${esc(n.d)} · resumen en español sencillo · fuente: <a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.src)}</a></p><p class="read">${esc(n.p)}</p><div class="row">${sayBtns(n.p)}</div>${brk(n.p,n.e)}
+ <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:800">Vocabulario (${n.v.length})</summary><div class="opts" style="margin-top:8px">${n.v.map(x=>`<div style="padding:8px 12px;border:2px solid var(--line);border-radius:12px;background:var(--bg)"><b>${esc(x[0])}</b> · ${esc(x[1])}</div>`).join('')}</div></details>`+n.q.map((q,k)=>`<div class="q"><p>${esc(q[0])}</p><div class="opts" id="q${k}"></div></div>`).join('');
+ let c=0,g=0;n.q.forEach((q,k)=>mc($('#q'+k),shuf(q[1]),q[1][0],ok=>{c++;if(ok)g++;addXp(ok?15:3);if(c===n.q.length){S.reads=(S.reads||0)+1;const bd=$('#brkd');if(bd)bd.open=true;done(g===c,g+' de '+c+' correctas.','Noticia '+(NEWS.length-nBag.length)+' de '+NEWS.length+' (en orden aleatorio)')}}))}
+$('#rep').onclick=()=>{if(lastSay)say(lastSay)};
+st.addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)say(b.dataset.say,!!b.dataset.slow)});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&document.activeElement===document.body&&$('#nx'))$('#nx').click()});
+
+$('#tabs').innerHTML=MODES.map(([k,n])=>`<button data-m="${k}" aria-pressed="${k===mode}">${n}</button>`).join('');
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;$('#tabs').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));next()};
+$('#sitSel').innerHTML='<option value="all">Todas las situaciones</option>'+SIT.map((s,i)=>`<option value="${i}">${esc(s.name)}</option>`).join('');
+$('#sitSel').onchange=e=>{sit=e.target.value;next()};
+
+fetch('conv.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{if(!Array.isArray(a)||!a.length)throw 0;CONV=a}).catch(()=>{CONV=CONV_OLD}).then(()=>{if(mode==='con')next()});
+let newsTried=false;
+fetch('news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>{if(!a||!Array.isArray(a.stories)||!a.stories.length)throw 0;
+ NEWS=a.stories.filter(x=>/^https:\/\//.test(x.url));NEWS_DATE=String(a.date||'');SIT.find(x=>x.id==='not').read=NEWS[2]||NEWS[0]||null}).catch(()=>{}).then(()=>{newsTried=true;if(mode==='not')next()});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+stats();drawRing();next();
+
+/* ---------- account sync ---------- */
+(async()=>{try{if(!window.claude||!claude.use)return;const [db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!u)return;
+ const id=await u.id();if(!id)return;ref=db.doc('data/users/'+id+'/state');
+ const snap=await ref.get();if(snap.exists){S=merge(S,snap.data())}
+ dbOk=true;save(true);stats();$('#saveNote').textContent='Tu progreso se guarda en tu cuenta y te sigue en cualquier dispositivo.'}
+ catch(e){$('#saveNote').textContent='Tu progreso se guarda en este navegador.'}})();
+}
+</script>
+</body></html>
