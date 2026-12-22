@@ -1,1 +1,2701 @@
-[{"t": "En la tortillería", "set": "Compras tortillas calientitas para la comida.", "a": "Señora", "l": [["A", "¡Buenas! ¿Qué le doy, joven?", "Hi there! What can I get you, young man?"], ["B", "Buenas tardes. Me da un kilo de tortillas, por favor.", "Good afternoon. A kilo of tortillas, please.", ["Buenas noches, ¿a qué hora sale el vuelo?", "Sí, con un deducible de mil."]], ["A", "¿De maíz o de harina?", "Corn or flour?"], ["B", "De maíz, y que estén bien calientitas.", "Corn, and nice and hot.", ["De volada, ya me voy a la chamba.", "De nada, que le vaya bien."]], ["A", "Ahorita salen unas recién hechas. ¿Algo más?", "Some fresh ones are coming out right now. Anything else?"], ["B", "Sí, deme también medio de masa para unos sopes.", "Yes, also give me half a kilo of masa for some sopes.", ["Sí, me duele mucho la espalda.", "No, el camión ya pasó."]], ["A", "Son treinta y ocho pesos.", "That's thirty-eight pesos."], ["B", "Aquí tiene. ¿Me regala una bolsita?", "Here you go. Could I get a little bag?", ["¿Me lo deja en cincuenta mil?", "¿Me pasa la sal, porfa?"]], ["A", "Claro, aquí está. ¡Buen provecho!", "Sure, here it is. Enjoy your meal!"], ["B", "Gracias, igualmente. Hasta mañana.", "Thanks, you too. See you tomorrow.", ["Gracias, ya chocamos.", "Perdón, ¿me repite su número de póliza?"]]], "g": [["tortillería", "tortilla shop"], ["¿qué le doy?", "what can I get you?"], ["calientitas", "nice and warm"], ["recién hechas", "freshly made"], ["masa", "corn dough"], ["me regala…", "could you give me… (polite)"], ["¡buen provecho!", "enjoy your meal!"]]}, {"t": "La posada del barrio", "set": "Tu vecina te invita a la posada de la calle.", "a": "Doña Lupe", "l": [["A", "¡Oiga, vecino! El sábado hacemos la posada aquí en la calle.", "Hey, neighbor! On Saturday we're having the posada here on the street."], ["B", "¡Qué padre! ¿A qué hora empieza?", "How cool! What time does it start?", ["¡Qué padre! ¿Cuánto cuesta el kilo?", "¡Qué oso! Se me ponchó la llanta."]], ["A", "Como a las siete. Primero cantamos para pedir posada.", "Around seven. First we sing to ask for shelter."], ["B", "¿Y qué llevo? No quiero llegar con las manos vacías.", "And what should I bring? I don't want to show up empty-handed.", ["¿Y dónde está el probador?", "¿Y me cubre el seguro en México?"]], ["A", "Si puede, traiga unos buñuelos o algo de tomar.", "If you can, bring some buñuelos or something to drink."], ["B", "Sale, llevo buñuelos y un garrafón de agua de jamaica.", "Okay, I'll bring buñuelos and a big jug of hibiscus water.", ["Sale, llevo las balatas y el gato.", "Sale, le marco al ajustador."]], ["A", "Ay, qué amable. Los niños van a romper la piñata.", "Oh, how kind. The kids are going to break the piñata."], ["B", "¡Me encanta! Yo les ayudo a cantar «Dale, dale, dale».", "I love it! I'll help them sing 'Dale, dale, dale.'", ["Me encanta, pero ya cerró el banco.", "No, gracias, soy alérgico al agua."]], ["A", "Bueno, entonces lo espero el sábado.", "Well then, I'll see you Saturday."], ["B", "Ahí estaré, doña Lupe. Gracias por la invitación.", "I'll be there, Doña Lupe. Thanks for the invitation.", ["Ahí estaré, pero sin piña, por favor.", "Ya quedó su pago cada día quince."]]], "g": [["posada", "December neighborhood Christmas party"], ["pedir posada", "to ask for shelter (traditional song)"], ["con las manos vacías", "empty-handed"], ["buñuelos", "crispy fried dough with syrup"], ["garrafón", "big water jug"], ["agua de jamaica", "hibiscus drink"], ["ahí estaré", "I'll be there"]]}, {"t": "En la peluquería", "set": "Vas a cortarte el pelo antes de las fiestas.", "a": "Peluquero", "l": [["A", "¡Pásele! ¿Cómo lo vamos a cortar hoy?", "Come on in! How are we cutting it today?"], ["B", "Nomás un despunte, pero más cortito de los lados.", "Just a trim, but a little shorter on the sides.", ["Nomás un kilo de aguacate.", "Nomás la cobertura básica."]], ["A", "¿Con máquina o con tijera?", "With clippers or scissors?"], ["B", "Con máquina de los lados y tijera arriba.", "Clippers on the sides and scissors on top.", ["Con tarjeta, si se puede.", "Con todo, pero sin cebolla."]], ["A", "Va. ¿Y la barba también se la arreglo?", "Okay. Should I tidy up the beard too?"], ["B", "Sí, pero no me la quite toda, nomás que se vea pareja.", "Yes, but don't take it all off, just make it even.", ["Sí, pero el camión pasa a las seis.", "Sí, la boleta de mi hijo."]], ["A", "Listo. Mírese en el espejo. ¿Cómo quedó?", "Done. Look in the mirror. How does it look?"], ["B", "¡Quedó bien chido! ¿Cuánto le debo?", "It looks great! How much do I owe you?", ["¡Quedó bien chueco! Llame a la grúa.", "¡Quedó fría la comida!"]], ["A", "Son ciento cincuenta con todo y barba.", "It's one fifty, beard included."], ["B", "Aquí tiene, y quédese con el cambio. ¡Felices fiestas!", "Here you go, keep the change. Happy holidays!", ["Aquí tiene su póliza, firme aquí.", "Aquí está mi pase de abordar."]]], "g": [["despunte", "trim"], ["cortito", "a little short"], ["máquina", "hair clippers"], ["parejo / pareja", "even"], ["¿cómo quedó?", "how did it turn out?"], ["con todo y…", "including…"], ["¡felices fiestas!", "happy holidays!"]]}, {"t": "Rumbo al aeropuerto", "set": "Tomas un taxi de aplicación para ir a tu vuelo.", "a": "Conductor", "l": [["A", "Buenas, ¿usted es Daniel? ¿Va a la Terminal 1?", "Hi, are you Daniel? Going to Terminal 1?"], ["B", "Sí, soy yo. Voy a la Terminal 1, salidas nacionales.", "Yes, that's me. Terminal 1, domestic departures.", ["Sí, soy yo. Tres de pastor, por favor.", "No, gracias, ya comí."]], ["A", "Súbale. ¿Quiere que suba su maleta a la cajuela?", "Get in. Want me to put your suitcase in the trunk?"], ["B", "Sí, por favor, está un poco pesada.", "Yes, please, it's a bit heavy.", ["Sí, por favor, con cobertura amplia.", "No, ya me corté el pelo."]], ["A", "¿A qué hora sale su vuelo?", "What time does your flight leave?"], ["B", "A las nueve y media. ¿Cree que lleguemos a tiempo?", "At nine thirty. Do you think we'll make it on time?", ["A las nueve y media cierran el tianguis.", "A la izquierda, en el semáforo."]], ["A", "Sí, pero hay tráfico en el Circuito. Me voy por otro lado.", "Yes, but there's traffic on the Circuito. I'll take another way."], ["B", "Perfecto, usted conoce mejor el camino.", "Perfect, you know the way better.", ["Perfecto, deme medio de jamón.", "Perfecto, su reclamo ya está abierto."]], ["A", "Ya llegamos. Que tenga buen viaje.", "We're here. Have a good trip."], ["B", "Muchas gracias, le dejo cinco estrellas.", "Thanks a lot, I'll give you five stars.", ["Muchas gracias, ¿me trae la cuenta?", "Muchas gracias, me da un kilo."]]], "g": [["salidas nacionales", "domestic departures"], ["súbale", "get in"], ["cajuela", "car trunk (Mexico)"], ["pesado", "heavy"], ["llegar a tiempo", "to arrive on time"], ["irse por otro lado", "to take another route"], ["buen viaje", "have a good trip"]]}, {"t": "Se fue el agua", "set": "No hay agua en tu edificio y hablas con el vecino.", "a": "Vecino", "l": [["A", "Oiga, ¿a usted tampoco le sale agua?", "Hey, you don't have water either?"], ["B", "No, desde la mañana no sale nada de la llave.", "No, nothing has come out of the faucet since this morning.", ["No, desde la mañana no circula mi carro.", "No, desde ayer saco puro diez."]], ["A", "Dicen que están arreglando una tubería en la avenida.", "They say they're fixing a pipe on the avenue."], ["B", "¿Y sabe hasta cuándo va a durar?", "And do you know how long it'll last?", ["¿Y sabe si aceptan tarjeta?", "¿Y sabe dónde está el probador?"]], ["A", "Pusieron un aviso: hasta mañana en la tarde.", "They put up a notice: until tomorrow afternoon."], ["B", "¡Ay, no! Tengo que lavar los trastes y bañarme.", "Oh, no! I have to wash the dishes and shower.", ["¡Ay, no! Se me olvidó la licencia.", "¡Qué padre! Vamos al antro."]], ["A", "Si quiere, le paso una cubeta de mi tinaco.", "If you want, I'll give you a bucket from my water tank."], ["B", "¡Se lo agradezco mucho! Usted es buena onda.", "I really appreciate it! You're a good guy.", ["Se lo agradezco, pero sin hielo.", "Le agradezco, firme aquí."]], ["A", "Para eso estamos los vecinos.", "That's what neighbors are for."], ["B", "Cuando necesite algo, nomás toque mi puerta.", "Whenever you need something, just knock on my door.", ["Cuando necesite algo, pida un Uber.", "Cuando llegue, mándeme la boleta."]]], "g": [["se fue el agua", "the water's out"], ["la llave", "faucet (Mexico)"], ["tubería", "pipe"], ["aviso", "notice"], ["los trastes", "the dishes"], ["cubeta", "bucket"], ["tinaco", "rooftop water tank"], ["buena onda", "nice, cool (person)"]]}, {"t": "En el mercado de comida", "set": "Comes en una fonda del mercado.", "a": "Señora de la fonda", "l": [["A", "¡Pásele, güero! Hoy tenemos comida corrida.", "Come on in! Today we have the set lunch."], ["B", "¿Qué trae la comida corrida hoy?", "What comes with today's set lunch?", ["¿Qué trae el camión hoy?", "¿Qué trae mi póliza?"]], ["A", "Sopa de fideo, arroz, y de guisado hay mole o bistec.", "Noodle soup, rice, and for the main dish there's mole or steak."], ["B", "Deme el mole, por favor. ¿Trae tortillas?", "I'll have the mole, please. Does it come with tortillas?", ["Deme la grúa, por favor.", "Deme mi licencia, por favor."]], ["A", "Sí, y también agua del día. Hoy es de horchata.", "Yes, and the drink of the day too. Today it's horchata."], ["B", "¡Perfecto! Me encanta la horchata.", "Perfect! I love horchata.", ["¡Perfecto! Me encanta el tráfico.", "¡Perfecto! Ya me pagaron el aguinaldo hace un año."]], ["A", "¿Le pongo postre? Hay gelatina o arroz con leche.", "Want dessert? There's gelatin or rice pudding."], ["B", "Un arroz con leche, pero chiquito, porque ya voy lleno.", "A rice pudding, but a small one, because I'm already full.", ["Un arroz con leche y una llanta nueva.", "Un arroz, pero con cobertura amplia."]], ["A", "Son noventa pesos con todo.", "It's ninety pesos for everything."], ["B", "Aquí tiene. ¡Estuvo riquísimo, de verdad!", "Here you go. It was delicious, really!", ["Aquí tiene. ¡Estuvo bien gacho el choque!", "Aquí tiene su cambio, marchante."]]], "g": [["fonda", "small family restaurant"], ["comida corrida", "cheap set lunch"], ["guisado", "main stewed dish"], ["agua del día", "drink of the day"], ["postre", "dessert"], ["ir lleno", "to be full"], ["riquísimo", "delicious"]]}, {"t": "En el banco", "set": "Vas al banco a depositar y a preguntar por una tarjeta.", "a": "Cajera", "l": [["A", "Buenos días, ¿en qué le puedo ayudar?", "Good morning, how can I help you?"], ["B", "Buenos días. Quiero hacer un depósito a mi cuenta.", "Good morning. I want to make a deposit into my account.", ["Buenos días. Quiero tres de suadero.", "Buenos días. Quiero un corte con máquina."]], ["A", "Claro. ¿Me presta su identificación?", "Sure. May I see your ID?"], ["B", "Aquí está mi credencial de elector.", "Here's my voter ID card.", ["Aquí está mi garrafón de agua.", "Aquí está mi boleto del Metro."]], ["A", "Listo, ya quedó el depósito. ¿Algo más?", "All set, the deposit is done. Anything else?"], ["B", "Sí, mi tarjeta de débito ya se venció. ¿Me dan otra?", "Yes, my debit card expired. Can you give me another one?", ["Sí, mi tamal ya se enfrió.", "Sí, la posada es el sábado."]], ["A", "Tiene que pasar con un ejecutivo. Tome un turno ahí.", "You have to see an account rep. Take a number over there."], ["B", "¿Y tarda mucho? Tengo una junta a las doce.", "Does it take long? I have a meeting at twelve.", ["¿Y pica mucho? Tengo hambre.", "¿Y me cubre en Rocky Point?"]], ["A", "Como quince minutos. Hoy no hay mucha gente.", "About fifteen minutes. There aren't many people today."], ["B", "Ah, bueno, entonces sí me espero. Gracias.", "Oh, okay, then I'll wait. Thanks.", ["Ah, bueno, entonces me echo cinco tacos.", "Ah, bueno, entonces le mando una grúa."]]], "g": [["depósito", "deposit"], ["cuenta", "account"], ["credencial de elector", "voter ID (common photo ID in Mexico)"], ["vencerse", "to expire"], ["ejecutivo", "bank account rep"], ["tomar un turno", "to take a number"], ["tardar", "to take (time)"]]}, {"t": "El partido del domingo", "set": "Ves el futbol con tu cuñado.", "a": "Cuñado", "l": [["A", "¡Ándale, ya va a empezar el partido!", "Come on, the game is about to start!"], ["B", "Ya voy, nomás saco las chelas del refri.", "Coming, I'm just getting the beers out of the fridge.", ["Ya voy, nomás firmo la póliza.", "Ya voy, nomás pago la TUA."]], ["A", "¿Quién crees que gane hoy?", "Who do you think will win today?"], ["B", "La neta, creo que van a empatar.", "Honestly, I think they're going to tie.", ["La neta, creo que va a llover tortillas.", "La neta, creo que ya se venció mi licencia."]], ["A", "¡No manches! ¿Viste ese gol? ¡Qué golazo!", "No way! Did you see that goal? What a goal!"], ["B", "¡Estuvo de lujo! El portero ni la vio.", "It was amazing! The goalie didn't even see it.", ["¡Estuvo carísimo! Me cobraron de más.", "¡Estuvo fría la sopa!"]], ["A", "Uy, el árbitro no marcó el penal. ¡Está ciego!", "Ugh, the ref didn't call the penalty. He's blind!"], ["B", "Cálmate, todavía falta el segundo tiempo.", "Calm down, there's still the second half.", ["Cálmate, todavía falta el deducible.", "Cálmate, ya llegó tu taxi."]], ["A", "Bueno, ¿pedimos unas pizzas para el medio tiempo?", "Okay, should we order some pizzas for halftime?"], ["B", "Va, yo invito esta vez. La próxima te toca a ti.", "Okay, it's on me this time. Next time it's your turn.", ["Va, yo manejo a Rocky Point.", "Va, pero sin hielo y sin piña."]]], "g": [["chelas", "beers (slang)"], ["el refri", "the fridge"], ["empatar", "to tie"], ["golazo", "great goal"], ["de lujo", "amazing"], ["penal", "penalty kick"], ["segundo tiempo / medio tiempo", "second half / halftime"], ["te toca", "it's your turn"]]}, {"t": "Comprando regalos", "set": "Buscas un regalo para tu mamá en una tienda.", "a": "Vendedora", "l": [["A", "Buenas tardes, ¿busca algo en especial?", "Good afternoon, are you looking for something in particular?"], ["B", "Sí, un regalo de Navidad para mi mamá.", "Yes, a Christmas gift for my mom.", ["Sí, un taller para mi carro.", "Sí, una mesa para dos."]], ["A", "¿Qué le gusta a su mamá?", "What does your mom like?"], ["B", "Le encanta cocinar y tomar café en las mañanas.", "She loves to cook and drink coffee in the mornings.", ["Le encanta chocar en la carretera.", "Le encanta pagar la TUA."]], ["A", "Tenemos este juego de tazas de barro. Están muy bonitas.", "We have this set of clay mugs. They're very pretty."], ["B", "¡Me gustan! ¿Cuánto cuestan?", "I like them! How much are they?", ["¡Me gustan! ¿Dónde está la parada?", "¡Me gustan! ¿Ya está mi reclamo?"]], ["A", "Cuatrocientos cincuenta, y se las envuelvo para regalo sin costo.", "Four fifty, and I'll gift-wrap them at no cost."], ["B", "Perfecto, me las llevo. ¿Me da su ticket por si las quiere cambiar?", "Perfect, I'll take them. Can you give me the receipt in case she wants to exchange them?", ["Perfecto, me las llevo al taller.", "Perfecto, ¿me da tres de pastor?"]], ["A", "Claro, tiene treinta días para cambios.", "Of course, you have thirty days for exchanges."], ["B", "Muchas gracias. ¡Feliz Navidad!", "Thank you very much. Merry Christmas!", ["Muchas gracias, ¡buen viaje a Rocky Point!", "Muchas gracias, ¡aguas con el perro!"]]], "g": [["en especial", "in particular"], ["juego de tazas", "set of mugs"], ["barro", "clay"], ["envolver para regalo", "to gift-wrap"], ["sin costo", "free of charge"], ["ticket", "receipt"], ["cambios", "exchanges"]]}, {"t": "La fiesta de cumpleaños", "set": "Llegas a la fiesta de tu sobrina.", "a": "Tu hermana", "l": [["A", "¡Llegaste! Pásale, ya va a empezar el pastel.", "You made it! Come in, the cake is about to start."], ["B", "Perdón por la tardanza, había un tráfico horrible.", "Sorry I'm late, the traffic was horrible.", ["Perdón, ¿me da medio de masa?", "Perdón, ¿dónde firmo la póliza?"]], ["A", "No te preocupes. ¿Le trajiste algo a la niña?", "Don't worry. Did you bring something for the girl?"], ["B", "Sí, una muñeca y unos libros para colorear.", "Yes, a doll and some coloring books.", ["Sí, unas balatas nuevas.", "Sí, un garrafón de gasolina."]], ["A", "¡Le van a encantar! Ven, vamos a cantar las mañanitas.", "She's going to love them! Come on, let's sing Las Mañanitas."], ["B", "¡Vamos! ¿Y quién le va a dar la mordida al pastel?", "Let's go! And who's going to push her face in the cake?", ["¡Vamos! ¿Y quién paga el deducible?", "¡Vamos! ¿Y a qué hora cierra el banco?"]], ["A", "Ja, su papá siempre lo hace. ¿Quieres un plato de pozole?", "Ha, her dad always does it. Do you want a bowl of pozole?"], ["B", "¡Claro que sí! Me muero de hambre.", "Of course! I'm starving.", ["¡Claro que sí! Me muero de la cruda del Metro.", "Claro, pero se me ponchó la llanta."]], ["A", "Siéntate aquí junto a la abuela.", "Sit here next to grandma."], ["B", "Con gusto. ¡Qué bonita fiesta les quedó!", "Gladly. What a nice party you put together!", ["Con gusto, ¿me cobra la TUA?", "Con gusto, ¿me presta su credencial?"]]], "g": [["la tardanza", "being late"], ["muñeca", "doll"], ["las mañanitas", "traditional Mexican birthday song"], ["la mordida", "the bite into the cake (tradition)"], ["me muero de hambre", "I'm starving"], ["junto a", "next to"], ["les quedó bonita", "it turned out nice"]]}, {"t": "En el gimnasio", "set": "Es tu primer día en un gimnasio nuevo.", "a": "Instructor", "l": [["A", "¡Bienvenido! ¿Es tu primera vez aquí?", "Welcome! Is this your first time here?"], ["B", "Sí, me acabo de inscribir. No sé por dónde empezar.", "Yes, I just signed up. I don't know where to start.", ["Sí, me acabo de chocar en el semáforo.", "Sí, me acabo de comer tres tamales y un pozole."]], ["A", "Tranquilo. Primero calentamos diez minutos en la caminadora.", "Relax. First we warm up for ten minutes on the treadmill."], ["B", "Va. ¿Y después hacemos pesas?", "Okay. And then we do weights?", ["Va. ¿Y después cotizamos el seguro?", "Va. ¿Y después rompemos la piñata?"]], ["A", "Sí, pero poco peso al principio, para no lastimarte.", "Yes, but light weight at first, so you don't get hurt."], ["B", "Me parece bien. No quiero amanecer todo adolorido.", "Sounds good. I don't want to wake up all sore.", ["Me parece bien, pero sin cebolla.", "Me parece bien, el vuelo sale a las nueve."]], ["A", "Y toma mucha agua. ¿Trajiste tu botella?", "And drink lots of water. Did you bring your bottle?"], ["B", "Ay, se me olvidó en el carro. Ahorita voy por ella.", "Oh, I left it in the car. I'll go get it in a sec.", ["Ay, se me olvidó el aguinaldo.", "Sí, traje la boleta de calificaciones."]], ["A", "Órale. Te espero aquí para empezar.", "Okay. I'll wait for you here to start."], ["B", "Gracias, profe. ¡Ya vengo!", "Thanks, coach. Be right back!", ["Gracias, jefe. ¡Échele limón!", "Gracias, ¿cuánto es de todo?"]]], "g": [["inscribirse", "to sign up"], ["calentar", "to warm up"], ["caminadora", "treadmill"], ["pesas", "weights"], ["lastimarse", "to get hurt"], ["adolorido", "sore"], ["ir por", "to go get"], ["profe", "coach, teacher (casual)"]]}, {"t": "Llamada al técnico de internet", "set": "Tu internet no funciona y llamas a la compañía.", "a": "Técnico", "l": [["A", "Gracias por llamar. ¿En qué le podemos ayudar?", "Thanks for calling. How can we help you?"], ["B", "Hola, desde ayer no tengo internet en la casa.", "Hi, I haven't had internet at home since yesterday.", ["Hola, desde ayer no tengo tortillas en la casa.", "Hola, desde ayer me duele el corte de pelo."]], ["A", "¿Ya intentó apagar y prender el módem?", "Have you tried turning the modem off and on?"], ["B", "Sí, dos veces, pero la lucecita sigue en rojo.", "Yes, twice, but the little light is still red.", ["Sí, dos veces, pero el pozole sigue frío.", "Sí, con todo y barba."]], ["A", "Déjeme revisar. Sí, hay una falla en su zona.", "Let me check. Yes, there's an outage in your area."], ["B", "¿Y cuándo lo van a arreglar? Trabajo desde casa.", "And when are you going to fix it? I work from home.", ["¿Y cuándo sale la comida corrida?", "¿Y cuándo empieza la posada?"]], ["A", "Los técnicos ya están ahí. Debe regresar en unas dos horas.", "The technicians are already there. It should come back in about two hours."], ["B", "Ni modo. ¿Me pueden descontar el día en mi recibo?", "Oh well. Can you take the day off my bill?", ["Ni modo. ¿Me pueden envolver para regalo?", "Ni modo. ¿Me pueden cortar con máquina?"]], ["A", "Claro, le aplicamos un descuento en el próximo recibo.", "Sure, we'll apply a discount on your next bill."], ["B", "Se lo agradezco. Que tenga buen día.", "I appreciate it. Have a good day.", ["Se lo agradezco, ¡qué golazo!", "Se lo agradezco, ¿me da una bolsita?"]]], "g": [["apagar y prender", "to turn off and on"], ["lucecita", "little light"], ["falla", "outage, fault"], ["zona", "area"], ["trabajar desde casa", "to work from home"], ["recibo", "bill"], ["descuento", "discount"]]}, {"t": "Buscando departamento", "set": "Ves un departamento en renta.", "a": "Dueña", "l": [["A", "Buenas tardes, ¿viene a ver el departamento?", "Good afternoon, are you here to see the apartment?"], ["B", "Sí, vi el anuncio en internet. ¿Todavía está disponible?", "Yes, I saw the ad online. Is it still available?", ["Sí, vi el golazo en la tele.", "Sí, vi a la tía en la posada."]], ["A", "Sí. Tiene dos recámaras, un baño y cocina integral.", "Yes. It has two bedrooms, one bathroom and a fitted kitchen."], ["B", "¿Y cuánto es la renta al mes?", "And how much is the rent per month?", ["¿Y cuánto es el kilo de masa?", "¿Y cuánto es el pasaje del pesero?"]], ["A", "Nueve mil, con mantenimiento incluido.", "Nine thousand, maintenance fee included."], ["B", "¿Piden depósito o aval?", "Do you require a deposit or a guarantor?", ["¿Piden pastel o gelatina?", "¿Piden licencia o pasaporte para volar?"]], ["A", "Un mes de depósito y un mes por adelantado.", "One month's deposit and one month in advance."], ["B", "Me interesa. ¿Se permiten mascotas? Tengo un perrito.", "I'm interested. Are pets allowed? I have a little dog.", ["Me interesa. ¿Se permite pasarse el alto?", "Me interesa. ¿Tiene salsa verde?"]], ["A", "Sí, mientras sea pequeño no hay problema.", "Yes, as long as it's small there's no problem."], ["B", "¡Qué bueno! ¿Me manda el contrato para revisarlo?", "Great! Can you send me the contract to review?", ["¡Qué bueno! ¿Me manda una grúa?", "¡Qué bueno! ¿Me pone limón?"]]], "g": [["anuncio", "ad"], ["recámara", "bedroom (Mexico)"], ["cocina integral", "fitted kitchen"], ["mantenimiento", "building maintenance fee"], ["aval", "guarantor"], ["por adelantado", "in advance"], ["mascota", "pet"]]}, {"t": "En la gasolinera", "set": "Cargas gasolina en la carretera.", "a": "Despachador", "l": [["A", "Buenas, ¿cuánto le cargo?", "Hi, how much should I fill?"], ["B", "Lleno, por favor, de la verde.", "Fill it up, please, with regular.", ["Lleno, por favor, de pozole.", "Lleno, de tortillas de harina."]], ["A", "Claro. ¿Le reviso el aceite y las llantas?", "Sure. Should I check the oil and tires?"], ["B", "Sí, por favor. Vamos lejos y no quiero sorpresas.", "Yes, please. We're going far and I don't want surprises.", ["Sí, por favor, con cobertura amplia y deducible.", "Sí, por favor, a la Terminal 1."]], ["A", "El aceite está bien, pero a una llanta le falta aire.", "The oil is fine, but one tire is low on air."], ["B", "Ah, ¿me la puede inflar, por favor?", "Oh, can you fill it up for me, please?", ["Ah, ¿me la puede envolver para regalo?", "Ah, ¿me la puede cortar con tijera?"]], ["A", "Listo. También le limpio el parabrisas.", "Done. I'll clean the windshield too."], ["B", "Muy amable. ¿Aceptan tarjeta o nomás efectivo?", "Very kind. Do you take cards or just cash?", ["Muy amable. ¿Ya empezó el partido?", "Muy amable. ¿Hay agua de jamaica?"]], ["A", "Las dos. Le traigo la terminal.", "Both. I'll bring you the card reader."], ["B", "Gracias, y esto es para usted, por el servicio.", "Thanks, and this is for you, for the service.", ["Gracias, y esto es para el ajustador.", "Gracias, y aquí está mi credencial de elector."]]], "g": [["cargar gasolina", "to get gas"], ["lleno", "full tank"], ["la verde", "regular unleaded (green pump)"], ["llanta", "tire"], ["inflar", "to inflate"], ["parabrisas", "windshield"], ["efectivo", "cash"], ["terminal", "card reader"]]}, {"t": "Al doctor con la gripa", "set": "Vas al consultorio porque tienes gripa.", "a": "Doctora", "l": [["A", "Pase, siéntese. ¿Qué le trae por aquí?", "Come in, have a seat. What brings you here?"], ["B", "Tengo gripa desde el lunes y me duele la garganta.", "I've had a cold since Monday and my throat hurts.", ["Tengo gripa desde el lunes y se me ponchó la llanta.", "Tengo hambre y quiero tres de pastor."]], ["A", "¿Ha tenido fiebre?", "Have you had a fever?"], ["B", "Un poquito en las noches, pero nada fuerte.", "A little at night, but nothing serious.", ["Un poquito, pero ya pagué el depósito.", "Un poquito de salsa, nada más."]], ["A", "Abra la boca, por favor. Sí, tiene la garganta inflamada.", "Open your mouth, please. Yes, your throat is swollen."], ["B", "¿Es algo grave, doctora?", "Is it something serious, doctor?", ["¿Es algo de pastor, doctora?", "¿Es en la Terminal 2, doctora?"]], ["A", "No, es una infección viral. Descanse y tome muchos líquidos.", "No, it's a viral infection. Rest and drink lots of fluids."], ["B", "¿Puedo ir a trabajar mañana?", "Can I go to work tomorrow?", ["¿Puedo ir al antro mañana con fiebre?", "¿Puedo ir por los buñuelos mañana?"]], ["A", "Mejor quédese en casa dos días. Le doy una incapacidad.", "Better stay home two days. I'll give you a sick note."], ["B", "Muchas gracias, doctora. Me voy a cuidar.", "Thank you, doctor. I'll take care of myself.", ["Muchas gracias, ¿me da un kilo?", "Muchas gracias, ¡qué golazo!"]]], "g": [["gripa", "cold, flu (Mexico)"], ["garganta", "throat"], ["fiebre", "fever"], ["inflamado", "swollen"], ["grave", "serious"], ["líquidos", "fluids"], ["incapacidad", "sick note"], ["cuidarse", "to take care of oneself"]]}, {"t": "Planeando el viaje a Oaxaca", "set": "Planeas un viaje con tu esposa.", "a": "Tu esposa", "l": [["A", "¿Y si nos vamos a Oaxaca en las vacaciones?", "What if we go to Oaxaca for vacation?"], ["B", "¡Me late! Siempre he querido probar el mole negro.", "I'm in! I've always wanted to try black mole.", ["¡Me late! Siempre he querido cambiar las balatas.", "¡Me late! Siempre he querido pagar la renta."]], ["A", "¿Nos vamos en avión o en carro?", "Should we go by plane or by car?"], ["B", "Mejor en avión, son muchas horas manejando.", "Better by plane, it's a lot of hours driving.", ["Mejor en tortillería, son más baratas.", "Mejor con máquina de los lados."]], ["A", "Va. ¿Dónde nos quedamos? ¿Hotel o casa rentada?", "Okay. Where do we stay? Hotel or a rental house?"], ["B", "Un hotel en el centro, para caminar a todos lados.", "A hotel downtown, so we can walk everywhere.", ["Un hotel en el refri, con chelas.", "Un hotel con cobertura amplia."]], ["A", "Me encanta. Y hay que ir a Monte Albán.", "I love it. And we have to go to Monte Albán."], ["B", "Claro, y también a Hierve el Agua, dicen que es precioso.", "Of course, and to Hierve el Agua too, they say it's beautiful.", ["Claro, y también al taller por las balatas.", "Claro, y también al banco por un turno."]], ["A", "Entonces hay que comprar los boletos con anticipación.", "Then we have to buy the tickets in advance."], ["B", "Esta noche los busco en internet.", "I'll look for them online tonight.", ["Esta noche rompo la piñata.", "Esta noche me corto la barba."]]], "g": [["¿y si…?", "what if…?"], ["me late", "I'm in, I like it"], ["mole negro", "black mole sauce from Oaxaca"], ["quedarse", "to stay (lodging)"], ["casa rentada", "rental house"], ["precioso", "beautiful"], ["con anticipación", "in advance"]]}, {"t": "El carro no arranca", "set": "Tu carro no prende en la mañana y le pides ayuda a tu vecino.", "a": "Vecino", "l": [["A", "¿Qué pasó, vecino? Lo veo apurado.", "What happened, neighbor? You look stressed."], ["B", "El carro no arranca y ya voy tarde a la chamba.", "The car won't start and I'm already late for work.", ["El carro no arranca, pero el pozole está riquísimo.", "El carro está lleno de buñuelos."]], ["A", "A ver, ¿hace algún ruido cuando le da marcha?", "Let's see, does it make any noise when you crank it?"], ["B", "Nomás hace «clic, clic» y no prende.", "It just goes 'click, click' and doesn't start.", ["Nomás hace «dale, dale, dale».", "Nomás hace frío en la sierra."]], ["A", "Ha de ser la batería. Tengo cables, le paso corriente.", "It must be the battery. I have cables, I'll give you a jump."], ["B", "¡Usted es un ángel! Ya prendió, ¿verdad?", "You're an angel! It started, right?", ["¡Usted es un ángel! ¿Me da la cuenta?", "¡Usted es un ángel! ¿Ya empezó el gimnasio?"]], ["A", "Sí, pero llévela a revisar. La batería ya está vieja.", "Yes, but get it checked. The battery is old."], ["B", "Hoy saliendo del trabajo la llevo al taller.", "I'll take it to the shop today after work.", ["Hoy saliendo del trabajo me corto el pelo.", "Hoy saliendo me voy a Oaxaca."]], ["A", "Órale, que le vaya bien.", "Alright, have a good one."], ["B", "Gracias, vecino. Le debo una.", "Thanks, neighbor. I owe you one.", ["Gracias, vecino. ¿Le pongo limón?", "Gracias, vecino. ¡Feliz cumpleaños a la niña!"]]], "g": [["arrancar / prender", "to start (a car)"], ["apurado", "stressed, in a rush"], ["dar marcha", "to crank the engine"], ["ha de ser…", "it must be…"], ["pasar corriente", "to jump-start"], ["saliendo del trabajo", "right after work"], ["le debo una", "I owe you one"]]}, {"grp": "seguros", "t": "Renovación de póliza", "set": "Un cliente llama porque su póliza vence pronto. Tú eres el agente.", "a": "Cliente", "l": [["A", "Buenas tardes, me llegó un correo de que mi seguro se renueva.", "Good afternoon, I got an email saying my insurance is renewing."], ["B", "Así es. Su póliza vence el treinta de este mes.", "That's right. Your policy expires on the thirtieth of this month.", ["Así es. Su pozole sale en diez minutos.", "Así es, la posada es en la calle."]], ["A", "¿Y por qué subió el pago? Yo no tuve choques.", "And why did the payment go up? I didn't have any accidents."], ["B", "Subieron los costos de reparación en todo el estado, no es por usted.", "Repair costs went up across the state, it's not because of you.", ["Subió porque el árbitro no marcó el penal.", "Subió porque la horchata está cara."]], ["A", "Ah, ya veo. ¿Hay manera de bajarlo un poco?", "Oh, I see. Is there any way to lower it a bit?"], ["B", "Sí, si junta su seguro de casa con nosotros, le damos descuento.", "Yes, if you bundle your home insurance with us, we give you a discount.", ["Sí, si junta las tortillas con la masa.", "Sí, si se corta el pelo con máquina."]], ["A", "Mi seguro de casa está con otra compañía. ¿Cuánto me ahorraría?", "My home insurance is with another company. How much would I save?"], ["B", "Más o menos un quince por ciento en las dos pólizas.", "About fifteen percent on both policies.", ["Más o menos un kilo de aguacate.", "Más o menos dos horas en el Circuito."]], ["A", "Me interesa. ¿Me hace una cotización?", "I'm interested. Can you give me a quote?"], ["B", "Con gusto. Mándeme su póliza de casa actual y se la preparo hoy.", "Gladly. Send me your current home policy and I'll prepare it today.", ["Con gusto. Mándeme su boleto de avión.", "Con gusto, le traigo la terminal."]]], "g": [["renovarse", "to renew"], ["vencer", "to expire"], ["costos de reparación", "repair costs"], ["juntar pólizas", "to bundle policies"], ["ahorrar", "to save (money)"], ["por ciento", "percent"], ["cotización", "quote"]]}, {"grp": "seguros", "t": "Granizo en el carro", "set": "Una clienta llama porque le cayó granizo al carro. Tú eres el agente.", "a": "Clienta", "l": [["A", "¡Ay, joven! Cayó una granizada y mi carro quedó todo abollado.", "Oh, young man! There was a hailstorm and my car got all dented."], ["B", "Lo siento mucho. ¿Usted está bien? ¿Nadie se lastimó?", "I'm so sorry. Are you okay? Nobody got hurt?", ["Lo siento. ¿Quiere su tortilla de harina?", "Lo siento, ya cerró el banco."]], ["A", "No, gracias a Dios estaba dentro de la casa.", "No, thank God I was inside the house."], ["B", "Qué bueno. Su póliza tiene cobertura amplia, así que sí la cubre.", "Good. Your policy has full coverage, so it's covered.", ["Qué bueno, ¿quiere pesas o caminadora?", "Qué bueno, ¿le reviso el aceite?"]], ["A", "¿Y tengo que pagar algo?", "And do I have to pay anything?"], ["B", "Solo su deducible, que es de quinientos dólares.", "Just your deductible, which is five hundred dollars.", ["Solo la renta y el depósito.", "Solo la comida corrida con postre."]], ["A", "Está bien. ¿Qué hago ahora?", "Okay. What do I do now?"], ["B", "Tómele fotos de todos lados y súbalas a la aplicación.", "Take photos from every side and upload them to the app.", ["Tómele fotos a la piñata.", "Tómese un turno y espere."]], ["A", "Ahorita lo hago. ¿Y quién la va a revisar?", "I'll do it right now. And who's going to inspect it?"], ["B", "Un ajustador le va a llamar mañana para hacer la cita.", "An adjuster will call you tomorrow to set up the appointment.", ["Un peluquero le va a llamar mañana.", "Un taquero le va a llamar mañana."]]], "g": [["granizada / granizo", "hailstorm / hail"], ["abollado", "dented"], ["lastimarse", "to get hurt"], ["cubrir", "to cover"], ["deducible", "deductible"], ["subir a la aplicación", "to upload to the app"], ["hacer la cita", "to set up the appointment"]]}, {"grp": "seguros", "t": "Cambio de domicilio", "set": "Un cliente se muda y quiere actualizar su póliza. Tú eres el agente.", "a": "Cliente", "l": [["A", "Buenos días. Me voy a cambiar de casa y quiero avisarles.", "Good morning. I'm moving and I want to let you know."], ["B", "Gracias por avisar. ¿Cuál es su nueva dirección?", "Thanks for letting us know. What's your new address?", ["Gracias, ¿cuál es su nueva talla?", "Gracias, ¿cuál es su número de mesa?"]], ["A", "Me voy a Prescott, a unos veinte minutos de aquí.", "I'm moving to Prescott, about twenty minutes from here."], ["B", "Muy bien. El precio puede cambiar un poco según el código postal.", "Very good. The price may change a little depending on the zip code.", ["Muy bien, el pozole cambia según la abuela.", "Muy bien, la gasolina es de la verde."]], ["A", "¿Va a subir mucho?", "Is it going to go up a lot?"], ["B", "No creo. De hecho, en esa zona a veces baja.", "I don't think so. In fact, in that area it sometimes goes down.", ["No creo, el partido ya empezó.", "No creo, la tortilla está calientita."]], ["A", "¡Qué bien! ¿Y el carro se va a quedar en cochera?", "Great! And does it matter if the car stays in a garage?"], ["B", "Sí, ayuda. Si duerme en cochera, le aplico un pequeño descuento.", "Yes, it helps. If it's parked in a garage overnight, I apply a small discount.", ["Sí, ayuda, si trae su credencial de elector.", "Sí, ayuda, si toma mucha agua."]], ["A", "Perfecto. ¿Desde cuándo queda el cambio?", "Perfect. When does the change take effect?"], ["B", "Desde el día de la mudanza. Le mando la póliza nueva por correo.", "From moving day. I'll email you the new policy.", ["Desde el día de la posada, con buñuelos.", "Desde el segundo tiempo del partido."]]], "g": [["cambiarse de casa / mudarse", "to move"], ["avisar", "to let know"], ["dirección", "address"], ["código postal", "zip code"], ["de hecho", "in fact"], ["cochera", "garage"], ["la mudanza", "the move"]]}, {"grp": "seguros", "t": "Vidrio estrellado", "set": "Una clienta llama porque se le estrelló el parabrisas. Tú eres el agente.", "a": "Clienta", "l": [["A", "Hola, una piedra me pegó en la carretera y se estrelló el parabrisas.", "Hi, a rock hit me on the highway and the windshield cracked."], ["B", "Qué mala suerte. ¿Es una grieta grande o solo un piquete?", "What bad luck. Is it a big crack or just a chip?", ["Qué mala suerte. ¿Quiere de maíz o de harina?", "Qué mala suerte. ¿Ya rompió la piñata?"]], ["A", "Empezó chiquita, pero ya creció como diez centímetros.", "It started small, but it's already grown about ten centimeters."], ["B", "Entonces hay que cambiarlo. Su póliza incluye cristales sin deducible.", "Then it needs replacing. Your policy includes glass with no deductible.", ["Entonces hay que inflarlo. Su llanta está baja.", "Entonces hay que cortarlo con tijera."]], ["A", "¿De veras no tengo que pagar nada?", "Really, I don't have to pay anything?"], ["B", "Nada. Le mando a un técnico a su casa o a su trabajo.", "Nothing. I'll send a technician to your home or your work.", ["Nada, nomás el pastel y las mañanitas.", "Nada, nomás un kilo de masa."]], ["A", "Mejor a mi trabajo, el jueves en la mañana.", "Better at my work, Thursday morning."], ["B", "Listo, el jueves entre ocho y diez. Le llega un mensaje de confirmación.", "Done, Thursday between eight and ten. You'll get a confirmation text.", ["Listo, el jueves hay comida corrida.", "Listo, el jueves juega mi equipo."]], ["A", "Mil gracias, me salvó el día.", "Thanks a million, you saved my day."], ["B", "Para servirle. Mientras tanto, maneje con cuidado.", "Happy to help. In the meantime, drive carefully.", ["Para servirle. Mientras, tómese un turno.", "Para servirle, ¿le envuelvo para regalo?"]]], "g": [["estrellarse (un vidrio)", "to crack (glass)"], ["grieta", "crack"], ["piquete", "chip (in glass)"], ["cristales", "glass coverage"], ["¿de veras?", "really?"], ["mensaje de confirmación", "confirmation text"], ["me salvó el día", "you saved my day"], ["para servirle", "happy to help"]]}, {"grp": "seguros", "t": "Cliente nuevo por recomendación", "set": "Llega alguien que recomendó otro cliente. Tú eres el agente.", "a": "Cliente nuevo", "l": [["A", "Buenas, me recomendó mi compadre Ramón. Dice que usted lo atiende muy bien.", "Hi, my compadre Ramón recommended you. He says you take good care of him."], ["B", "¡Qué gusto! Don Ramón es muy buen cliente. ¿En qué le ayudo?", "How nice! Don Ramón is a great client. How can I help you?", ["¡Qué gusto! ¿Le pongo salsa verde?", "¡Qué gusto! ¿Ya llegó el técnico de internet?"]], ["A", "Quiero ver si me sale más barato el seguro de mis dos carros.", "I want to see if the insurance on my two cars comes out cheaper."], ["B", "Con gusto. ¿Con qué compañía está ahorita y cuánto paga?", "Gladly. What company are you with now and how much do you pay?", ["Con gusto. ¿Quiere un despunte o la barba?", "Con gusto. ¿De la verde o de la roja?"]], ["A", "Pago como trescientos al mes por los dos.", "I pay about three hundred a month for both."], ["B", "Déjeme cotizar. Con descuento por varios carros, le sale en doscientos cuarenta.", "Let me quote it. With a multi-car discount, it comes to two forty.", ["Déjeme cotizar el pozole y los buñuelos.", "Déjeme revisar el aceite y las llantas."]], ["A", "¡Son sesenta dólares menos al mes! ¿Con la misma cobertura?", "That's sixty dollars less a month! With the same coverage?"], ["B", "Sí, igual o mejor. Le enseño la comparación aquí en la pantalla.", "Yes, the same or better. I'll show you the comparison here on the screen.", ["Sí, igual que la comida corrida.", "Sí, igual que el partido del domingo."]], ["A", "Me convenció. ¿Qué necesita para empezar?", "You convinced me. What do you need to get started?"], ["B", "Sus licencias, los números de serie y la póliza actual. ¡Y salúdeme a don Ramón!", "Your licenses, the VINs and your current policy. And say hi to Don Ramón for me!", ["Sus tortillas, la masa y una bolsita.", "Su credencial y un turno en el banco."]]], "g": [["recomendar", "to recommend"], ["compadre", "close friend (also co-godparent)"], ["atender", "to serve, take care of (a client)"], ["descuento por varios carros", "multi-car discount"], ["igual o mejor", "the same or better"], ["me convenció", "you convinced me"], ["salúdeme a…", "say hi to … for me"]]}, {"grp": "seguros", "t": "Seguro de inquilino", "set": "Una joven que renta un departamento pregunta por un seguro. Tú eres el agente.", "a": "Clienta", "l": [["A", "Hola, el dueño de mi departamento me pide un seguro de inquilino.", "Hi, my apartment's owner is asking me for renter's insurance."], ["B", "Claro, es muy común. Cubre sus cosas y su responsabilidad civil.", "Sure, it's very common. It covers your belongings and your liability.", ["Claro, cubre las tortillas y la masa.", "Claro, es de la verde."]], ["A", "¿Y si se mete un ladrón y se lleva mi computadora?", "And if a thief gets in and takes my computer?"], ["B", "Sí está cubierto, menos el deducible.", "Yes, that's covered, minus the deductible.", ["Sí está cubierto, con todo y barba.", "Sí, con mole o con bistec."]], ["A", "¿Y si mi lavadora se descompone y moja el departamento de abajo?", "And if my washer breaks and floods the apartment below?"], ["B", "Para eso es la responsabilidad civil. Cubre los daños al vecino.", "That's what liability is for. It covers the damage to the neighbor.", ["Para eso es la caminadora del gimnasio.", "Para eso es la piñata de la posada."]], ["A", "Suena bien. ¿Cuánto cuesta más o menos?", "Sounds good. About how much does it cost?"], ["B", "Unos quince dólares al mes. Y si junta su carro, le baja todavía más.", "About fifteen dollars a month. And if you bundle your car, it goes down even more.", ["Unos quince pesos el kilo de tortillas.", "Unas dos horas en el Circuito."]], ["A", "¡Es baratísimo! ¿Me manda el comprobante para el dueño?", "That's so cheap! Can you send me the proof for the owner?"], ["B", "En cuanto lo firme, le mando el comprobante por correo.", "As soon as you sign, I'll email you the proof.", ["En cuanto llegue, le mando una grúa.", "En cuanto empiece el partido, le marco."]]], "g": [["inquilino", "renter, tenant"], ["sus cosas", "your belongings"], ["responsabilidad civil", "liability"], ["ladrón", "thief"], ["descomponerse", "to break down"], ["daños", "damage"], ["comprobante", "proof (document)"], ["en cuanto", "as soon as"]]}, {"grp": "seguros", "t": "Conductor con multa", "set": "Un cliente pregunta si una multa le va a subir el seguro. Tú eres el agente.", "a": "Cliente", "l": [["A", "Oiga, me pusieron una multa por exceso de velocidad. ¿Me va a subir el seguro?", "Hey, I got a speeding ticket. Is my insurance going to go up?"], ["B", "Depende. ¿Cuántas millas arriba del límite iba?", "It depends. How many miles over the limit were you going?", ["Depende. ¿Quiere sopa de fideo?", "Depende, ¿cuántos buñuelos trajo?"]], ["A", "Como doce millas. Iba tarde al trabajo.", "About twelve miles. I was late for work."], ["B", "Una multa así puede subirle un poco en la próxima renovación.", "A ticket like that may raise it a bit at your next renewal.", ["Una multa así le da cinco estrellas.", "Una multa así se paga con efectivo en la tortillería."]], ["A", "¡Ay, no! ¿Hay algo que pueda hacer?", "Oh, no! Is there anything I can do?"], ["B", "En algunos casos puede tomar una clase de manejo y se borra del récord.", "In some cases you can take a driving class and it's removed from your record.", ["En algunos casos puede tomar una clase de pesas.", "En algunos casos puede tomar agua de horchata."]], ["A", "Voy a preguntar en la corte. Gracias por el consejo.", "I'll ask at the court. Thanks for the advice."], ["B", "De nada. Y si se borra, avíseme para revisar su póliza.", "You're welcome. And if it's removed, let me know so I can review your policy.", ["De nada, y salúdeme a la abuelita.", "De nada, ¿me da su talla?"]], ["A", "Claro que sí. Y prometo manejar más despacio.", "Of course. And I promise to drive slower."], ["B", "¡Eso es lo más importante! Más vale llegar tarde que no llegar.", "That's the most important thing! Better late than never.", ["Eso es lo más importante: el mole negro.", "¡Eso es! Tres de pastor con todo."]]], "g": [["multa", "ticket, fine"], ["exceso de velocidad", "speeding"], ["el límite", "the speed limit"], ["renovación", "renewal"], ["clase de manejo", "driving class"], ["borrarse del récord", "to be removed from your record"], ["más vale llegar tarde que no llegar", "better late than never"]]}, {"grp": "seguros", "t": "Carro recién comprado", "set": "Un cliente acaba de comprar un carro y llama desde la agencia. Tú eres el agente.", "a": "Cliente", "l": [["A", "¡Buenas! Estoy en la agencia y acabo de comprar un carro nuevo.", "Hi! I'm at the dealership and I just bought a new car."], ["B", "¡Felicidades! ¿Quiere agregarlo a su póliza hoy mismo?", "Congratulations! Do you want to add it to your policy today?", ["¡Felicidades! ¿Quiere un plato de pozole?", "¡Felicidades! ¿Quiere tortillas de maíz?"]], ["A", "Sí, porque no me lo dejan sacar sin seguro.", "Yes, because they won't let me drive it off without insurance."], ["B", "Claro. ¿Me lee el número de serie que viene en el contrato?", "Sure. Can you read me the VIN on the contract?", ["Claro. ¿Me lee el menú de la fonda?", "Claro. ¿Me lee el marcador del partido?"]], ["A", "Ahí le va: tres, A, ocho… ¿se lo mando mejor en foto?", "Here it goes: three, A, eight… should I just send you a photo?"], ["B", "Sí, mejor mándemelo por mensaje para no equivocarnos.", "Yes, better text it to me so we don't make a mistake.", ["Sí, mejor mándeme una cubeta de agua.", "Sí, mejor mándeme a la peluquería."]], ["A", "Ya se lo mandé. ¿Lo financio, eso importa?", "I sent it. I'm financing it, does that matter?"], ["B", "Sí, el banco pide cobertura amplia. Lo pongo como beneficiario.", "Yes, the bank requires full coverage. I'll list them as the lienholder.", ["Sí, el banco pide un turno y la credencial.", "Sí, el banco cierra a las cinco."]], ["A", "Perfecto. ¿Y cuándo tengo el comprobante?", "Perfect. And when do I get the proof?"], ["B", "En cinco minutos le llega al correo. Ya puede manejarlo tranquilo.", "It'll be in your email in five minutes. You can drive it with peace of mind.", ["En cinco minutos sale la comida corrida.", "En cinco minutos empieza la posada."]]], "g": [["agencia", "car dealership (Mexico)"], ["agregar", "to add"], ["sacar el carro", "to drive the car off the lot"], ["número de serie", "VIN"], ["equivocarse", "to make a mistake"], ["financiar", "to finance"], ["beneficiario", "lienholder (on a car policy)"], ["tranquilo", "with peace of mind"]]}]
+[
+ {
+  "t": "Los tamales de Nochebuena",
+  "set": "Encargas tamales para la cena del 24.",
+  "a": "Doña Lupe",
+  "l": [
+   [
+    "A",
+    "¡Quihubo, mijo! ¿Vienes por los tamales?",
+    "Hey there, son! Are you here for the tamales?"
+   ],
+   [
+    "B",
+    "Sí, doña Lupe. Quiero encargar unos para Nochebuena.",
+    "Yes, Doña Lupe. I want to order some for Christmas Eve.",
+    [
+     "Sí, quiero cambiar la llanta de mi carro.",
+     "Sí, ya me cortaron el pelo ayer."
+    ]
+   ],
+   [
+    "A",
+    "Órale. ¿Cuántos van a querer y de qué?",
+    "Sure. How many do you want and what kind?"
+   ],
+   [
+    "B",
+    "Tres docenas: de rajas con queso, de verde y de dulce.",
+    "Three dozen: pepper strips with cheese, green salsa, and sweet.",
+    [
+     "Tres boletos para el camión de las ocho.",
+     "Tres pastillas cada ocho horas."
+    ]
+   ],
+   [
+    "A",
+    "Sale. ¿Se los aparto para el 24 en la mañana?",
+    "Okay. Shall I set them aside for the morning of the 24th?"
+   ],
+   [
+    "B",
+    "Mejor en la tarde, como a las cuatro, si se puede.",
+    "Better in the afternoon, around four, if possible.",
+    [
+     "Mejor con tarjeta de crédito y sin recibo.",
+     "Mejor un cuarto con vista al mar."
+    ]
+   ],
+   [
+    "A",
+    "Ahí te los tengo, bien calientitos. Me dejas un anticipo, ¿va?",
+    "I’ll have them ready, nice and hot. Leave me a deposit, okay?"
+   ],
+   [
+    "B",
+    "Va. Le dejo doscientos pesos y el resto se lo pago el 24.",
+    "Okay. I’ll leave you two hundred pesos and pay the rest on the 24th.",
+    [
+     "Va. Mi perro se llama Canelo y tiene tres años.",
+     "Va. El partido empieza a las siete."
+    ]
+   ],
+   [
+    "A",
+    "Perfecto. ¡Y no te olvides del atole!",
+    "Perfect. And don’t forget the atole!"
+   ],
+   [
+    "B",
+    "¡Claro que no! Apúnteme un litro de champurrado.",
+    "Of course not! Put me down for a liter of chocolate atole.",
+    [
+     "¡Claro que no! Ya pagué la luz.",
+     "¡Claro que no! El vuelo sale de la terminal dos."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¡quihubo!",
+    "hey! what’s up?"
+   ],
+   [
+    "mijo",
+    "son, dear (affectionate)"
+   ],
+   [
+    "encargar",
+    "to order in advance"
+   ],
+   [
+    "órale",
+    "okay, sure"
+   ],
+   [
+    "sale",
+    "okay, deal"
+   ],
+   [
+    "aparto",
+    "I set aside, reserve"
+   ],
+   [
+    "¿va?",
+    "okay? deal?"
+   ],
+   [
+    "apúnteme",
+    "put me down for"
+   ]
+  ]
+ },
+ {
+  "t": "Me cayó pesada la cena",
+  "set": "Comiste de más y vas a la farmacia.",
+  "a": "Farmacéutico",
+  "l": [
+   [
+    "A",
+    "Buenas tardes, ¿en qué le puedo ayudar?",
+    "Good afternoon, how can I help you?"
+   ],
+   [
+    "B",
+    "Buenas. Fíjese que me cayó pesada la cena de anoche.",
+    "Hi. You see, last night’s dinner didn’t sit well with me.",
+    [
+     "Buenas. Quiero dos kilos de tortillas.",
+     "Buenas. ¿A qué hora abre el estadio?"
+    ]
+   ],
+   [
+    "A",
+    "Ah, ¿le duele el estómago o tiene agruras?",
+    "Ah, does your stomach hurt or do you have heartburn?"
+   ],
+   [
+    "B",
+    "Traigo agruras y me siento bien lleno.",
+    "I’ve got heartburn and I feel really full.",
+    [
+     "Traigo el carro en el taller desde el lunes.",
+     "Traigo una piñata para la fiesta."
+    ]
+   ],
+   [
+    "A",
+    "Le recomiendo estas tabletas. Una después de cada comida.",
+    "I recommend these tablets. One after each meal."
+   ],
+   [
+    "B",
+    "¿Y no me van a dar sueño?",
+    "And they won’t make me sleepy?",
+    [
+     "¿Y me hace descuento en el boleto de avión?",
+     "¿Y cuántos goles metieron?"
+    ]
+   ],
+   [
+    "A",
+    "No, para nada. Y tómele leve, nada de picante unos días.",
+    "No, not at all. And take it easy, no spicy food for a few days."
+   ],
+   [
+    "B",
+    "Uy, eso va a estar difícil en estas fechas.",
+    "Ugh, that’s going to be hard this time of year.",
+    [
+     "Uy, se me olvidó regar las plantas.",
+     "Uy, el departamento no tiene estacionamiento."
+    ]
+   ],
+   [
+    "A",
+    "Ja, ja. Con moderación, nada más. Son ochenta y cinco pesos.",
+    "Ha ha. Just in moderation. That’s eighty-five pesos."
+   ],
+   [
+    "B",
+    "Aquí tiene. Gracias por el consejo.",
+    "Here you go. Thanks for the advice.",
+    [
+     "Aquí tiene. ¿Me pone tres docenas de tamales?",
+     "Aquí tiene. ¿Me corta las puntas, por favor?"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "fíjese que",
+    "you see… (to introduce news)"
+   ],
+   [
+    "me cayó pesada",
+    "it didn’t sit well with me"
+   ],
+   [
+    "agruras",
+    "heartburn"
+   ],
+   [
+    "traigo…",
+    "I’ve got… (a symptom)"
+   ],
+   [
+    "tómele leve",
+    "take it easy"
+   ],
+   [
+    "en estas fechas",
+    "at this time of year"
+   ],
+   [
+    "con moderación",
+    "in moderation"
+   ]
+  ]
+ },
+ {
+  "t": "El intercambio de regalos",
+  "set": "Hacen el intercambio de regalos en la oficina.",
+  "a": "Compañera de trabajo",
+  "l": [
+   [
+    "A",
+    "¡Oye! ¿Ya sabes a quién te tocó en el intercambio?",
+    "Hey! Do you know who you got in the gift exchange?"
+   ],
+   [
+    "B",
+    "Sí, me tocó el jefe. ¡Qué nervios!",
+    "Yes, I got the boss. So nervous!",
+    [
+     "Sí, me tocó pagar la renta el lunes.",
+     "Sí, me tocó la ventanilla en el avión."
+    ]
+   ],
+   [
+    "A",
+    "¡No manches! ¿Y qué le compraste?",
+    "No way! And what did you buy him?"
+   ],
+   [
+    "B",
+    "Una taza chida y un café de Chiapas.",
+    "A cool mug and some coffee from Chiapas.",
+    [
+     "Una cita con el dentista el viernes.",
+     "Un litro de aceite para el carro."
+    ]
+   ],
+   [
+    "A",
+    "Está padrísimo. El límite era de quinientos pesos, ¿no?",
+    "That’s awesome. The limit was five hundred pesos, right?"
+   ],
+   [
+    "B",
+    "Ajá, y me salió en cuatrocientos cincuenta.",
+    "Yeah, and it cost me four hundred fifty.",
+    [
+     "Ajá, y el camión pasa cada media hora.",
+     "Ajá, y la farmacia cierra a las nueve."
+    ]
+   ],
+   [
+    "A",
+    "A mí me tocó Rodrigo, el de sistemas. No tengo ni idea qué darle.",
+    "I got Rodrigo, from IT. I have no idea what to give him."
+   ],
+   [
+    "B",
+    "Dale unos audífonos, siempre anda escuchando música.",
+    "Give him some headphones, he’s always listening to music.",
+    [
+     "Dale una vuelta al carro antes de rentarlo.",
+     "Dale de comer al perro dos veces al día."
+    ]
+   ],
+   [
+    "A",
+    "¡Buena idea! Oye, el convivio es el viernes a las dos.",
+    "Good idea! Hey, the party is Friday at two."
+   ],
+   [
+    "B",
+    "Sale, ahí nos vemos. ¡Va a estar buenísimo!",
+    "Okay, see you there. It’s going to be great!",
+    [
+     "Sale, ahí me pones un kilo de jitomate.",
+     "Sale, ahí me vacunan contra la gripa."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "intercambio de regalos",
+    "gift exchange (Secret Santa)"
+   ],
+   [
+    "me tocó…",
+    "I got… (by draw)"
+   ],
+   [
+    "¡no manches!",
+    "no way!"
+   ],
+   [
+    "chida",
+    "cool"
+   ],
+   [
+    "padrísimo",
+    "awesome"
+   ],
+   [
+    "me salió en…",
+    "it cost me…"
+   ],
+   [
+    "convivio",
+    "office party, get-together"
+   ]
+  ]
+ },
+ {
+  "t": "Encargando la rosca",
+  "set": "Encargas una rosca de Reyes en la panadería.",
+  "a": "Panadero",
+  "l": [
+   [
+    "A",
+    "Buenos días. ¿Qué va a llevar?",
+    "Good morning. What will you have?"
+   ],
+   [
+    "B",
+    "Buenos días. Quiero encargar una rosca para el 6 de enero.",
+    "Good morning. I want to order a king cake for January 6th.",
+    [
+     "Buenos días. Quiero renovar mi pasaporte.",
+     "Buenos días. Quiero un corte de cabello."
+    ]
+   ],
+   [
+    "A",
+    "¿Chica, mediana o grande? La grande alcanza para veinte personas.",
+    "Small, medium or large? The large one is enough for twenty people."
+   ],
+   [
+    "B",
+    "La grande, porque viene toda la familia.",
+    "The large one, because the whole family is coming.",
+    [
+     "La grande, porque se me ponchó la llanta.",
+     "La grande, porque el vuelo se retrasó."
+    ]
+   ],
+   [
+    "A",
+    "¿La quiere sencilla o rellena de nata?",
+    "Do you want it plain or filled with cream?"
+   ],
+   [
+    "B",
+    "Rellena, por favor. ¿Cuántos muñequitos trae?",
+    "Filled, please. How many little figurines does it have?",
+    [
+     "Rellena, por favor. ¿Dónde queda la gasolinera?",
+     "Rellena, por favor. ¿Tiene cita con el doctor?"
+    ]
+   ],
+   [
+    "A",
+    "Trae seis. Al que le salga, invita los tamales el 2 de febrero.",
+    "It has six. Whoever gets one buys the tamales on February 2nd."
+   ],
+   [
+    "B",
+    "¡Ja! Ojalá no me toque a mí otra vez.",
+    "Ha! I hope I don’t get it again.",
+    [
+     "¡Ja! Ojalá llueva para regar el jardín.",
+     "¡Ja! Ojalá el banco esté abierto."
+    ]
+   ],
+   [
+    "A",
+    "Son cuatrocientos ochenta. Pase por ella el 5 en la tarde.",
+    "That’s four hundred eighty. Pick it up on the 5th in the afternoon."
+   ],
+   [
+    "B",
+    "Perfecto, aquí le dejo la mitad de una vez.",
+    "Perfect, I’ll leave you half right now.",
+    [
+     "Perfecto, aquí le dejo las llaves del departamento.",
+     "Perfecto, aquí le dejo la receta del doctor."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "rosca de Reyes",
+    "Three Kings bread (Jan 6)"
+   ],
+   [
+    "¿qué va a llevar?",
+    "what will you have?"
+   ],
+   [
+    "alcanza para",
+    "it’s enough for"
+   ],
+   [
+    "rellena de nata",
+    "filled with cream"
+   ],
+   [
+    "muñequitos",
+    "little figurines (baby Jesus)"
+   ],
+   [
+    "al que le salga",
+    "whoever gets it"
+   ],
+   [
+    "de una vez",
+    "right now, while I’m at it"
+   ]
+  ]
+ },
+ {
+  "t": "Tacos al pastor de noche",
+  "set": "Pides tacos en un puesto de la calle en la noche.",
+  "a": "Taquero",
+  "l": [
+   [
+    "A",
+    "¡Pásele, güero! ¿Qué le sirvo?",
+    "Come on in, buddy! What can I get you?"
+   ],
+   [
+    "B",
+    "Me da cinco al pastor con todo, porfa.",
+    "Give me five al pastor with everything, please.",
+    [
+     "Me da un boleto redondo a Monterrey, porfa.",
+     "Me da una cita para el martes, porfa."
+    ]
+   ],
+   [
+    "A",
+    "¿Con piña?",
+    "With pineapple?"
+   ],
+   [
+    "B",
+    "Sí, con piña, cebolla y cilantro.",
+    "Yes, with pineapple, onion and cilantro.",
+    [
+     "Sí, con deducible bajo.",
+     "Sí, con vista a la alberca."
+    ]
+   ],
+   [
+    "A",
+    "Ahí están. La salsa roja pica un buen, ¿eh?",
+    "There you go. The red salsa is really spicy, okay?"
+   ],
+   [
+    "B",
+    "No hay bronca, me encanta lo picosito.",
+    "No problem, I love spicy stuff.",
+    [
+     "No hay bronca, el plomero viene mañana.",
+     "No hay bronca, ya pagué la colegiatura."
+    ]
+   ],
+   [
+    "A",
+    "¿Algo de tomar? Hay horchata y jamaica.",
+    "Something to drink? There’s horchata and hibiscus."
+   ],
+   [
+    "B",
+    "Una de horchata bien fría, por favor.",
+    "A really cold horchata, please.",
+    [
+     "Una de rajas con queso para llevar.",
+     "Una talla más chica, por favor."
+    ]
+   ],
+   [
+    "A",
+    "¿Gusta otra orden o así está bien?",
+    "Would you like another order or is that it?"
+   ],
+   [
+    "B",
+    "Así está bien, ya quedé. ¿Cuánto le debo?",
+    "That’s it, I’m stuffed. How much do I owe you?",
+    [
+     "Así está bien, ya me vacuné.",
+     "Así está bien, el camión ya llegó."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¡pásele!",
+    "come on in!"
+   ],
+   [
+    "güero",
+    "buddy (lit. light-skinned; friendly)"
+   ],
+   [
+    "con todo",
+    "with everything (onion and cilantro)"
+   ],
+   [
+    "pica un buen",
+    "it’s really spicy"
+   ],
+   [
+    "no hay bronca",
+    "no problem"
+   ],
+   [
+    "picosito",
+    "nice and spicy"
+   ],
+   [
+    "ya quedé",
+    "I’m stuffed"
+   ],
+   [
+    "¿cuánto le debo?",
+    "how much do I owe you?"
+   ]
+  ]
+ },
+ {
+  "t": "Se tapó el fregadero",
+  "set": "Llamas al plomero porque el fregadero está tapado.",
+  "a": "Plomero",
+  "l": [
+   [
+    "A",
+    "¿Bueno? Plomería Martínez, a sus órdenes.",
+    "Hello? Martínez Plumbing, at your service."
+   ],
+   [
+    "B",
+    "Hola, buenas. Se me tapó el fregadero de la cocina.",
+    "Hi. My kitchen sink got clogged.",
+    [
+     "Hola, buenas. Quiero pedir una pizza grande.",
+     "Hola, buenas. Busco un vestido rojo."
+    ]
+   ],
+   [
+    "A",
+    "¿Y sale agua por abajo o nomás no baja?",
+    "And is water leaking underneath or is it just not draining?"
+   ],
+   [
+    "B",
+    "Nomás no baja, y ya huele feo.",
+    "It just won’t drain, and it already smells bad.",
+    [
+     "Nomás un kilo, y bien calientitas.",
+     "Nomás los fines de semana, y en la tarde."
+    ]
+   ],
+   [
+    "A",
+    "Ah, está bien. Puedo ir ahorita en la tarde, como a las cinco.",
+    "Ah, okay. I can come later this afternoon, around five."
+   ],
+   [
+    "B",
+    "¡Qué bueno! ¿Más o menos cuánto me cobraría?",
+    "Great! Roughly how much would you charge me?",
+    [
+     "¡Qué bueno! ¿Cuántos goles lleva el América?",
+     "¡Qué bueno! ¿En qué andén sale el tren?"
+    ]
+   ],
+   [
+    "A",
+    "La visita son trescientos, y ya ahí le digo si hay que cambiar algo.",
+    "The visit is three hundred, and then I’ll tell you if something needs replacing."
+   ],
+   [
+    "B",
+    "Sale, me parece bien. Le paso la dirección por WhatsApp.",
+    "Okay, sounds good. I’ll send you the address on WhatsApp.",
+    [
+     "Sale, me parece bien. Con piña y cebolla.",
+     "Sale, me parece bien. Tómela cada ocho horas."
+    ]
+   ],
+   [
+    "A",
+    "Perfecto. Mientras, no le eche nada de químicos, ¿eh?",
+    "Perfect. Meanwhile, don’t pour any chemicals in, okay?"
+   ],
+   [
+    "B",
+    "Ok, no le muevo a nada. Aquí lo espero.",
+    "Okay, I won’t touch anything. I’ll wait for you here.",
+    [
+     "Ok, nos vemos en el aeropuerto.",
+     "Ok, me da un café americano."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¿bueno?",
+    "hello? (phone, Mexico)"
+   ],
+   [
+    "a sus órdenes",
+    "at your service"
+   ],
+   [
+    "se me tapó",
+    "it got clogged on me"
+   ],
+   [
+    "nomás",
+    "just, only"
+   ],
+   [
+    "ahorita en la tarde",
+    "later this afternoon"
+   ],
+   [
+    "le paso…",
+    "I’ll send you…"
+   ],
+   [
+    "no le muevo a nada",
+    "I won’t touch anything"
+   ]
+  ]
+ },
+ {
+  "t": "En la central de autobuses",
+  "set": "Compras un boleto de camión para ir a Guadalajara.",
+  "a": "Taquillera",
+  "l": [
+   [
+    "A",
+    "Siguiente. ¿A dónde va?",
+    "Next. Where are you going?"
+   ],
+   [
+    "B",
+    "A Guadalajara, para mañana temprano.",
+    "To Guadalajara, for early tomorrow.",
+    [
+     "A la farmacia, porque me duele la panza.",
+     "Al gimnasio, pero mañana."
+    ]
+   ],
+   [
+    "A",
+    "Hay salida a las seis y a las siete y media. ¿Cuál le acomoda?",
+    "There’s a departure at six and at seven thirty. Which suits you?"
+   ],
+   [
+    "B",
+    "La de las siete y media. A las seis está muy de madrugada.",
+    "The seven thirty one. Six is way too early.",
+    [
+     "La de piña. La de queso está muy salada.",
+     "La azul. La roja está muy cara."
+    ]
+   ],
+   [
+    "A",
+    "¿Sencillo o redondo?",
+    "One-way or round-trip?"
+   ],
+   [
+    "B",
+    "Redondo, regreso el 2 de enero.",
+    "Round-trip, I’m coming back January 2nd.",
+    [
+     "Redondo, como de veinte personas.",
+     "Redondo, con todo y salsa."
+    ]
+   ],
+   [
+    "A",
+    "¿Pasillo o ventanilla?",
+    "Aisle or window?"
+   ],
+   [
+    "B",
+    "Ventanilla, para ir viendo el paisaje.",
+    "Window, so I can watch the scenery.",
+    [
+     "Ventanilla, para tapar el fregadero.",
+     "Ventanilla, porque traigo agruras."
+    ]
+   ],
+   [
+    "A",
+    "Son mil cuatrocientos. Esté aquí quince minutos antes, ¿sí?",
+    "That’s fourteen hundred. Be here fifteen minutes early, okay?"
+   ],
+   [
+    "B",
+    "Sí, gracias. ¿Por dónde es el andén?",
+    "Yes, thanks. Which way is the platform?",
+    [
+     "Sí, gracias. ¿Me pone más cilantro?",
+     "Sí, gracias. ¿A quién le tocó el jefe?"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "boleto de camión",
+    "bus ticket"
+   ],
+   [
+    "¿cuál le acomoda?",
+    "which one suits you?"
+   ],
+   [
+    "de madrugada",
+    "in the early morning hours"
+   ],
+   [
+    "sencillo",
+    "one-way ticket"
+   ],
+   [
+    "redondo",
+    "round-trip ticket"
+   ],
+   [
+    "pasillo o ventanilla",
+    "aisle or window"
+   ],
+   [
+    "andén",
+    "platform"
+   ]
+  ]
+ },
+ {
+  "t": "Llamada con la abuelita",
+  "set": "Tu abuelita te llama para saber si vienes en Navidad.",
+  "a": "Abuelita",
+  "l": [
+   [
+    "A",
+    "¡Mi niño! ¿Cómo estás? Ya ni me llamas.",
+    "My boy! How are you? You don’t even call me anymore."
+   ],
+   [
+    "B",
+    "¡Abue! Perdón, he andado a mil con el trabajo.",
+    "Grandma! Sorry, I’ve been super busy with work.",
+    [
+     "¡Abue! Perdón, me equivoqué de andén.",
+     "¡Abue! Perdón, la rosca está agotada."
+    ]
+   ],
+   [
+    "A",
+    "Bueno, bueno. ¿Siempre sí vienen para Navidad?",
+    "Okay, okay. So are you coming for Christmas after all?"
+   ],
+   [
+    "B",
+    "Sí, abue, llegamos el 24 en la mañana.",
+    "Yes, Grandma, we arrive on the morning of the 24th.",
+    [
+     "Sí, abue, la salsa pica un buen.",
+     "Sí, abue, ya cambié el aceite."
+    ]
+   ],
+   [
+    "A",
+    "¡Qué gusto! Voy a hacer pozole y buñuelos.",
+    "How nice! I’m going to make pozole and fritters."
+   ],
+   [
+    "B",
+    "¡Uy, qué rico! Ya se me hizo agua la boca.",
+    "Mmm, delicious! My mouth is already watering.",
+    [
+     "¡Uy, qué rico! Ya se me ponchó la llanta.",
+     "¡Uy, qué rico! Ya me tocó ventanilla."
+    ]
+   ],
+   [
+    "A",
+    "¿Y vas a traer a la novia? La quiero conocer.",
+    "And are you bringing your girlfriend? I want to meet her."
+   ],
+   [
+    "B",
+    "Sí, ella también viene. Le va a encantar su pozole.",
+    "Yes, she’s coming too. She’s going to love your pozole.",
+    [
+     "Sí, ella también viene. Pero el plomero no.",
+     "Sí, ella también viene. Se llama Plomería Martínez."
+    ]
+   ],
+   [
+    "A",
+    "Ay, qué bueno. Bueno, mijo, te dejo, que ya empieza mi novela.",
+    "Oh, good. Well, son, I’ll let you go, my soap opera is starting."
+   ],
+   [
+    "B",
+    "Va, abue. Cuídese mucho, la quiero.",
+    "Okay, Grandma. Take good care of yourself, love you.",
+    [
+     "Va, abue. Con piña, por favor.",
+     "Va, abue. ¿Me da el recibo?"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "abue",
+    "grandma (short)"
+   ],
+   [
+    "he andado a mil",
+    "I’ve been super busy"
+   ],
+   [
+    "¿siempre sí…?",
+    "so… after all?"
+   ],
+   [
+    "¡qué gusto!",
+    "how nice!"
+   ],
+   [
+    "se me hizo agua la boca",
+    "my mouth is watering"
+   ],
+   [
+    "te dejo",
+    "I’ll let you go"
+   ],
+   [
+    "novela",
+    "soap opera"
+   ]
+  ]
+ },
+ {
+  "t": "Comprando la piñata",
+  "set": "Buscas una piñata para la posada de tu hija.",
+  "a": "Vendedor",
+  "l": [
+   [
+    "A",
+    "¿Qué buscaba, joven? Tenemos de todas.",
+    "What were you looking for? We have all kinds."
+   ],
+   [
+    "B",
+    "Una piñata de estrella, de las tradicionales.",
+    "A star piñata, a traditional one.",
+    [
+     "Una llanta de refacción, de las grandes.",
+     "Una consulta con el dentista, de las rápidas."
+    ]
+   ],
+   [
+    "A",
+    "Esta de siete picos está bonita. ¿Le gusta?",
+    "This seven-pointed one is pretty. Do you like it?"
+   ],
+   [
+    "B",
+    "Está preciosa. ¿Es de barro o de cartón?",
+    "It’s gorgeous. Is it clay or cardboard?",
+    [
+     "Está preciosa. ¿Sale a las siete o a las seis?",
+     "Está preciosa. ¿Es de rajas o de dulce?"
+    ]
+   ],
+   [
+    "A",
+    "De cartón, para que no lastime a los niños.",
+    "Cardboard, so it doesn’t hurt the kids."
+   ],
+   [
+    "B",
+    "Mejor así. ¿También vende los dulces para rellenarla?",
+    "Better that way. Do you also sell the candy to fill it?",
+    [
+     "Mejor así. ¿También arregla fregaderos?",
+     "Mejor así. ¿También tiene boletos redondos?"
+    ]
+   ],
+   [
+    "A",
+    "Sí, tengo bolsas de un kilo con cacahuates y colación.",
+    "Yes, I have one-kilo bags with peanuts and colación candy."
+   ],
+   [
+    "B",
+    "Deme dos bolsas y la piñata. ¿Cuánto es todo?",
+    "Give me two bags and the piñata. How much is everything?",
+    [
+     "Deme dos tabletas y un vaso de agua.",
+     "Deme dos asientos de ventanilla."
+    ]
+   ],
+   [
+    "A",
+    "Le queda en seiscientos, ya con descuento.",
+    "It comes to six hundred, already with the discount."
+   ],
+   [
+    "B",
+    "¡Órale, qué buen precio! Aquí tiene.",
+    "Wow, what a good price! Here you go.",
+    [
+     "¡Órale, qué buen gol! Aquí tiene.",
+     "¡Órale, qué rico pozole! Aquí tiene."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¿qué buscaba?",
+    "what were you looking for?"
+   ],
+   [
+    "de todas",
+    "all kinds"
+   ],
+   [
+    "de siete picos",
+    "seven-pointed"
+   ],
+   [
+    "rellenarla",
+    "to fill it"
+   ],
+   [
+    "colación",
+    "traditional Christmas candy"
+   ],
+   [
+    "le queda en…",
+    "it comes to… for you"
+   ],
+   [
+    "¡qué buen precio!",
+    "what a good price!"
+   ]
+  ]
+ },
+ {
+  "t": "Fruta para el ponche",
+  "set": "Compras fruta en el tianguis para hacer ponche.",
+  "a": "Marchante",
+  "l": [
+   [
+    "A",
+    "¡Llévele, llévele! ¿Qué le damos, marchante?",
+    "Get it here! What can we give you?"
+   ],
+   [
+    "B",
+    "Busco tejocotes y guayabas para el ponche.",
+    "I’m looking for tejocotes and guavas for the punch.",
+    [
+     "Busco un plomero que venga hoy.",
+     "Busco el andén número cinco."
+    ]
+   ],
+   [
+    "A",
+    "Aquí tengo, bien frescecitos. ¿Cuánto le pongo?",
+    "Got them here, really fresh. How much shall I give you?"
+   ],
+   [
+    "B",
+    "Un kilo de cada uno, por favor.",
+    "A kilo of each, please.",
+    [
+     "Una de horchata bien fría.",
+     "Un boleto sencillo, por favor."
+    ]
+   ],
+   [
+    "A",
+    "¿Y caña? Sin caña no sabe igual el ponche.",
+    "And sugarcane? Punch doesn’t taste the same without it."
+   ],
+   [
+    "B",
+    "¡Cierto! Póngame unos trozos de caña también.",
+    "True! Give me some pieces of sugarcane too.",
+    [
+     "¡Cierto! Póngame una cita para el lunes.",
+     "¡Cierto! Póngame en la ventanilla."
+    ]
+   ],
+   [
+    "A",
+    "Ándele. ¿Algo más? La canela está a buen precio.",
+    "There you go. Anything else? The cinnamon is a good price."
+   ],
+   [
+    "B",
+    "Sí, deme un paquetito de canela y ya.",
+    "Yes, give me a little pack of cinnamon and that’s it.",
+    [
+     "Sí, deme un paquetito de tornillos y ya.",
+     "Sí, deme un cuarto doble y ya."
+    ]
+   ],
+   [
+    "A",
+    "Son ciento diez. Le doy una probadita de guayaba.",
+    "That’s one hundred ten. Here’s a little taste of guava."
+   ],
+   [
+    "B",
+    "¡Mmm, está dulcecita! Gracias, marchante.",
+    "Mmm, it’s so sweet! Thanks.",
+    [
+     "¡Mmm, está ponchada! Gracias, marchante.",
+     "¡Mmm, está tapado! Gracias, marchante."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "tianguis",
+    "street market"
+   ],
+   [
+    "¡llévele!",
+    "get it here! (vendor call)"
+   ],
+   [
+    "marchante",
+    "customer or vendor (market)"
+   ],
+   [
+    "frescecitos",
+    "nice and fresh"
+   ],
+   [
+    "¿cuánto le pongo?",
+    "how much shall I give you?"
+   ],
+   [
+    "ándele",
+    "there you go, okay"
+   ],
+   [
+    "probadita",
+    "little taste"
+   ],
+   [
+    "y ya",
+    "and that’s it"
+   ]
+  ]
+ },
+ {
+  "t": "En el veterinario",
+  "set": "Llevas a tu perro al veterinario porque no quiere comer.",
+  "a": "Veterinaria",
+  "l": [
+   [
+    "A",
+    "Hola, ¿cómo se llama este chiquito?",
+    "Hi, what’s this little one’s name?"
+   ],
+   [
+    "B",
+    "Se llama Frijol. Desde ayer no quiere comer.",
+    "His name is Frijol. He hasn’t wanted to eat since yesterday.",
+    [
+     "Se llama Frijol. Quiero dos de pastor.",
+     "Se llama Frijol. Sale a las siete y media."
+    ]
+   ],
+   [
+    "A",
+    "Mmm. ¿Comió algo raro estos días?",
+    "Hmm. Did he eat anything weird these days?"
+   ],
+   [
+    "B",
+    "Creo que se robó un tamal de la mesa.",
+    "I think he stole a tamale from the table.",
+    [
+     "Creo que se tapó el fregadero.",
+     "Creo que me tocó el jefe."
+    ]
+   ],
+   [
+    "A",
+    "¡Ay, Frijol! Eso le pudo caer mal. Déjeme revisarlo.",
+    "Oh, Frijol! That could have upset his stomach. Let me examine him."
+   ],
+   [
+    "B",
+    "¿Es algo grave, doctora?",
+    "Is it something serious, doctor?",
+    [
+     "¿Es de cartón, doctora?",
+     "¿Es redondo, doctora?"
+    ]
+   ],
+   [
+    "A",
+    "No, tranquilo. Tiene la panza inflamada, nada más. Le voy a dar un medicamento.",
+    "No, relax. His tummy is just bloated. I’m going to give him some medicine."
+   ],
+   [
+    "B",
+    "¡Uf, qué alivio! ¿Cada cuándo se lo doy?",
+    "Phew, what a relief! How often do I give it to him?",
+    [
+     "¡Uf, qué alivio! ¿Con piña o sin piña?",
+     "¡Uf, qué alivio! ¿Dónde está el convivio?"
+    ]
+   ],
+   [
+    "A",
+    "Cada doce horas, tres días. Y nada de comida de la mesa.",
+    "Every twelve hours, for three days. And no table food."
+   ],
+   [
+    "B",
+    "Entendido. Ya no le vamos a dar ni una probadita.",
+    "Understood. We won’t give him even a little taste.",
+    [
+     "Entendido. Ya no hay boletos para mañana.",
+     "Entendido. Ya pagué los tejocotes."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "chiquito",
+    "little one"
+   ],
+   [
+    "desde ayer",
+    "since yesterday"
+   ],
+   [
+    "le pudo caer mal",
+    "it could have upset his stomach"
+   ],
+   [
+    "¿es algo grave?",
+    "is it serious?"
+   ],
+   [
+    "¡qué alivio!",
+    "what a relief!"
+   ],
+   [
+    "¿cada cuándo?",
+    "how often?"
+   ],
+   [
+    "ni una probadita",
+    "not even a little taste"
+   ]
+  ]
+ },
+ {
+  "t": "Cita con el dentista",
+  "set": "Llamas para hacer una cita porque te duele una muela.",
+  "a": "Recepcionista",
+  "l": [
+   [
+    "A",
+    "Consultorio dental, buenos días.",
+    "Dental office, good morning."
+   ],
+   [
+    "B",
+    "Buenos días. Quisiera una cita, me duele una muela.",
+    "Good morning. I’d like an appointment, a molar hurts.",
+    [
+     "Buenos días. Quisiera una piñata de estrella.",
+     "Buenos días. Quisiera un kilo de guayaba."
+    ]
+   ],
+   [
+    "A",
+    "¿Le duele mucho o es una molestia leve?",
+    "Does it hurt a lot or is it mild discomfort?"
+   ],
+   [
+    "B",
+    "Me duele bastante cuando tomo algo frío.",
+    "It hurts quite a bit when I drink something cold.",
+    [
+     "Me queda bastante lejos el tianguis.",
+     "Me gusta bastante la salsa verde."
+    ]
+   ],
+   [
+    "A",
+    "La doctora tiene un espacio mañana a las diez. ¿Le queda bien?",
+    "The doctor has an opening tomorrow at ten. Does that work for you?"
+   ],
+   [
+    "B",
+    "Mañana a las diez está perfecto.",
+    "Tomorrow at ten is perfect.",
+    [
+     "Con piña y cebolla está perfecto.",
+     "De cartón está perfecto."
+    ]
+   ],
+   [
+    "A",
+    "¿Me da su nombre completo y un teléfono?",
+    "Can you give me your full name and a phone number?"
+   ],
+   [
+    "B",
+    "Claro, se lo mando por mensaje ahorita mismo.",
+    "Sure, I’ll text it to you right now.",
+    [
+     "Claro, se lo relleno de nata.",
+     "Claro, se lo dejo en seiscientos."
+    ]
+   ],
+   [
+    "A",
+    "Muy bien. Mientras, evite lo frío y lo muy dulce.",
+    "Very good. In the meantime, avoid cold and very sweet things."
+   ],
+   [
+    "B",
+    "Ok, adiós buñuelos por unos días. ¡Gracias!",
+    "Okay, goodbye fritters for a few days. Thanks!",
+    [
+     "Ok, me pone dos de pastor. ¡Gracias!",
+     "Ok, me tocó ventanilla. ¡Gracias!"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "consultorio dental",
+    "dental office"
+   ],
+   [
+    "muela",
+    "molar, back tooth"
+   ],
+   [
+    "molestia leve",
+    "mild discomfort"
+   ],
+   [
+    "bastante",
+    "quite a lot"
+   ],
+   [
+    "¿le queda bien?",
+    "does that work for you?"
+   ],
+   [
+    "ahorita mismo",
+    "right now"
+   ],
+   [
+    "evite",
+    "avoid"
+   ]
+  ]
+ },
+ {
+  "t": "Llegando al hotel",
+  "set": "Llegas a un hotel en Puerto Vallarta para las vacaciones.",
+  "a": "Recepcionista",
+  "l": [
+   [
+    "A",
+    "¡Bienvenido! ¿Tiene reservación?",
+    "Welcome! Do you have a reservation?"
+   ],
+   [
+    "B",
+    "Sí, a nombre de López, por cuatro noches.",
+    "Yes, under the name López, for four nights.",
+    [
+     "Sí, de rajas con queso, tres docenas.",
+     "Sí, cada doce horas por tres días."
+    ]
+   ],
+   [
+    "A",
+    "Aquí está. Habitación doble con vista al mar. ¿Me presta una identificación?",
+    "Here it is. Double room with ocean view. May I see an ID?"
+   ],
+   [
+    "B",
+    "Claro, aquí tiene mi credencial.",
+    "Sure, here’s my ID card.",
+    [
+     "Claro, aquí tiene mi piñata.",
+     "Claro, aquí tiene la masa."
+    ]
+   ],
+   [
+    "A",
+    "El desayuno es de siete a once en el restaurante de la alberca.",
+    "Breakfast is from seven to eleven at the pool restaurant."
+   ],
+   [
+    "B",
+    "¡Qué padre! ¿Y hasta qué hora está abierta la alberca?",
+    "Cool! And until what time is the pool open?",
+    [
+     "¡Qué padre! ¿Y cuánto cuesta el kilo de tejocote?",
+     "¡Qué padre! ¿Y el plomero a qué hora llega?"
+    ]
+   ],
+   [
+    "A",
+    "Hasta las diez de la noche. Le doy sus pulseras.",
+    "Until ten at night. Here are your wristbands."
+   ],
+   [
+    "B",
+    "Gracias. ¿Me podrían subir las maletas?",
+    "Thanks. Could you bring the bags up?",
+    [
+     "Gracias. ¿Me podrían tapar el fregadero?",
+     "Gracias. ¿Me podrían revisar la muela?"
+    ]
+   ],
+   [
+    "A",
+    "Con gusto, ahorita le mando al botones.",
+    "Gladly, I’ll send the bellhop right away."
+   ],
+   [
+    "B",
+    "Muy amable. ¡Ya me quiero ir a la playa!",
+    "Very kind. I can’t wait to go to the beach!",
+    [
+     "Muy amable. ¡Ya me quiero ir al dentista!",
+     "Muy amable. ¡Ya me quiero comer un tamal frío!"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "reservación",
+    "reservation"
+   ],
+   [
+    "a nombre de",
+    "under the name of"
+   ],
+   [
+    "vista al mar",
+    "ocean view"
+   ],
+   [
+    "credencial",
+    "ID card"
+   ],
+   [
+    "alberca",
+    "swimming pool (Mexico)"
+   ],
+   [
+    "¡qué padre!",
+    "cool!"
+   ],
+   [
+    "botones",
+    "bellhop"
+   ],
+   [
+    "muy amable",
+    "very kind"
+   ]
+  ]
+ },
+ {
+  "t": "En la lavandería",
+  "set": "Llevas ropa a la lavandería del barrio.",
+  "a": "Encargada",
+  "l": [
+   [
+    "A",
+    "Buenas, ¿lavado por kilo o autoservicio?",
+    "Hi, wash by the kilo or self-service?"
+   ],
+   [
+    "B",
+    "Por kilo, por favor. Traigo como cinco kilos.",
+    "By the kilo, please. I have about five kilos.",
+    [
+     "Ventanilla, por favor. Hasta Guadalajara.",
+     "Rellena, por favor. Con muñequitos."
+    ]
+   ],
+   [
+    "A",
+    "Ok. ¿Lo quiere doblado o en gancho?",
+    "Okay. Do you want it folded or on hangers?"
+   ],
+   [
+    "B",
+    "Doblado, nomás las camisas en gancho.",
+    "Folded, just the shirts on hangers.",
+    [
+     "Doblado, nomás con piña.",
+     "Doblado, nomás los domingos de partido."
+    ]
+   ],
+   [
+    "A",
+    "¿Le ponemos suavizante?",
+    "Shall we add fabric softener?"
+   ],
+   [
+    "B",
+    "Sí, pero que no huela muy fuerte, porfa.",
+    "Yes, but not too strong a smell, please.",
+    [
+     "Sí, pero que salga temprano, porfa.",
+     "Sí, pero que traiga seis muñequitos, porfa."
+    ]
+   ],
+   [
+    "A",
+    "Le queda listo mañana a mediodía.",
+    "It’ll be ready tomorrow at noon."
+   ],
+   [
+    "B",
+    "¿No habrá chance de tenerlo hoy en la noche?",
+    "Any chance of having it tonight?",
+    [
+     "¿No habrá chance de ver el mar desde aquí?",
+     "¿No habrá chance de cambiar la muela?"
+    ]
+   ],
+   [
+    "A",
+    "Mmm, por veinte pesos más se lo tengo a las siete.",
+    "Hmm, for twenty pesos more I’ll have it at seven."
+   ],
+   [
+    "B",
+    "Va que va. Aquí está mi número por si acaso.",
+    "Deal. Here’s my number just in case.",
+    [
+     "Va que va. Una de jamaica.",
+     "Va que va. Mi perro ya comió."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "por kilo",
+    "by the kilo"
+   ],
+   [
+    "autoservicio",
+    "self-service"
+   ],
+   [
+    "en gancho",
+    "on hangers"
+   ],
+   [
+    "suavizante",
+    "fabric softener"
+   ],
+   [
+    "¿no habrá chance…?",
+    "any chance…?"
+   ],
+   [
+    "va que va",
+    "deal, sounds good"
+   ],
+   [
+    "por si acaso",
+    "just in case"
+   ]
+  ]
+ },
+ {
+  "t": "Pizza a domicilio",
+  "set": "Pides pizza por teléfono para ver una película.",
+  "a": "Empleado de la pizzería",
+  "l": [
+   [
+    "A",
+    "Pizzas Don Toño, ¿qué le mandamos?",
+    "Don Toño’s Pizza, what can we send you?"
+   ],
+   [
+    "B",
+    "Una grande de pepperoni con orilla de queso.",
+    "A large pepperoni with cheese crust.",
+    [
+     "Una muela con molestia leve.",
+     "Una habitación con vista al mar."
+    ]
+   ],
+   [
+    "A",
+    "¿Para recoger o a domicilio?",
+    "Pickup or delivery?"
+   ],
+   [
+    "B",
+    "A domicilio, por favor. Es en la calle Hidalgo 45.",
+    "Delivery, please. It’s 45 Hidalgo Street.",
+    [
+     "A domicilio, por favor. Pasillo, no ventanilla.",
+     "A domicilio, por favor. Con suavizante."
+    ]
+   ],
+   [
+    "A",
+    "Tenemos promo: la segunda a mitad de precio. ¿Le entra?",
+    "We have a deal: the second one half price. Are you in?"
+   ],
+   [
+    "B",
+    "¡Órale, sí! La otra hawaiana.",
+    "Sure, yes! The other one Hawaiian.",
+    [
+     "¡Órale, sí! El tamal de dulce.",
+     "¡Órale, sí! Las camisas en gancho."
+    ]
+   ],
+   [
+    "A",
+    "Muy bien. Llega en unos cuarenta minutos. ¿Paga en efectivo?",
+    "Very good. It’ll arrive in about forty minutes. Paying cash?"
+   ],
+   [
+    "B",
+    "Sí, en efectivo. ¿Me traen cambio de quinientos?",
+    "Yes, cash. Can you bring change for five hundred?",
+    [
+     "Sí, en efectivo. ¿Me traen la credencial?",
+     "Sí, en efectivo. ¿Me traen a Frijol?"
+    ]
+   ],
+   [
+    "A",
+    "Claro que sí. ¡Que disfrute su película!",
+    "Of course. Enjoy your movie!"
+   ],
+   [
+    "B",
+    "Gracias, aquí los espero con hambre.",
+    "Thanks, I’ll be waiting here, hungry.",
+    [
+     "Gracias, aquí lo espero en el andén.",
+     "Gracias, aquí le dejo el anticipo de la rosca."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¿qué le mandamos?",
+    "what can we send you?"
+   ],
+   [
+    "orilla de queso",
+    "cheese-stuffed crust"
+   ],
+   [
+    "para recoger",
+    "for pickup"
+   ],
+   [
+    "a domicilio",
+    "delivery"
+   ],
+   [
+    "¿le entra?",
+    "are you in?"
+   ],
+   [
+    "en efectivo",
+    "in cash"
+   ],
+   [
+    "cambio de quinientos",
+    "change for 500"
+   ]
+  ]
+ },
+ {
+  "t": "La cena de Año Nuevo",
+  "set": "Planeas la cena de Año Nuevo con tu amiga.",
+  "a": "Amiga",
+  "l": [
+   [
+    "A",
+    "¿Qué onda? ¿Dónde vamos a pasar el Año Nuevo?",
+    "What’s up? Where are we spending New Year’s?"
+   ],
+   [
+    "B",
+    "Pensaba hacer una cena en mi casa. ¿Te late?",
+    "I was thinking of a dinner at my place. You like that idea?",
+    [
+     "Pensaba ir al dentista. ¿Te late?",
+     "Pensaba lavar por kilo. ¿Te late?"
+    ]
+   ],
+   [
+    "A",
+    "¡Me late un buen! ¿Qué llevo?",
+    "I love it! What should I bring?"
+   ],
+   [
+    "B",
+    "Trae las uvas para las doce campanadas.",
+    "Bring the grapes for the twelve chimes.",
+    [
+     "Trae las llaves del carro del taller.",
+     "Trae la receta del veterinario."
+    ]
+   ],
+   [
+    "A",
+    "Sale. ¿Y tú qué vas a preparar?",
+    "Okay. And what are you going to make?"
+   ],
+   [
+    "B",
+    "Bacalao, como hacía mi mamá, y una ensalada.",
+    "Salt cod, the way my mom made it, and a salad.",
+    [
+     "Un boleto redondo y una ventanilla.",
+     "Una cita a las diez y una limpieza."
+    ]
+   ],
+   [
+    "A",
+    "¿Y vamos a dar la vuelta a la cuadra con las maletas?",
+    "And are we going to walk around the block with suitcases?"
+   ],
+   [
+    "B",
+    "¡Obvio! Este año sí quiero viajar mucho.",
+    "Obviously! This year I really want to travel a lot.",
+    [
+     "¡Obvio! Este año sí me tocó el jefe.",
+     "¡Obvio! Con orilla de queso."
+    ]
+   ],
+   [
+    "A",
+    "Ja, ja. Bueno, ahí nos vemos el 31 a las nueve.",
+    "Ha ha. Okay, see you on the 31st at nine."
+   ],
+   [
+    "B",
+    "Va, no llegues tarde, ¿eh? ¡Nos vemos!",
+    "Okay, don’t be late, okay? See you!",
+    [
+     "Va, tómelo cada doce horas.",
+     "Va, la habitación es doble."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¿qué onda?",
+    "what’s up?"
+   ],
+   [
+    "¿te late?",
+    "do you like the idea?"
+   ],
+   [
+    "me late un buen",
+    "I really like it"
+   ],
+   [
+    "las doce campanadas",
+    "the twelve chimes (midnight)"
+   ],
+   [
+    "bacalao",
+    "salt cod dish"
+   ],
+   [
+    "dar la vuelta a la cuadra",
+    "to walk around the block"
+   ],
+   [
+    "¡obvio!",
+    "obviously!"
+   ]
+  ]
+ },
+ {
+  "t": "En la ferretería",
+  "set": "Compras cosas para poner las luces de Navidad.",
+  "a": "Empleado",
+  "l": [
+   [
+    "A",
+    "¿Qué se le ofrece, joven?",
+    "How can I help you?"
+   ],
+   [
+    "B",
+    "Necesito una extensión larga para las luces del árbol.",
+    "I need a long extension cord for the tree lights.",
+    [
+     "Necesito una cita para mañana a las diez.",
+     "Necesito un litro de champurrado."
+    ]
+   ],
+   [
+    "A",
+    "¿De cuántos metros? Tengo de cinco y de diez.",
+    "How many meters? I have five and ten."
+   ],
+   [
+    "B",
+    "La de diez, porque el enchufe me queda lejos.",
+    "The ten one, because the outlet is far away.",
+    [
+     "La de diez, porque traigo agruras.",
+     "La de diez, porque mi abuelita hace pozole."
+    ]
+   ],
+   [
+    "A",
+    "Ok. ¿Algo más? También tenemos multicontactos.",
+    "Okay. Anything else? We also have power strips."
+   ],
+   [
+    "B",
+    "Sí, uno, y unos ganchitos para colgar las luces en la fachada.",
+    "Yes, one, and some little hooks to hang the lights on the front of the house.",
+    [
+     "Sí, uno, y una orden de pastor con todo.",
+     "Sí, uno, y un asiento de pasillo."
+    ]
+   ],
+   [
+    "A",
+    "Aquí están. Ojo, no conecte demasiadas series en un solo enchufe.",
+    "Here you go. Careful, don’t plug too many light strings into one outlet."
+   ],
+   [
+    "B",
+    "Buen consejo, no quiero que se bote la luz.",
+    "Good tip, I don’t want the power to trip.",
+    [
+     "Buen consejo, no quiero que se me antoje el pozole.",
+     "Buen consejo, no quiero perder el vuelo."
+    ]
+   ],
+   [
+    "A",
+    "Exacto. Son trescientos veinte en total.",
+    "Exactly. That’s three hundred twenty total."
+   ],
+   [
+    "B",
+    "Aquí tiene. ¡Ahora sí va a quedar bien bonita la casa!",
+    "Here you go. Now the house is going to look really pretty!",
+    [
+     "Aquí tiene. ¡Ahora sí me va a dejar de doler la muela!",
+     "Aquí tiene. ¡Ahora sí ganamos el partido!"
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¿qué se le ofrece?",
+    "how can I help you?"
+   ],
+   [
+    "extensión",
+    "extension cord"
+   ],
+   [
+    "enchufe",
+    "outlet"
+   ],
+   [
+    "multicontactos",
+    "power strips"
+   ],
+   [
+    "fachada",
+    "front of a building"
+   ],
+   [
+    "ojo",
+    "careful, watch out"
+   ],
+   [
+    "se bote la luz",
+    "the power trips, goes out"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Cotización para un carro usado",
+  "set": "Una señora quiere una cotización para su carro. Tú eres el agente.",
+  "a": "Clienta",
+  "l": [
+   [
+    "A",
+    "Buenas tardes. Quiero cotizar un seguro para mi carro.",
+    "Good afternoon. I want to get a quote for my car insurance."
+   ],
+   [
+    "B",
+    "Con mucho gusto. ¿Qué año y modelo es?",
+    "Gladly. What year and model is it?",
+    [
+     "Con mucho gusto. ¿Con piña o sin piña?",
+     "Con mucho gusto. ¿Pasillo o ventanilla?"
+    ]
+   ],
+   [
+    "A",
+    "Es un sedán 2019. Lo uso para ir al trabajo.",
+    "It’s a 2019 sedan. I use it to go to work."
+   ],
+   [
+    "B",
+    "Perfecto. ¿Cuántas millas maneja más o menos al día?",
+    "Perfect. About how many miles do you drive a day?",
+    [
+     "Perfecto. ¿Cuántas docenas de tamales quiere?",
+     "Perfecto. ¿Cuántos años tiene su perro?"
+    ]
+   ],
+   [
+    "A",
+    "Como veinte millas. ¿Cuánto me saldría la cobertura completa?",
+    "About twenty miles. How much would full coverage cost me?"
+   ],
+   [
+    "B",
+    "Déjeme sacar la cotización. ¿Me permite su licencia?",
+    "Let me run the quote. May I see your license?",
+    [
+     "Déjeme revisar la muela. ¿Me abre la boca?",
+     "Déjeme servirle la horchata. ¿La quiere fría?"
+    ]
+   ],
+   [
+    "A",
+    "Aquí está. Ojalá no salga muy caro.",
+    "Here it is. I hope it’s not too expensive."
+   ],
+   [
+    "B",
+    "Le sale en ciento veinte al mes, con deducible de quinientos.",
+    "It comes to 120 a month, with a 500 deductible.",
+    [
+     "Le sale en ciento veinte la docena, con atole.",
+     "Le sale en ciento veinte el boleto, ida y vuelta."
+    ]
+   ],
+   [
+    "A",
+    "Está bien. ¿Y si escojo un deducible más alto?",
+    "Okay. And if I choose a higher deductible?"
+   ],
+   [
+    "B",
+    "Baja la mensualidad, pero paga más si tiene un choque.",
+    "The monthly payment goes down, but you pay more if you have a crash.",
+    [
+     "Baja la temperatura, pero mañana llueve.",
+     "Baja del camión, pero el andén está cerrado."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "cotizar",
+    "to get a quote"
+   ],
+   [
+    "con mucho gusto",
+    "gladly"
+   ],
+   [
+    "cobertura completa",
+    "full coverage"
+   ],
+   [
+    "¿cuánto me saldría?",
+    "how much would it cost me?"
+   ],
+   [
+    "sacar la cotización",
+    "to run the quote"
+   ],
+   [
+    "deducible",
+    "deductible"
+   ],
+   [
+    "mensualidad",
+    "monthly payment"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Mi hijo ya maneja",
+  "set": "Un señor quiere agregar a su hijo a la póliza. Tú eres el agente.",
+  "a": "Cliente",
+  "l": [
+   [
+    "A",
+    "Oiga, mi hijo acaba de sacar su licencia. ¿Qué tengo que hacer?",
+    "Listen, my son just got his license. What do I need to do?"
+   ],
+   [
+    "B",
+    "¡Felicidades! Hay que agregarlo como conductor a su póliza.",
+    "Congratulations! We need to add him as a driver to your policy.",
+    [
+     "¡Felicidades! Hay que comprar las uvas para las doce.",
+     "¡Felicidades! Hay que llevar al perro al veterinario."
+    ]
+   ],
+   [
+    "A",
+    "¿Y me va a subir mucho el seguro?",
+    "And will my insurance go up a lot?"
+   ],
+   [
+    "B",
+    "Sí sube un poco, pero hay descuento para buenos estudiantes.",
+    "It does go up a bit, but there’s a good-student discount.",
+    [
+     "Sí sube un poco, pero la alberca cierra a las diez.",
+     "Sí sube un poco, pero la salsa pica un buen."
+    ]
+   ],
+   [
+    "A",
+    "¡Ah, qué bien! Saca puros dieces en la escuela.",
+    "Oh, great! He gets straight A’s at school."
+   ],
+   [
+    "B",
+    "Entonces mándeme una copia de sus calificaciones.",
+    "Then send me a copy of his grades.",
+    [
+     "Entonces mándeme una pizza hawaiana.",
+     "Entonces mándeme las camisas en gancho."
+    ]
+   ],
+   [
+    "A",
+    "Va. ¿Le asigno el carro viejito o el nuevo?",
+    "Okay. Should I assign him the old car or the new one?"
+   ],
+   [
+    "B",
+    "Le conviene asignarle el viejito, sale más barato.",
+    "It’s better for you to assign him the old one, it’s cheaper.",
+    [
+     "Le conviene la de estrella, es más tradicional.",
+     "Le conviene la de las siete y media, es menos temprano."
+    ]
+   ],
+   [
+    "A",
+    "Perfecto. ¿Desde cuándo queda cubierto?",
+    "Perfect. Starting when is he covered?"
+   ],
+   [
+    "B",
+    "Desde hoy mismo. Ahorita le mando los papeles por correo.",
+    "Starting today. I’ll email you the papers right now.",
+    [
+     "Desde hoy mismo. Ahorita le mando al botones.",
+     "Desde hoy mismo. Ahorita sale el pastor."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "sacar su licencia",
+    "to get one’s license"
+   ],
+   [
+    "agregarlo como conductor",
+    "to add him as a driver"
+   ],
+   [
+    "descuento para buenos estudiantes",
+    "good-student discount"
+   ],
+   [
+    "puros dieces",
+    "straight A’s"
+   ],
+   [
+    "calificaciones",
+    "grades"
+   ],
+   [
+    "le conviene",
+    "it’s better for you"
+   ],
+   [
+    "hoy mismo",
+    "this very day"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Golpe en el estacionamiento",
+  "set": "Una clienta llama porque le pegaron al carro en un estacionamiento. Tú eres el agente.",
+  "a": "Clienta",
+  "l": [
+   [
+    "A",
+    "¡Hola! Fíjese que salí del súper y mi carro tenía un golpe.",
+    "Hi! You see, I came out of the supermarket and my car had a dent."
+   ],
+   [
+    "B",
+    "¡Ay, qué mala onda! ¿Usted está bien?",
+    "Oh, what a bummer! Are you okay?",
+    [
+     "¡Ay, qué padre! ¿Ya fue a la alberca?",
+     "¡Ay, qué rico! ¿Le pongo más canela?"
+    ]
+   ],
+   [
+    "A",
+    "Sí, yo estoy bien. Pero no dejaron ni una nota.",
+    "Yes, I’m fine. But they didn’t even leave a note."
+   ],
+   [
+    "B",
+    "Entiendo. ¿Hay cámaras en el estacionamiento?",
+    "I understand. Are there cameras in the parking lot?",
+    [
+     "Entiendo. ¿Hay tejocotes en el tianguis?",
+     "Entiendo. ¿Hay habitación con vista al mar?"
+    ]
+   ],
+   [
+    "A",
+    "Creo que sí. ¿Eso me ayuda?",
+    "I think so. Does that help me?"
+   ],
+   [
+    "B",
+    "Sí, pida el video y vamos a abrir un reclamo.",
+    "Yes, ask for the video and we’ll open a claim.",
+    [
+     "Sí, pida la rosca y vamos a partirla.",
+     "Sí, pida la horchata y vamos a brindar."
+    ]
+   ],
+   [
+    "A",
+    "¿Y tengo que pagar el deducible?",
+    "And do I have to pay the deductible?"
+   ],
+   [
+    "B",
+    "Con su cobertura de choque, sí, pero si encuentran al responsable se lo reembolsan.",
+    "With your collision coverage, yes, but if they find who did it, you get it back.",
+    [
+     "Con su suavizante, sí, pero no huele fuerte.",
+     "Con su boleto redondo, sí, pero regresa el 2."
+    ]
+   ],
+   [
+    "A",
+    "Ok. Le mando las fotos del golpe ahorita.",
+    "Okay. I’ll send you photos of the dent right now."
+   ],
+   [
+    "B",
+    "Perfecto. En cuanto las reciba, le doy su número de reclamo.",
+    "Perfect. As soon as I get them, I’ll give you your claim number.",
+    [
+     "Perfecto. En cuanto las reciba, le sirvo los tacos.",
+     "Perfecto. En cuanto las reciba, le cuelgo las luces."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "golpe",
+    "dent, hit"
+   ],
+   [
+    "¡qué mala onda!",
+    "what a bummer!"
+   ],
+   [
+    "ni una nota",
+    "not even a note"
+   ],
+   [
+    "abrir un reclamo",
+    "to open a claim"
+   ],
+   [
+    "cobertura de choque",
+    "collision coverage"
+   ],
+   [
+    "reembolsan",
+    "they reimburse"
+   ],
+   [
+    "en cuanto",
+    "as soon as"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Sin batería en la carretera",
+  "set": "Un cliente se quedó sin batería en la carretera. Tú eres el agente.",
+  "a": "Cliente",
+  "l": [
+   [
+    "A",
+    "¡Ayúdeme! Se me murió la batería en la carretera rumbo a Tucson.",
+    "Help me! My battery died on the highway on the way to Tucson."
+   ],
+   [
+    "B",
+    "Tranquilo, ¿está en un lugar seguro?",
+    "Stay calm, are you in a safe place?",
+    [
+     "Tranquilo, ¿ya pidió la pizza?",
+     "Tranquilo, ¿ya compró la piñata?"
+    ]
+   ],
+   [
+    "A",
+    "Sí, estoy en el acotamiento con las intermitentes prendidas.",
+    "Yes, I’m on the shoulder with the hazard lights on."
+   ],
+   [
+    "B",
+    "Muy bien. Tiene asistencia en el camino; le mando una grúa o alguien para pasarle corriente.",
+    "Very good. You have roadside assistance; I’ll send a tow truck or someone to jump-start it.",
+    [
+     "Muy bien. Tiene cita con el dentista; le mando un recordatorio.",
+     "Muy bien. Tiene reservación; le mando al botones."
+    ]
+   ],
+   [
+    "A",
+    "¿Cuánto tiempo tardan más o menos?",
+    "About how long will they take?"
+   ],
+   [
+    "B",
+    "Como cuarenta y cinco minutos. ¿En qué milla está?",
+    "About forty-five minutes. What mile marker are you at?",
+    [
+     "Como cuarenta y cinco minutos. ¿Qué talla de camisa usa?",
+     "Como cuarenta y cinco minutos. ¿Me da un kilo de masa?"
+    ]
+   ],
+   [
+    "A",
+    "Cerca de la milla 210. ¿Me va a costar algo?",
+    "Near mile 210. Will it cost me anything?"
+   ],
+   [
+    "B",
+    "No, el servicio está incluido en su póliza.",
+    "No, the service is included in your policy.",
+    [
+     "No, la salsa no pica nada.",
+     "No, el perro ya comió."
+    ]
+   ],
+   [
+    "A",
+    "¡Qué alivio! Muchas gracias.",
+    "What a relief! Thank you so much."
+   ],
+   [
+    "B",
+    "No hay de qué. Le escribo cuando la grúa vaya en camino.",
+    "You’re welcome. I’ll text you when the tow truck is on its way.",
+    [
+     "No hay de qué. Le escribo cuando salga la rosca.",
+     "No hay de qué. Le escribo cuando lleguen las uvas."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "se me murió la batería",
+    "my battery died"
+   ],
+   [
+    "acotamiento",
+    "road shoulder"
+   ],
+   [
+    "intermitentes",
+    "hazard lights"
+   ],
+   [
+    "asistencia en el camino",
+    "roadside assistance"
+   ],
+   [
+    "grúa",
+    "tow truck"
+   ],
+   [
+    "pasarle corriente",
+    "to jump-start it"
+   ],
+   [
+    "en camino",
+    "on the way"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Un pago atrasado",
+  "set": "Una clienta se atrasó con su pago. Tú eres el agente.",
+  "a": "Clienta",
+  "l": [
+   [
+    "A",
+    "Hola, me llegó un aviso de que mi póliza se va a cancelar.",
+    "Hi, I got a notice that my policy is going to be canceled."
+   ],
+   [
+    "B",
+    "Déjeme revisar. Sí, quedó pendiente el pago de diciembre.",
+    "Let me check. Yes, the December payment is still pending.",
+    [
+     "Déjeme revisar. Sí, la alberca está abierta.",
+     "Déjeme revisar. Sí, la piñata es de cartón."
+    ]
+   ],
+   [
+    "A",
+    "¡Ay, con tantos gastos de las fiestas se me pasó!",
+    "Oh, with all the holiday expenses it slipped my mind!"
+   ],
+   [
+    "B",
+    "No se preocupe, todavía está a tiempo de pagarlo.",
+    "Don’t worry, there’s still time to pay it.",
+    [
+     "No se preocupe, todavía hay tamales de dulce.",
+     "No se preocupe, todavía no sale el camión."
+    ]
+   ],
+   [
+    "A",
+    "¿Puedo pagar ahorita por teléfono?",
+    "Can I pay right now by phone?"
+   ],
+   [
+    "B",
+    "Claro, con tarjeta de débito o crédito. ¿Cuál prefiere?",
+    "Sure, by debit or credit card. Which do you prefer?",
+    [
+     "Claro, con piña o sin piña. ¿Cuál prefiere?",
+     "Claro, pasillo o ventanilla. ¿Cuál prefiere?"
+    ]
+   ],
+   [
+    "A",
+    "Con débito. ¿Y no hay recargo?",
+    "Debit. And is there a late fee?"
+   ],
+   [
+    "B",
+    "Hay un recargo chiquito, pero su cobertura sigue sin interrupción.",
+    "There’s a small fee, but your coverage continues without interruption.",
+    [
+     "Hay un recargo chiquito, pero la pizza llega caliente.",
+     "Hay un recargo chiquito, pero el perro está bien."
+    ]
+   ],
+   [
+    "A",
+    "Ok. ¿Y cómo hago para que no me vuelva a pasar?",
+    "Okay. And how do I make sure it doesn’t happen again?"
+   ],
+   [
+    "B",
+    "Le puedo poner el pago automático cada mes.",
+    "I can set you up with automatic payment every month.",
+    [
+     "Le puedo poner más cilantro.",
+     "Le puedo poner las luces en la fachada."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "aviso",
+    "notice"
+   ],
+   [
+    "quedó pendiente",
+    "it’s still unpaid, pending"
+   ],
+   [
+    "se me pasó",
+    "it slipped my mind"
+   ],
+   [
+    "está a tiempo",
+    "there’s still time"
+   ],
+   [
+    "recargo",
+    "late fee, surcharge"
+   ],
+   [
+    "sin interrupción",
+    "without interruption"
+   ],
+   [
+    "pago automático",
+    "automatic payment"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Una troca más",
+  "set": "Un cliente compró una troca y quiere agregarla a su póliza. Tú eres el agente.",
+  "a": "Cliente",
+  "l": [
+   [
+    "A",
+    "¿Qué tal? Me compré una troca y la quiero meter al seguro.",
+    "How’s it going? I bought a pickup and want to add it to my insurance."
+   ],
+   [
+    "B",
+    "¡Qué buena noticia! ¿Me pasa el número de serie?",
+    "Great news! Can you give me the VIN?",
+    [
+     "¡Qué buena noticia! ¿Me pasa la salsa verde?",
+     "¡Qué buena noticia! ¿Me pasa la llave del cuarto?"
+    ]
+   ],
+   [
+    "A",
+    "Sí, aquí lo tengo en la factura. ¿Hay descuento por tener dos?",
+    "Yes, I have it here on the invoice. Is there a discount for having two?"
+   ],
+   [
+    "B",
+    "Sí, tiene descuento por varios vehículos.",
+    "Yes, you get a multi-vehicle discount.",
+    [
+     "Sí, tiene descuento por varias piñatas.",
+     "Sí, tiene descuento por kilo de ropa."
+    ]
+   ],
+   [
+    "A",
+    "¡Chido! ¿La troca necesita la misma cobertura que el carro?",
+    "Cool! Does the pickup need the same coverage as the car?"
+   ],
+   [
+    "B",
+    "Como es financiada, el banco le va a pedir cobertura completa.",
+    "Since it’s financed, the bank will require full coverage.",
+    [
+     "Como es diciembre, el panadero le va a pedir anticipo.",
+     "Como es temprano, el taquero le va a servir horchata."
+    ]
+   ],
+   [
+    "A",
+    "Ah, ok. Mi esposa la va a manejar más que yo.",
+    "Ah, okay. My wife is going to drive it more than me."
+   ],
+   [
+    "B",
+    "Entonces la ponemos a ella como conductora principal.",
+    "Then we’ll put her as the primary driver.",
+    [
+     "Entonces la ponemos a ella en la ventanilla.",
+     "Entonces la ponemos a ella a lavar por kilo."
+    ]
+   ],
+   [
+    "A",
+    "Sale. ¿Ya puedo salir manejando de la agencia?",
+    "Okay. Can I drive off the lot now?"
+   ],
+   [
+    "B",
+    "Sí, ya quedó. Le mando su tarjeta de seguro al celular.",
+    "Yes, all set. I’ll send your insurance card to your phone.",
+    [
+     "Sí, ya quedó. Le mando la pizza a domicilio.",
+     "Sí, ya quedó. Le mando el boleto a Guadalajara."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "troca",
+    "pickup truck (northern Mexico)"
+   ],
+   [
+    "meter al seguro",
+    "to add to the insurance"
+   ],
+   [
+    "número de serie",
+    "VIN"
+   ],
+   [
+    "descuento por varios vehículos",
+    "multi-vehicle discount"
+   ],
+   [
+    "financiada",
+    "financed"
+   ],
+   [
+    "conductora principal",
+    "primary driver"
+   ],
+   [
+    "ya quedó",
+    "it’s done, all set"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "¿Puedo prestar mi carro?",
+  "set": "Una clienta pregunta si su seguro cubre a su prima si maneja su carro. Tú eres el agente.",
+  "a": "Clienta",
+  "l": [
+   [
+    "A",
+    "Oiga, una pregunta. Mi prima viene de visita y quiere usar mi carro.",
+    "Listen, a question. My cousin is coming to visit and wants to use my car."
+   ],
+   [
+    "B",
+    "Claro. ¿Ella tiene licencia vigente?",
+    "Sure. Does she have a valid license?",
+    [
+     "Claro. ¿Ella quiere tamales de verde?",
+     "Claro. ¿Ella prefiere la piñata de estrella?"
+    ]
+   ],
+   [
+    "A",
+    "Sí, de California. ¿Mi seguro la cubre?",
+    "Yes, from California. Does my insurance cover her?"
+   ],
+   [
+    "B",
+    "En general sí; el seguro sigue al carro si usted le da permiso.",
+    "Generally yes; the insurance follows the car if you give her permission.",
+    [
+     "En general sí; la rosca trae seis muñequitos.",
+     "En general sí; la alberca abre a las siete."
+    ]
+   ],
+   [
+    "A",
+    "¿Y si se queda un mes entero?",
+    "And if she stays a whole month?"
+   ],
+   [
+    "B",
+    "Si lo va a usar seguido, mejor la agregamos a la póliza.",
+    "If she’s going to use it often, we’d better add her to the policy.",
+    [
+     "Si lo va a usar seguido, mejor le ponemos suavizante.",
+     "Si lo va a usar seguido, mejor pedimos otra orden."
+    ]
+   ],
+   [
+    "A",
+    "Ah, ok. ¿Y cuánto costaría agregarla por un mes?",
+    "Ah, okay. And how much would it cost to add her for a month?"
+   ],
+   [
+    "B",
+    "Déjeme checarlo. Le hablo en diez minutos con el precio.",
+    "Let me check. I’ll call you in ten minutes with the price.",
+    [
+     "Déjeme checarlo. Le traigo la orilla de queso.",
+     "Déjeme checarlo. Le cuelgo los ganchitos."
+    ]
+   ],
+   [
+    "A",
+    "Perfecto, se lo agradezco mucho.",
+    "Perfect, I really appreciate it."
+   ],
+   [
+    "B",
+    "Para servirle. Y que disfruten la visita.",
+    "At your service. And enjoy the visit.",
+    [
+     "Para servirle. Y que se mejore Frijol.",
+     "Para servirle. Y que no se le tape el fregadero."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "viene de visita",
+    "is coming to visit"
+   ],
+   [
+    "licencia vigente",
+    "valid license"
+   ],
+   [
+    "el seguro sigue al carro",
+    "insurance follows the car"
+   ],
+   [
+    "le da permiso",
+    "you give her permission"
+   ],
+   [
+    "seguido",
+    "often"
+   ],
+   [
+    "checarlo",
+    "to check it"
+   ],
+   [
+    "para servirle",
+    "at your service"
+   ]
+  ]
+ },
+ {
+  "grp": "seguros",
+  "t": "Manejando a Sonora",
+  "set": "Un cliente va a manejar a México para las fiestas. Tú eres el agente.",
+  "a": "Cliente",
+  "l": [
+   [
+    "A",
+    "Buenas. Me voy a Hermosillo en carro para Año Nuevo. ¿Mi seguro me cubre allá?",
+    "Hi. I’m driving to Hermosillo for New Year’s. Does my insurance cover me there?"
+   ],
+   [
+    "B",
+    "Ojo: su póliza de Arizona no lo cubre en México.",
+    "Careful: your Arizona policy doesn’t cover you in Mexico.",
+    [
+     "Ojo: la salsa roja pica un buen.",
+     "Ojo: la habitación no tiene vista al mar."
+    ]
+   ],
+   [
+    "A",
+    "¡No manches! ¿Y entonces qué hago?",
+    "No way! So what do I do?"
+   ],
+   [
+    "B",
+    "Necesita un seguro mexicano por los días del viaje.",
+    "You need Mexican insurance for the days of the trip.",
+    [
+     "Necesita una extensión de diez metros.",
+     "Necesita una rosca para veinte personas."
+    ]
+   ],
+   [
+    "A",
+    "¿Y eso se puede sacar por internet?",
+    "And can I get that online?"
+   ],
+   [
+    "B",
+    "Sí, y se lo puedo ayudar a sacar desde aquí.",
+    "Yes, and I can help you get it from here.",
+    [
+     "Sí, y se lo puedo lavar por kilo.",
+     "Sí, y se lo puedo rellenar de nata."
+    ]
+   ],
+   [
+    "A",
+    "Órale. Voy del 29 de diciembre al 3 de enero.",
+    "Great. I’m going from December 29th to January 3rd."
+   ],
+   [
+    "B",
+    "Entonces lo sacamos por seis días. ¿Va a manejar solo usted?",
+    "Then we’ll get it for six days. Will only you be driving?",
+    [
+     "Entonces lo sacamos por seis docenas. ¿De rajas?",
+     "Entonces lo sacamos por seis kilos. ¿Con suavizante?"
+    ]
+   ],
+   [
+    "A",
+    "No, también mi esposa. ¿La pongo?",
+    "No, my wife too. Should I add her?"
+   ],
+   [
+    "B",
+    "Sí, póngala, y lleve la póliza impresa en la guantera.",
+    "Yes, add her, and keep the printed policy in the glove box.",
+    [
+     "Sí, póngala, y lleve las uvas para las doce.",
+     "Sí, póngala, y lleve al perro al veterinario."
+    ]
+   ]
+  ],
+  "g": [
+   [
+    "¡ojo!",
+    "careful!"
+   ],
+   [
+    "no lo cubre",
+    "doesn’t cover you"
+   ],
+   [
+    "¡no manches!",
+    "no way!"
+   ],
+   [
+    "seguro mexicano",
+    "Mexican auto insurance"
+   ],
+   [
+    "sacar",
+    "to get (a policy)"
+   ],
+   [
+    "impresa",
+    "printed"
+   ],
+   [
+    "guantera",
+    "glove box"
+   ]
+  ]
+ }
+]
